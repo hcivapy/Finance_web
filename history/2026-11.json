@@ -2,6 +2,44 @@
  "month": "2026-11",
  "items": [
   {
+   "id": "c959a869ab99",
+   "date": "2026-11-29",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Google หลีกเลี่ยงการสร้าง data centre ใน Belgium เนื่องจากไม่ได้รับใบอนุญาต planning permit",
+   "title": "Google halts 'illegal construction' of Belgian AI data centre",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BUDA1WU9SNXhfWEF0UEZqYndUMHU4LXgzR3U2Q2ROeWZSYWY2dGFkRXBGci1LLV94eTdCV3Z4c0kxUm01cmM3Y1ZKZV9EMWIwV1hsa3ZuZmdrNzZuVUE?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "3d4934902305",
+   "date": "2026-11-29",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Iran ใช้ Starlink ของ SpaceX ในการสั่งการ drone attacks ต่อ US forces",
+   "title": "Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenhycS1NS0RaQUgyVGRscDdHY0ticm00dWRXWUFuSGlDUktpbVB4SXE1MHJFTG84Y3k4OFRETWgydUl4bEM5VFB1TDZtb29uZFVrZ3RSbG9TOC1SYzhkdDZXUGVxcmp6ZDA2OUhzaGlSV050SDlCelJwUF9rXy1nZ3hLTDRROGhKZ2taVTc3cG5oRjZ0OXc?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "35c2b4fcdaee",
    "date": "2026-11-28",
    "tickers": [
