@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T13:02:00Z",
+ "generated": "2026-12-02T19:11:09Z",
  "months": [
   "2026-09",
   "2026-10",
@@ -7,6 +7,569 @@
   "2026-12"
  ],
  "items": [
+  {
+   "id": "6ff27daf489f",
+   "date": "2026-12-03",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Huang ยอมรับใน testimony ว่า Nvidia chips ถูก diverted ไปประเทศจีน ฝ่าฝืน export control",
+   "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e43c7f07dbbe",
+   "date": "2026-12-03",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "DoJ เพิ่มการสอบสวนอาชญากร กับบริษัทที่เกี่ยวข้องกับ Nvidia chip smuggling",
+   "title": "Justice Department intensifies criminal probe of companies connected to alleged Nvidia chip smuggling",
+   "source": "CNN",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlhyTW44czhNMUx0VnZUcEt5S1E1ZEQ1bDcxQ0dBVlN6VlpvdlE4THB6MU9wa2RDMUxwTHYzTmZneWZacVdueTdxdlQ5WVNYZUIzZFM5S2lsZXlpR3BDLVRMV1VHemlpa0oxdU8ycERGNFZyR1MyNFhWUDg3QUpoZEdGLTlTQjVM?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "f69fb1bc93fe",
+   "date": "2026-12-03",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "DoJ ชี้ว่า Nvidia ไม่ใช่เป้าหมายของการสอบสวนเกี่ยวกับการขาย chip ถูกกฎหมาย",
+   "title": "DOJ Isn’t Investigating Nvidia Over Chip Sales, Blanche Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "79329c7e0c0f",
+   "date": "2026-12-03",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "unclear",
+   "importance": "medium",
+   "impact_area": "management",
+   "reason": "Dan Clancy ประกาศลาออกจากตำแหน่ง CEO ของ Twitch หลังเกือบ 4 ปี",
+   "title": "Twitch CEO Dan Clancy to Step Down After Nearly Four Years",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/twitch-s-dan-clancy-to-step-down-after-four-years-as-ceo",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "c66320f9b69e",
+   "date": "2026-12-03",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "Micron CEO เห็น memory demand ทำให้ stock ขึ้น บูมจะยาวนาน 2028",
+   "title": "Micron’s Bumper Memory Demand Lifts the Stock. How Long the CEO Sees the Boom Lasting.",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92djdrWlRjRWFReng5bEo3T3JvU3Jrb25LdTA5YVJLNnFHSGhQYmVGWG4wOHVZVUxkalN1c3hwVFpVQlJuQ3ZueDFoOGJXZkFpZ0xPMFpWM2hyT1NKbEU1WUFLMXltZVNZcGhkZ0hNYk81N0V4Yy1SUE5hT0dXdEk?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "583df29c3b81",
+   "date": "2026-12-03",
+   "tickers": [
+    "AVGO",
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "importance": "high",
+   "impact_area": "other",
+   "reason": "Broadcom earnings สำคัญมากขณะ Nvidia ถูกสอบสวน ที่ Capitol Hill",
+   "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNG91OWZOak5kdWwtZm45eHJoMmNhNzlBQmkteTFBaDZLelBPalc1MGtGQ1pkV1F1MTJtOWZ6d2EyakJQVkhidEFFSkZuM3ZENnZtZmhPeHpuZ2NXQ3I0QlJEQm5PalVDdjV6UHlzc0I4WVhibkhJakJsbHF4bGVaVw?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "3def11899d3e",
+   "date": "2026-12-02",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Google ประกาศลงทุน $17 billion ในโครงการ data center ใหม่ที่ Georgia เพิ่มความสามารถโครงสร้างพื้นฐาน",
+   "title": "Google to invest $17 billion in new Georgia data center campus",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpVNE40SnAxRFRNX2wteUR1S2ozQVp6aFBzSXd3d2d4ckdleWlrVFRQZ3Z6NVhwaTFFd2I1QTE0UDJOa2l6SW5DTElZdmdZeVc0MmowMERxNk9PUmtfM01Za2JDVTFJaXBaamdCZ1ZLRGJsbEZQOEI3ZXdXWVZaLVpkcmlnUElza2lBY0RvaHI4dE5oMDBZYWRJUVVWclU3RFU1QQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5195df45ceac",
+   "date": "2026-12-02",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "DoJ ส่ง subpoena ให้ Nvidia เพื่อช่วยสอบสวนการลักลอบขนส่ง chip เกี่ยวกับข้อบังคับการส่งออก",
+   "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RGbWROVUluczdmZlpJRWhwSXhNM2k3aGw2b2g1Ty1VMkZnMzg2VHZmYU9JaE41Rzd3dnpkbWFoSmRIMUt3clNxS1UwTlN4Tzl4UzhuUW8zb29iSHJEcWt0MWxtcjZRUkZhci1YNVFFeUpqcmZqZ21qc2ZybnlOdDIxS0hUTDYxWHJJaVl4bnRTOGkzR3RKdG82dUxkRV9RbHJjMEt5TFllalo1NHZiTmpRSXczLTFDblNYRXFuVGV0UQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "13cabf286589",
+   "date": "2026-12-02",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Nvidia บอกรัฐบาลสหรัฐว่าจะ cooperate กับสอบสวน ชี้ให้เห็นการรับรองเพื่อ compliance",
+   "title": "Nvidia has told US government it will cooperate with investigations, Rubio says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlc5dVlLcGtrRDVXSFZXQlJ1amUtUXo4Skg1Z3pfR09TVjZpOFVRYld3RVUxanRENlBwZERwamxzZHVzaFhBSlkyR0lCWUZTZFV2UEhVanJjNFJLZUFtNjhoVzVIUjJuVWRBLXRoZFhCN3RveXljQmU4emJSd3ljWEs1MUlIYTNOVlRpWHp6U3g4aDl6QlIwS1MzaGJxajRDWFhfazIyeTdIVjRtM0tXQ3VGMTFMT3NCY2gzbVVsMWRXcmVS?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "3c3874da2d47",
+   "date": "2026-12-02",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "Tencent, Alibaba, ByteDance เปลี่ยนงบประมาณ Nvidia ไปใช้ chips ในประเทศหลังข้อบังคับ US",
+   "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1fd2505d66b4",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon ทำ deal กับ Lila Sciences สูงถึง $100 million เพื่อค้นหา materials ใหม่",
+   "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "723685ebc80c",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Amazon เปิดตัว open-weight AI model และ faster chip เพิ่มความสามารถแข่งขัน AI",
+   "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "c9b77fd3da02",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Amazon วางแผนระดมทุน $13 billion ผ่าน convertible bonds ทำให้เสริมสภาพคล่อง",
+   "title": "Amazon aims to raise $13 billion through convertible bonds sale",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEtvR2lRYlU0ZVNrUUtlbVBEUXptLUVlRDBhZWVGa3VEOFdVMjQ5LXVoMExfVHpyRm8wN005aC0xb0NKbURvcjVvUGJ5TnNxdUlfeVhyN0QzWkdxM0lqUzg2TVVRNjlTZERGVUVDeDJWV1lwR2VIb0ZYV2UycUpQVWpGOF83emxWM1dLVmNQSkp0OTFpWE1yRkNjMXZaSzJXWFllT3JzeEdyU1l5TmhKQWtqUG1Ndw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "65d06dbda6d7",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon เปิดตัว open-weight AI model และ chip เพื่อหลีกเลี่ยงก้าวแรกของแนวทางกำหนดการเปิดเผย China",
+   "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2737dfe2f154",
+   "date": "2026-12-02",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "importance": "high",
+   "impact_area": "management",
+   "reason": "Huang บอก Congress ว่าเขาไม่เชื่อว่าให้ข้อมูลที่ละเอียดอ่อนแก่ alleged China spy",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "6271005855fb",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "regulation",
+   "reason": "Amazon ยอมตั้งค่า hazardous waste ที่ California และจ่ายค่าปรับ $20 million",
+   "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+   "source": "Ars Technica",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXV3VG9XMTVEcXJIYllKcHdUVTN0SGFsZkJ2U2dnbU1QYWRyRVdMamFEZDh2c001eTdlMVlZMm9vdzdMZGF3eXpwTUVjYk1PQzl4QjFYTmxYYU1ZRDRBbUV4RVk0ZVdjVnZQbTJpNjBrOWtYUkZKcW1TbkZvbnhXVXZiYVVqLUdzWDZUUno2bEVFZDgteFU1Nnc2Q2pKNHpReW9fa1hVLWFOaVM5cXFweFRMN3F3RHp6dXc?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "8e9f462e5156",
+   "date": "2026-12-02",
+   "tickers": [
+    "NVDA",
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Nvidia จะส่ง Vera Rubin supercomputer ไปยังอวกาศปีหน้าผ่าน SpaceX เพิ่มประสิทธิภาพการประมวลผล",
+   "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+   "source": "NVIDIA Newsroom",
+   "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b5a404d45695",
+   "date": "2026-12-02",
+   "tickers": [
+    "NVDA",
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "SpaceX และ Nvidia เปิดตัว Starmind constellation จะส่ง $19 billion chips สู่อวกาศต่อปี",
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "paywall": false,
+   "categories": [
+    "products",
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2faccc91101c",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMZN",
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Nvidia Vera Rubin รวมกับ AWS เปิดให้ใช้งาน general availability ใน EC2 P7 ขยายตลาด",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "source": "NVIDIA Newsroom",
+   "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "94cb0aeb19c3",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Amazon เปิดตัว Trainium3SR AI inference chip และอัพเกรด Trainium, Graviton, Nitro chips",
+   "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+   "source": "Amazon News",
+   "link": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip?utm_source=rss",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "ddec97cdb910",
+   "date": "2026-12-02",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "Nvidia CFO บอก AI growth ยังคงตามแผน 10-Q จะสำเร็จเร็วๆ นี้",
+   "title": "Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXBwQXFpODltTjBKdVRkYjNyVGpYVW9FQ2FmR1N0TmpPU1FOcU1RdTlRMk1oVTZoQ2gwdFhKc2kyS282Z1ZRc1FBR3F1OGRaZVJwc3p3UTZnVnJ1TzhnTklBSkgzMmd1VnpqZTVka3lJNWxyT0pfS0lrZ0sxU1J6ZG5mcWF2MEs5TDA4SHExZUJ0Y1JiRThKM0JkYzNSN19FS25ITQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "58a3af67e8d0",
+   "date": "2026-12-02",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "margin",
+   "reason": "Micron CEO เห็นว่า memory crunch ยาวนานถึง 2028 ส่งผลต่อ margin ระยะยาว",
+   "title": "Micron CEO Still Sees Memory Crunch Lasting Through 2028",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFJxNkVKNTZPWUpoSmlsam9jTDFrX184M3lsQTlJZGNmck9aYXZ1MkVwVTYzRXN4R010b1I5amRTdUlmaGRVa19xaU9oVEtPYmJDNng5ZDc1MEE3MlN2b3ZhMEJ2LU5pVTY0VXB6dk15RkZRc1BRUjRnWlFPTnQyZ25OOW0wZGViMHRsZERUN0dyZjhF?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "c4b2205a80d6",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon ใช้ open-weight models และ custom chips เสริมความแข่งขันใน AI strategy",
+   "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?mod=rss_Technology",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "c7e4cc1ab697",
+   "date": "2026-12-02",
+   "tickers": [
+    "AMD",
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Waymo เลือก AMD chips สำหรับ autonomous ride-hailing fleet ปรับ supply chain",
+   "title": "Waymo Picks AMD Chips to Power Autonomous Ride-Hailing Fleet",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmR4YnBXZ3ZlYkh5eHY1d1o4VW1GdlZUUnpnWWlJczlDUlg0Zk1wNmFqU2dmaGtMbWlVU19hV3JPU3dWNnVOQ2JEcVhrcXhjNDU2cUJtVGNPM1Z3aG9BRFN5czQ1MGlDRTc2VWtOVElWTUFaQWhLNnJfUVRmbEE3Qy1wb3VNMGZ2WTB6dWVpUkZORkJMX0lGMmxNNGVQTVFmbWpLT0NWWQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a1d8a174c7b6",
+   "date": "2026-12-02",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "Google อดีตนักวิทยาศาสตร์ Dean ระดมทุน $1.2 billion สำหรับ Discovery Loop startup",
+   "title": "Google’s former top scientist raises $1.2bn for AI start-up",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1ae3039c961f",
+   "date": "2026-12-02",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "จีนเพิ่มส่วนแบ่ง memory market ส่งผลต่อตำแหน่ง Micron ในตลาด",
+   "title": "China Is Claiming More of the Memory Market. What That Means for Micron Stock.",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTE2OVctNTRHTUQzOFF6c1BycngxbTlzNGpUVFRtQmhjUVhXZWp5eHVVNWRTbUE2ODZVZ3ZjVEdIT1RqNmFVenRTQW5yS3lYS2tjdE11QmZQa3JFWjJENWRsWkFwLWJkT3o3TG5DZTZZYzF2N18yNmtoZ2w3TjhwM0NXby1MUQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e20b9e65f8ab",
+   "date": "2026-12-02",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Real GDP เพิ่มขึ้นใน 2,131 counties สะท้อนการฟื้นตัวเศรษฐกิจในระดับท้องถิ่น",
+   "title": "GDP by County and Personal Income by County, 2025",
+   "source": "BEA",
+   "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+   "paywall": false,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "455cc6eaaeb5",
+   "date": "2026-12-02",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "unclear",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Merck KGaA สำเร็จการ acquire Bio-Techne ด้วย $11.3 billion เพิ่มพอร์ตโฟลิโอ",
+   "title": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
+   "source": "PR Newswire",
+   "link": "https://www.prnewswire.com/news-releases/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne-302955673.html",
+   "paywall": false,
+   "categories": [
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "214eb30a6a73",
+   "date": "2026-12-02",
+   "tickers": [
+    "XAUUSD"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "macro",
+   "reason": "Gold ขึ้น เพราะข้อมูล jobs ที่อ่อน ลดแนวโน้ม higher-for-longer rates",
+   "title": "Gold gains as soft jobs data eases higher-for-longer rates outlook",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "872eed197905",
    "date": "2026-12-01",
@@ -358,6 +921,123 @@
    "paywall": true,
    "categories": [
     "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "f637b4a5c47a",
+   "date": "2026-12-01",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "management",
+   "reason": "Nvidia CFO บอกว่า export curbs และผลกระทบจากความผันผวนในการบริหารไม่ส่งผลต่อแผนการเติบโต",
+   "title": "Nvidia CFO says export curbs, leadership turmoil have not dented growth plans",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXJzdnQ0MVZOS09XdFBaYzhxZ2tFNEpqYVpqa2FnMkp6Ql85dE00V2J1eGs2WWhCNEV3ZC1FRVhERDZ1dFpOSGU1Z2VrbUE0bGJtTHFja3ktcFJQQ2RyR1NMRU1aLW1OTTNXU21OQjVwS0w2emF1NlZjRkJJWW5Hd1VmYUExb3ZDTi1ySHVfRWdiSjZDdlE3MUlYLUxOMmptUjNHWFVHdFBKc3ViVTFGSFJSVHUwWTgyZU0yYkpuZXU?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "8019a7b702e9",
+   "date": "2026-12-01",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Amazon ปิด India Kindle store และเลื่อนการขาย e-book ไปยัง US site ลดรายได้ในอินเดีย",
+   "title": "Amazon to shut India Kindle store, move e-book sales to US site",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFvRm9KM19IakxoNWpQZm91ejctNzAwbkV5Q3lwUUg3Qm5ScDVyUGptTDF4dUFrREhHMEZ2aUh3MGh4OWFSOHpKZ0V3STVqaXpVY01LRTBacFZjQ2NJU21Uc29pc1RVVXRReFFCWmxBSlktVDMzZ3B3ZFRKNzRrb3Vmc2ZHWURJbVBTWS1hZndhVjVYNHlNN2JtTHVqN2JmTGJ2ZGpObXdGUVN5Z0FPQ0IxeEJVdw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "aa2fc4aede6f",
+   "date": "2026-12-01",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "AWS Greenlight ใหม่ ใช้ automated reasoning ควบคุมพฤติกรรม AI agents เพิ่มความเชื่อมั่นลูกค้า",
+   "title": "AWS Greenlight lets organizations trust AI agents with their most complex work",
+   "source": "Amazon News",
+   "link": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents?utm_source=rss",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "8427f89c6540",
+   "date": "2026-12-01",
+   "tickers": [
+    "CRM",
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Salesforce Missionforce Foundry ให้ government ควบคุมและ customize models ของตัวเองในสภาพแวดล้อมที่ปลอดภัย",
+   "title": "Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models",
+   "source": "Salesforce News",
+   "link": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a545608fe7e4",
+   "date": "2026-12-01",
+   "tickers": [
+    "AMD",
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Waymo เลือก AMD chips สำหรับ autonomous driving system แทน competitors",
+   "title": "Waymo Taps AMD Chips to Power Its Autonomous Driving System",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX09iUUdEV256cl9FRndXZjlsZzk4UGxQRWpSU3BjYkUybC16R1JxYVhVQVZMM0NmR2JhWVhYWHhQblNlaDBmcGE5dHFlY240UFhlZGQtZjRUOTFmZ1FrcTgxeUljdFhBdkNQdENiS3BhTFNvRndTWUZIZzRreko5dnFWZ1lzenRaWHU5QWxiWnVlYkRyaGItbXVfLU91NXBaNDBaZ0NrRE14bnUyakJz?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b6ec79eb9672",
+   "date": "2026-12-01",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "American Bitcoin shares ขึ้นหลัง Hut 8 mining deal $460 million แสดงสิ่งยึด Bitcoin",
+   "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1VNMDBESDZDSmdYZ2hET3FQU0drWnhWdThIckZ1YnRHYm9hampRSWdMc2dtQnJOdmpBdERieXIxQXpwOXlFWkFZa0NqRkVwZzFXSjNkRUhHZ2VBd0xBT0NFNmNxRG1ERzd0c1pQU1FySm9FU1lZVi1qOW5xTEpxNGd1dTBTcElYeFRDUGFJTHkxRGFXVjUxODJzZ0ZXWGZVLXR4aFVFVzNrMXR3?oc=5",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
    ],
    "model": "claude-haiku-4-5"
   },
