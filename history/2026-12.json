@@ -2,6 +2,159 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "b20dfd9c4822",
+   "date": "2026-12-05",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "management",
+   "reason": "Nvidia ชะลอการยื่น 10-Q และยอมรับความล้มเหลว management ภายใต้การตรวจสอบของ board",
+   "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "fbab21a17ddb",
+   "date": "2026-12-05",
+   "tickers": [
+    "TSM"
+   ],
+   "direction": "unclear",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "TSMC ระบุว่าไม่เพิ่มการลงทุนในโรงงาน Arizona ตามที่ประกาศไว้ก่อนหน้า",
+   "title": "TSMC says it has not increased investment in Arizona factory",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1c727072f472",
+   "date": "2026-12-05",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "competitive_advantage",
+   "reason": "Google และ Mozilla เลิกใช้ cryptographic standard หลังคำเตือน NSA เพื่อปกป้องความปลอดภัย",
+   "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "8dd8a2f0feac",
+   "date": "2026-12-05",
+   "tickers": [
+    "TSM"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "TSMC เริ่มก่อสร้าง Arizona expansion และประกาศลงทุนเพิ่ม $100 billion ในสหรัฐฯ",
+   "title": "Trump breaks ground on TSMC's Arizona expansion",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKdlFGNHlpQWhOMjh4ZGNTb1JuckxmS1lpZUJvUlJ3dXFveE5HRTVVWGhaUXNYb2hXaFYzSU1XaXZkVF8tN2hkZVhlT0ZmY2RhX2hyeVBGV0FjUGY2cDR0UFBCdFBXQkU?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "01bb911d8f38",
+   "date": "2026-12-05",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "management",
+   "reason": "Nvidia จ้างทนายความปกป้องต่อต้าน securities class action เกี่ยวกับการเปิดเผย Huang",
+   "title": "Nvidia taps Milbank's Katyal to defend securities class action over Huang disclosures",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQldGU004Uk1Xb1YwVFJtcWk2U2IzLThMaC0xOEFTX3BVakFDNGpfbGdyRFVhSDI5SkNnMUJ6dXE3emR4UGJUWnVoN25mZHBTelh2WHozVC1fSFV4ZFItV1hpZVRWYmxNUDVvazQtQzR6aGZwdy04TjhjN2M4ZE9Sd1dfUk9kZWVEQWZnSmhVZERmVThMZ2o2UXVoYmNIVThHS3dPc1hQMzEyVzh3WUNQemVQNjhtY0xnSFJFNTg0OA?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "825ecad16c84",
+   "date": "2026-12-05",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "management",
+   "reason": "Huang ยอมรับว่ามี active security clearance ขณะมีความสัมพันธ์กับผู้หญิงผู้ถูกสงสัย",
+   "title": "Nvidia Chief Offers New Details of Affair in Closed Hearing",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "adde00c4e257",
+   "date": "2026-12-05",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "management",
+   "reason": "Nvidia filing delay เพิ่มข้อสงสัยเกี่ยวกับคุณภาพ financial reporting ของบริษัท",
+   "title": "Nvidia filing delay raises new questions for chip group",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "95fce49aa301",
+   "date": "2026-12-05",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "management",
+   "reason": "Nvidia ชะลอ 10-Q และประเมินใหม่ shipments of controlled products ต่อเนื่อง",
+   "title": "Nvidia delays 10-Q as it reevaluates 'shipments of controlled products'",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "8d9a480f24e2",
    "date": "2026-12-04",
    "tickers": [
@@ -326,6 +479,47 @@
    "paywall": true,
    "categories": [
     "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "08beac91717e",
+   "date": "2026-12-04",
+   "tickers": [
+    "AMZN",
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon ลงนาม record launch deal กับ Blue Origin เพื่อแข่งขัน SpaceX Starlink",
+   "title": "Amazon strikes record launch deal with Blue Origin to rival SpaceX's Starlink",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcHdhWjk3YVdfZGp0aldKNmdZRnhKUHI3UTBrdllWakVuaU1rZklfREZIdWdxSTZkY3I1NmE2bU9sdU8tSjRybjhQOUl5VHViM2d5RWswdzhIM0ZOd01BQ1ZBSEhZRlB2TVdfTGlGVVRHeDN0RzNUcjVaRGxNeExKbTR5TENDSnUta3Q2LWtQSXBvdGFxX0RMT0VadEctUzJkR3ByclhINmNPOFV6b2pPRGVhSTBCR0kwNGJz?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "340aa12a8b70",
+   "date": "2026-12-04",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Bitcoin ลดลงสู่ $50,000 เนื่องจากความกังวล AI threat ต่อ encryption ของผู้ถือเหรียญ",
+   "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
    ],
    "model": "claude-haiku-4-5"
   },
@@ -692,6 +886,25 @@
    "categories": [
     "watchlist",
     "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7b964f2c821a",
+   "date": "2026-12-03",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Huang ยอมรับว่า Nvidia chips ถูกพบโดยไม่ถูกต้องในจีนสะท้อนความเสี่ยงการควบคุมการส่งออก",
+   "title": "Huang says Nvidia chips have been found illegally in China",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRQ2FOVERvX21wdFROdjRUNU9Nd3gwTXZWVE5tbURtNkw4dWZZQlpFanljVFFZT3o5Q3Q4b2pEb05RbWdkenNQUUhHRW5TaEdlQnRpa2kwVFpwWU9OZ0tKTjY3bE5MV2FXVFBuYlpjYWc5OGUtbjMwTG93?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
    ],
    "model": "claude-haiku-4-5"
   },
