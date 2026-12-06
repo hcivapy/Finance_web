@@ -2,6 +2,25 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "a9643ec045c7",
+   "date": "2026-12-06",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Huang ยอมรับ smuggling เกิดขึ้น บ่งชี้ปัญหา export controls ที่อาจส่งผลต่อ revenue",
+   "title": "‘I Don’t Dispute That There Is Smuggling’: 5 Takeaways From Nvidia CEO Jensen Huang’s House Interview",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW53WkNFeUhXNnpZU3ZJaldVSGhkUVVMZ21Za3YycXZWRVRScFdRUlNSOUdqdl9LUDVhbFBfWVkzeWdQNmFqX0MtX2NlT2s2X1ZGeERmMi1mMFM2UmpFc3BzU2UtUWJoZkF3eFpwbHQxVm5oX3lxSmZUYTlSMk9QZ2J1ZGJISGZsUThHWGRqdmQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "b20dfd9c4822",
    "date": "2026-12-05",
    "tickers": [
@@ -148,6 +167,63 @@
    "title": "Nvidia delays 10-Q as it reevaluates 'shipments of controlled products'",
    "source": "Seeking Alpha",
    "link": "https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "27f0312afe51",
+   "date": "2026-12-05",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Nvidia เผยการตรวจสอบ compliance ของ Taiwan chip shipments ต่อ US สะท้อนความเสี่ยงด้านการกำหนดระเบียบ",
+   "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e7ed8a5047fb",
+   "date": "2026-12-05",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "management",
+   "reason": "Nvidia สร้างทีม intelligence เพื่อแก้ปัญหา chip-tracking สะท้อนช่องว่างในการควบคุมภายใน",
+   "title": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know.",
+   "source": "Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcy10d3RWUVlYUG9FTlhuaWNMSDVWRV92dnpsb3pIUm1KMmo4Yjc2dHpUYS0xUGY0cGdiT2tKNXpzTXFQc3BiQkZ2bDNRQ044czNBcS04SlBWZnlWLXFYeGdMSmxOblAzZEJ4SE1GcnhDZE1Qejc1ZnZJUTNvclZfeXdCRDBvdnRvcGlR?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b591bb49b8c5",
+   "date": "2026-12-05",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "management",
+   "reason": "Nvidia ยืดการยื่น SEC 10-Q เพราะ internal control weaknesses อาจเกี่ยวข้องกับมูลค่า revenue",
+   "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
    "paywall": true,
    "categories": [
     "watchlist"
@@ -520,6 +596,25 @@
    "paywall": false,
    "categories": [
     "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "56912fa59baa",
+   "date": "2026-12-04",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Starlink ผ่านเงื่อนไขความปลอดภัยของอินเดีย เปิดทางเข้าตลาดใหญ่ใจกลางการแข่งขัน",
+   "title": "Musk's Starlink says met India security norms amid Ambani rivalry",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOWlBLdnN2QXZBY0NZVFk1X3lKRU1jOGZRZFJCSTNBWEJpb3JTcTBSUmhlVmVIOWRFM1Rqd1hSNHJaaWhnZlhGRFBiZVREWktqZHVlbWJKMTBnN2c?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
    ],
    "model": "claude-haiku-4-5"
   },
