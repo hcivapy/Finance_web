@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:51:21Z",
+ "generated": "2026-12-07T05:11:36Z",
  "months": [
   "2026-09",
   "2026-10",
@@ -7,6 +7,143 @@
   "2026-12"
  ],
  "items": [
+  {
+   "id": "2d17f0857063",
+   "date": "2026-12-07",
+   "tickers": [
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Meta ต้องลบบัญชี 1.5 ล้านที่เป็นเยาวชนใต้ 16 ปีตามกฎหมายของออสเตรเลีย ส่งผลต่อ user base",
+   "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc095NnlLdjFMSUJUN09ULVdlWTZkUUFpQVYyMW1VYXpONVNVNmV4TjY5UllTVUxrOGoxSi1GWHRONy1TTnNQcVh1cTNQbG5ULTlaTEcyUzRCNmc3UWxoaWVjNmxSelQta3RXeDhDU29tNmVDYlhhWXlYRWtmcHV5am4tR1lxZThDUmdlREtqQllzVGpoMXg3OWJLZU54bTNJYzh4aXJ1aTJkWVdTdjZzR0JUTmEtSnY0Rzl2LTEyZTFzZVNoQ2F4MA?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e0a624bd9f24",
+   "date": "2026-12-07",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "DOJ ประกาศไม่มีหลักฐานว่า Nvidia หรือ Jensen Huang กระทำความผิดทางกฎหมาย",
+   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "28e491a26e2a",
+   "date": "2026-12-07",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Google หยุด AI encryption research ตามคำขอของ NSA ส่งผลต่อวิจัยและแข่งขัน",
+   "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc19DanRwS0VhUHRua3FUTEFxZ1c4Tnp3TEVNNEFIalN2TFZSVzRTd1lOdzlSZUpFSktEbVA2V2VncmtwMERuVUZWN0l5MzBxWmR6VTQtT2poQmNtYjZLUjZjdXFOaExYYkFUWVpKdU01ZHlnWVlxOEZkWHJoc1JveFU0NkM4d0Z6TUhmU3VjVFI0SXVqMjJ3aHhSd2dSR3ZneG9LQUNyNm5rTDBEV0ptbnp5Q3NJRWh5ZnNNOE9LcEZvOUhPV2o5OQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "357ccdfe158c",
+   "date": "2026-12-07",
+   "tickers": [
+    "META",
+    "MSFT"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "margin",
+   "reason": "AI computing providers จะใช้จ่าย data center ลดลง 40% ประหยัดต้นทุนแต่ลดรายได้",
+   "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "61c2370035cf",
+   "date": "2026-12-07",
+   "tickers": [
+    "NVDA",
+    "TSM"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Taiwan stocks ตกลง 5% เมื่อ Nvidia ทบทวน chip shipments อาจเกี่ยวข้องกับการสอบสวนการค้า",
+   "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7d9900969598",
+   "date": "2026-12-07",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Waymo พิจารณาหยุดบริการบนทางหลวงและเผชิญการสอบสวน联邦ประชากรสูญเสีย",
+   "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1bc15296a694",
+   "date": "2026-12-07",
+   "tickers": [
+    "GOOG",
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "SpaceX ให้เช่า AI computing ให้ Anthropic และ Alphabet ส่วน Grok สร้างรายได้ใหม่",
+   "title": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "a9643ec045c7",
    "date": "2026-12-06",
@@ -20,6 +157,45 @@
    "title": "‘I Don’t Dispute That There Is Smuggling’: 5 Takeaways From Nvidia CEO Jensen Huang’s House Interview",
    "source": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW53WkNFeUhXNnpZU3ZJaldVSGhkUVVMZ21Za3YycXZWRVRScFdRUlNSOUdqdl9LUDVhbFBfWVkzeWdQNmFqX0MtX2NlT2s2X1ZGeERmMi1mMFM2UmpFc3BzU2UtUWJoZkF3eFpwbHQxVm5oX3lxSmZUYTlSMk9QZ2J1ZGJISGZsUThHWGRqdmQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "843284968229",
+   "date": "2026-12-06",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "management",
+   "reason": "Jensen Huang scandal สร้างปัญหา accounting และนักลงทุนสงสัยเลขประวัติศาสตร์ของ Nvidia",
+   "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "693409585503",
+   "date": "2026-12-06",
+   "tickers": [
+    "NVDA",
+    "TSM"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "SK Hynix และ TSMC พยายามลด dependence บน Nvidia ซึ่งทำให้ 20% ของรายได้",
+   "title": "Chipmakers seek to reduce dependence on Nvidia",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
    "paywall": true,
    "categories": [
     "watchlist"
@@ -619,6 +795,25 @@
    "source": "BBC",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOWlBLdnN2QXZBY0NZVFk1X3lKRU1jOGZRZFJCSTNBWEJpb3JTcTBSUmhlVmVIOWRFM1Rqd1hSNHJaaWhnZlhGRFBiZVREWktqZHVlbWJKMTBnN2c?oc=5",
    "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "29a5c8fcf238",
+   "date": "2026-12-04",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "management",
+   "reason": "Nvidia หยุด 10-Q filing ส่งผลให้นักลงทุนสูญเสีย transparency และความเชื่อใจ",
+   "title": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IQW9ZSnJ2ZG1pZVNJdVlBdVM1SW9HLVFNXzRldGVSaTQySjJHM0V2R0ZwM09kRXJJNlRzdDVUSGtGN0IwX25FcFd3Yjl2VHl0UElvcFdIMThyTjVBeU1BUmcxeGtEOFo3bmw3VS1aX1hHdG9QdU5KZ3ZIcXpHQQ?oc=5",
+   "paywall": true,
    "categories": [
     "watchlist"
    ],
