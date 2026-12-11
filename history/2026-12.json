@@ -2,6 +2,490 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "6b605904961b",
+   "date": "2026-12-11",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Microsoft ออกแบบ emergency fix สำหรับ critical flaw ที่ถูก active attack อ่อนแอนลงใจ",
+   "title": "Microsoft issues emergency fix for critical flaw under active attack",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "01149b9ff21c",
+   "date": "2026-12-11",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "competitive_advantage",
+   "reason": "Finland's ICEYE เร่ง European alternative สู่ SpaceX แข่งขันท้องไทยอากาศยาน",
+   "title": "Finland's ICEYE accelerates push for European alternative to Musk's SpaceX",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUY1R0h6THpOMnNoTEtfVnlCdWhGX2o2eFVpdjRkUFozZ1ZKZEFRWElKTF9kVTNVbEFVMGMwRDZyWklsSWdZdzFucjRYanZFOG1INmZKX3JfUGlPQ1RPY1l4d3NucWk4Mzk2SzFlMG54QjREQzZqMWtfTGF2bXJqdjBIUmVMeGw1ZTRGdERvY2p3c3lVNkJjU2UzemkxNFNhdjRlVVozaC0tRnJGZ3c?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "ccbe8cbce5ea",
+   "date": "2026-12-11",
+   "tickers": [
+    "META"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "regulation",
+   "reason": "India ยอมรับการไม่บังคับ SIM-binding rule สำหรับ WhatsApp หลัง industry pushback",
+   "title": "EXCLUSIVE: India backs down from SIM-binding rule for WhatsApp and others after industry pushback",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVjNGbVl3dGVSV2R6MGU4ZmJOOHdNTThlVGpnaDQ4VklBd25VQlp3Mi1SLWNDV3hfZ2o1b3FXQXBXdno4aU9CZkp3Q2JoM2ZZNkJRelltOUszZXZBVFkxYV9xZ0xpT01mYVRBRklCUk1xaHpGaklqSEV4X3BPZFRsVlVoYlpUUThiczVxcVBERGM4Vi1Dam1mTGxBUWVxTnpnblNRWUZKVm1ZbnFpa3E1RDJjWkp1OWF2Yy10TmNGNlFzUGs?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "caac29d6a189",
+   "date": "2026-12-11",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Chip export control bills สำหรับ block AI chips ให้ China จำ impasse Congress",
+   "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "29f92a2b2be8",
+   "date": "2026-12-11",
+   "tickers": [
+    "AMZN",
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon ใช้ Eric Schmidt's Relativity Space ใหม่ 70+ Terran R launches satellite network",
+   "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7ac7033a6704",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Nvidia chip smuggling investigation นำไป indictments and political turmoil US-China",
+   "title": "Nvidia’s China problem: A map through the indictments",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "3770eef3c599",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Huang testimony ต่อ lawmakers ยังคง angry รับ admitted chip smuggling to China ความปกติอันตราย",
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "bedba763624d",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Jensen Huang เปิดตัว sweeping plan combat chip diversion เสริมความสามารถ compliance",
+   "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2caee4723aa7",
+   "date": "2026-12-11",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "competitive_advantage",
+   "reason": "China's Starlink rival miss deadline Brazil debut ส่วนหลักความก้าวหน้า",
+   "title": "China’s Starlink rival likely to miss deadline for Brazil debut",
+   "source": "The Japan Times",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0hoS041YVNPNFlEZFRublN3QXlRZjQta3R5WW5VQk5uUzkwWTZZMDBZR0hURGlZSVNabVJvaWRNSnZHNW5OdVF5UkpyRTRvZ2J2Z1pDRnFiVWxfX0xVQTlCNWt3WTFfYWZRbG9uVkttZ1dRVFJrZFc5aDVlbEdScktsaXlPN28?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2dbfcc3c031a",
+   "date": "2026-12-11",
+   "tickers": [
+    "RYCEY"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Rolls-Royce Trent engine success 2026 展示 future business ความสำำเร็จ",
+   "title": "Celebrating Rolls-Royce Trent engine success in 2026",
+   "source": "FlightGlobal",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmdYSHlJVGlpTkF2c3dnak81Zy1Mdy1zWnJsMmlFZ0ZRREsyWTA3U3JwT2JDODZfX1R4MW1fcVMwT21FUFc4U0FGSFJoaUZhalpFanpqd0c0Ujd5ckdkcW52OG1xWDNXREp1R1FlRzZOSWpsMDVLdnl5NUE4dlROTVNFS3dpNkcwbUNibkg3emxUcmV0NHRjWGtmS3phNUt4azdQNHFB?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "55ed7042d47a",
+   "date": "2026-12-11",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "JPMorgan Microsoft leaders warn Congress AI cyberthreat ความเสี่ยงสูง",
+   "title": "JPMorgan, Microsoft leaders warn Congress of AI's growing cyberthreat",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenFhcHpwUjk2OVJEVFZlOUk3VGxfeUdiSzFpWWdScDE2d0h5Z29RNHJrYjM1VVlDVkMyVGNzU2RfcXhDa0F1ZDZVVDdybUFUbG8yX21NNW5URExvTTRNeFh2d0VaYUtweWVCam90dUZBdllaaWhZcGQtYjNxTXZkS3JZR0EzSGs?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "c38c9a5e5a5a",
+   "date": "2026-12-11",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "Space Command nominee assure US controls SpaceX military network confirmation",
+   "title": "Space Command nominee assures senators U.S. controls SpaceX-built military network",
+   "source": "SpaceNews",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQUJLMkJIN0lJckNxQm56OG5lVTdET0JBRFdGODlyU2tIYzd1bGQ2bXB3SnZ1R3hVMlBiWmZHdVo3SEs1M3dIT3QyNndjelB1MXFYaVlFQmxDaTBRYUVibTdqb19QbXhhTk9idGpmNjBpSkVYYVUyMHZJeGZBdUlOdnBXWWZ5LXotY0ZsMGFRSUhMU1pIcDNBTWU0LWt6N3pxVVpGVG5lZw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "529888e89586",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Nvidia rework overseas business scandal ท่านต้องปรับเปลี่ยนอย่างมหาศาล",
+   "title": "The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-reworks-overseas-business-after-scandal-bb9254e8?mod=pls_whats_news_us_business_f",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5b62de6c2c0f",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "other",
+   "reason": "Nvidia significant change business model สะท้อนจากความท้าทาย",
+   "title": "FirstFT: Investors bet against ‘the house’",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "bc5224f0a0d8",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "other",
+   "reason": "Huang affair counter-intelligence catastrophe lawmaker คำตำหนิ รุนแรง",
+   "title": "Jensen Huang’s affair was a ‘counter-intelligence catastrophe’, lawmaker says",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "318a84e701c8",
+   "date": "2026-12-11",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Micron develop memory chip immune data-center slowdown competitive advantage",
+   "title": "Micron Develops New Memory Chip That’s Immune to a Data-Center Slowdown",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXdxR2xkRTExSjF4SGhhSHFmVVlOZGlncGhqRVFuSUd0eXNOcWY0Mlc2TXhxWnBfeDFjaTJSZFBHanF1dEdCX3B0aGM1V09jVGE3eFRVdVpRSE5FcW1TS0NDQUxteFlYM185UXVJVlVMYXh4T1E1dnBySHVsTG1GeTFiMVJ6UQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e7bb5ed970d7",
+   "date": "2026-12-11",
+   "tickers": [
+    "SPCX",
+    "TSM"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "SpaceX gift TSMC swipe equipment suppliers industry dynamics shift",
+   "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTNXeXlmV2hVRUxOaEhqY18yZXRVTjZLYnpaN2t2dDNOd2hCOTB0QjZaMjFuMHc4MVJMa1o2NHdjSHlKdUtNSFZaVUxpME8wYVZpZ3VPX3dBalMxQ1doQW04eFl0N2xWOWlGR1lJZkx0eGZGamwxem1aQjBDdjVOZ3N4a18?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "674c454d03c0",
+   "date": "2026-12-11",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Buy Broadcom chip stock 2027 Citi analyst recommendation bullish",
+   "title": "Buy Broadcom and 4 Other Chip Stocks for 2027, According to Citi",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeE54QTR2TjdiVzFjSWplUGxpYTlBZDBPbUhrUXM3a0JGcDNPVVNESEJLZmNTbC15UFlmYnJ3MjEtbTQ3dWhMRnlPLVNscHdRelFMMGl2NEtOZ1V5cXdCNlFaUVdqNGIwZkxsMF85bjdGMDNCVDF3bVNvSXRHYnJSS0JvZEtrZElBRWVvWA?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "69abdcd033db",
+   "date": "2026-12-11",
+   "tickers": [
+    "TSM"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Taiwan Semiconductor November sales AI spending continues growth momentum",
+   "title": "Taiwan Semiconductor's November sales show AI spending continues, Wedbush says",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4681578-taiwan-semiconductors-november-sales-show-ai-spending-continues-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e5ec17c750b5",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Nvidia shift renting chips ease neocloud credit crisis model transformation",
+   "title": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis",
+   "source": "The Information",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcE9UZWNmM3FXTzlQOWxrcWpSM2k4cEtXVVp6cVBZM016MjBqelRzY1VUUEdqbEI0UktYWkVoNGRRTWtEWl83TjNwZGZqR0ZfX0x2WEhIclZhT2VhclJWZ05aN1U2YjcwRXJHczNCc1JqZk94TTNVSzMtTlVqMFYtT0NBSzAtbTdhSThjbkZETlBlS0pCRlFoVDlMMA?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "0e2a42623090",
+   "date": "2026-12-11",
+   "tickers": [
+    "XAUUSD"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "macro",
+   "reason": "Gold rise softer oil yields Fed rate-hike bets influence price",
+   "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+   "paywall": false,
+   "categories": [
+    "fed",
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "95cbe36cc656",
+   "date": "2026-12-11",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "unclear",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "US CPI November show 3.7% annual rate monthly decrease 0.1% inflation update",
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "paywall": false,
+   "categories": [
+    "fed",
+    "market"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7ed4e12c0362",
+   "date": "2026-12-11",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "macro",
+   "reason": "Affirm win FDIC approval establish bank cheaper funding Fed rate hike",
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "paywall": false,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "40c3c34b05fb",
+   "date": "2026-12-11",
+   "tickers": [
+    "XAUUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Gold plunge 4% Fed rate hike concerns equity selloff pressure",
+   "title": "Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report",
+   "source": "Kitco",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd2QzcGo5ZG9pZHVUeFc0aUpXN2Y0dzJnTnFWallJaUk3bGlsTmJpWTByanpFSDdZaE5jVkYzS2hfcHlvNm1YbmRST05xQ2xwdGNKNE94UEttOG15SGN0eDRjc0NmdlJlamVlbTBiM1VmUS0tUzhEb19iSy1JOEl0LTZYNjVGdnJnbGMwTDl6YmFZRGQzdDJJa1JvWW5TV0FORW5uQ3FUVmQxSHMteEtUYk02Ry05VGM?oc=5",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "aa17fdc8b9ff",
+   "date": "2026-12-11",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "other",
+   "reason": "Bitcoin security warning older Ledger devices Taproot keys compromise risk",
+   "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "b43d09e0bef9",
    "date": "2026-12-10",
    "tickers": [
@@ -496,6 +980,159 @@
    "model": "claude-haiku-4-5"
   },
   {
+   "id": "1af44d78769e",
+   "date": "2026-12-10",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon จอง 28 rocket launches กับ Relativity Space สำหรับ satellite internet expansion",
+   "title": "Amazon books at least 28 rocket launches with Relativity Space",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3p5TzVMS1FFZVhvYVVXSXFDczhERDB5ZzNMdUIyM29tYjExdUIzMlJYLXR6YTRYZVVXSTVvVlRic2QzSDFyejVrcjZqWXZxUlNWb3JmaFpmQUxpNWJHQjFZRnNzb2FteFNQT3FZanRscFZObW9mYi1FTTU0RkhodnZvOU1XQWpuQ211MVVpMHNpSmVtelFBMlNoWHRwb01LYzM3a3djdE9XdVhpM3pOSFJNWGE4dw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "cdd5919f2a45",
+   "date": "2026-12-10",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Taiwan review Nvidia chip deliveries ภายใต้ export control concerns ส่งผลบนธุรกิจ",
+   "title": "Taiwan says it is in contact with Nvidia over review of deliveries",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUks4aVlmSkdGRjI2a2Y3ejl2cFVrLVRDVnh6OGhRYW5JVnlqWFg5eXhieDNlRHJfVGRXWkFONjFPWnBTYXF5T3h3Q0FpRVdtRGpYbDZNR3lRV1lMOTVncVNtbjRuZEhrRkZqRUh2RVM1MlU1aF8wUzluOHlyemRTSF95VjlOYVYyU3NsWmxiWXpoSWFhV1VacnQ1NENXZm8yRWxqWnNmX1BvV3hzQTdxUzhmaFNwZw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "da0ecc299b02",
+   "date": "2026-12-10",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "management",
+   "reason": "Nvidia ตัดเงิน Jensen Huang salary เป็น $1 จากความต้องสงสัยกฎหมาย",
+   "title": "Nvidia cuts Huang's pay to $1 amid mounting legal woes",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wZEdIc0E3clBXSGQ3OG9feXN5QVVOR0xYMTFkSGNycEEzWGZaem1kT1dfSFYwUnZHWG1uNE85YjNSZF9oc3dSclVKMDdfTWRLaWZBQW1hbzhUMXlYODNEUjRHaWVHb0U?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "c7ad3a136a94",
+   "date": "2026-12-10",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Nvidia-backed Nscale หยุด Anthropic data center construction จากการขาดทุน financing",
+   "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "6aefd6b984be",
+   "date": "2026-12-10",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "regulation",
+   "reason": "Trump administration หยุด funding California coastal commission ท่ามกลาง SpaceX dispute",
+   "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVJNYUtGQU9KSW94MjdnRkZ2UUp2c2NDOTMtTWdTTmxOcC15ZG05MmNha2ZnTTdJYVYwdTRFY09ZLURZQ2I1UTZtOEVnYTdjNGxaa0lZMU5od0RIaklEbnZjSFNaOVkyRE5DM3Q3a0tEcFBjeFc1d2ljWVRFWHhuVndJaDhSSjZYb2k3cVF4MGJRREtneHc?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "0dd6a1dd9897",
+   "date": "2026-12-10",
+   "tickers": [
+    "6981"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Murata Manufacturing back Aillis funding round strategic investment partnership",
+   "title": "Murata Manufacturing stock: Murata backs Aillis funding round",
+   "source": "ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUlxZkhuNlEtckx4QVc1Z3N5VE00ak9HVHdBMVFYcEl2VGM1QWRvZUdVUTFmODZNVkJjWUw4VnVpUm5KQmQ2cFg5RmRjRjZrNDRwcUJIRGFZQVJ3M3VWVENPSVFVTS03RDZMSjhZb1I4ZHl4ZEhmbkJDcDF1WmMxeUxuaU4wUHRTbV8tSVBBVllBbjJPVWZTblRTNDUxdXFneW1EZy10bHQ1Y0ljbGw4SUkyWWZNV0x4bnZQc2ZqMmU?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "6020a94c17ed",
+   "date": "2026-12-10",
+   "tickers": [
+    "ASML"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Netherlands rally European allies against US law ASML chip export controls",
+   "title": "Netherlands Rallies European Allies Against US Law on ASML",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcndHNE51Ynp4X0g2WjZxSV9mRkpwZUFOSUdEa1hJVGRlb1VSM2JVNTVOYmtCckpFYmtZMHRZVGJQeGpFM2N2cXkxb040ZGNCbDZsMHVlSWp5Q1c1cy1BT0pUS0ZRYjNtSXU1WjU0QTROWGN1ckpEV2RoalBpZGhXQWJGR3o1MjAyZldkcnR4b3pOU0hKSlNnUkl4UE1VU3VQWnUtWUZwSFN4NG41NHc?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e9efb269db67",
+   "date": "2026-12-10",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Broadcom project revenue doubling mystery client indicator strong demand",
+   "title": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUS1XVU5Pc2RvU3VHMlFtdXB6VzRtbUxORzZPbm1yYXU2d2JTczNiQjhCRHFCMjBxYXVvUGRsZDV5ZFhrVklibm1NQTd1MlhkR3lZWFpuNmtYc2t5UnU0dzJiUlNocE1CbFpvTGpxNTJYNUtfZW9BNVN5Y2pTQm1IajB4U2J4UWhTS0RodDVJRXltOW9FczA2a19KUzhqN0lEZWlrd0xjN3d4SjFD?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "7a94e469f7ed",
    "date": "2026-12-09",
    "tickers": [
@@ -858,6 +1495,25 @@
    "categories": [
     "watchlist",
     "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5651dbe5f615",
+   "date": "2026-12-09",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Probe เพิ่มความกดดัน Nvidia ก่อน delayed chip shipment figures รายงาน",
+   "title": "Probe adds pressure on Nvidia ahead of delayed chip shipment figures",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MN0VSQ2FOa3VaVnh0YUpLYVNpSjNxMG9NNzdNcWZzRklzOXhKTEVuYmdFNGh4VnFua19RUHlZUmlJTnd2M1ZSZUlxWkNjNXowLV9IMGlNMTM3elpLZ0Y1dWtMMHZYYUdTZzMzQkdYanJ6S0hqOGtZdGxR?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
    ],
    "model": "claude-haiku-4-5"
   },
