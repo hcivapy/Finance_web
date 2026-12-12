@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:48:51Z",
+ "generated": "2026-12-12T12:58:46Z",
  "months": [
   "2026-09",
   "2026-10",
@@ -7,6 +7,256 @@
   "2026-12"
  ],
  "items": [
+  {
+   "id": "64676ba67570",
+   "date": "2026-12-12",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Netflix ชนะการประมูล World Cup 2030, 2034 broadcast rights หลุดมือ AMZN ที่มีแผนเสนอราคา",
+   "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b6d261bc7f72",
+   "date": "2026-12-12",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "competitive_advantage",
+   "reason": "Google บังคับให้ Android developers อัปเกรด encryption เสริมมาตรการความปลอดภัยและคุณค่า ecosystem",
+   "title": "Google tells Android app developers to upgrade encryption",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlNoRHVHYUdPOW50UDV3UHJpV25ZTUtjZVhyV09DU2RTcVowV2lPWi1UZk0yMkVocGwyZi1nNTBiVFVTWG5hWDc1d3hkLThCSlVsYnRGOHhTQUlBdXNZdGN4NUcyeklUdVFiaVppWEVnRFgtcUI2VDg0dTh3NV9HMk51SmNGWlNhVFUzUHRsel9nNWZpcjZaZW9RSlRicHV4eVE?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "ab51f5189cd7",
+   "date": "2026-12-12",
+   "tickers": [
+    "TYOYY"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Taiyo Yuden วางแผน Malaysia plant สำหรับ AI MLCC ตอบสนองความต้องการการขยายตัว",
+   "title": "Taiyo Yuden targets AI MLCC demand with new Malaysia plant slated for FY28",
+   "source": "digitimes",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjZweEZnUWxkOGhQcHpHa2tRbURmTWVBdU1qVXd0Q21KTXZiaTdiaHI2ZVR0UldCc2h2RmV5SGFHWmRSTDdtTUpKMC1objhUQ1MzYTJFYTlIU0hGODNWQ2czdE8xTXZqM1lQazJtR2d4UkxjemJKTUVreE0zNVhUSDYzWENXNHNxRS1yOTJR?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a62fb1b31463",
+   "date": "2026-12-12",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "management",
+   "reason": "SoftBank ขาย data center startup SkyVault เนื่องจาก Jensen Huang link หลังจากความกังวล conflict of interest",
+   "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "d655a768e205",
+   "date": "2026-12-12",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Micron เข้าสู่ AI market segment ใหม่นอก data center สร้างนักพัฒนา growth path หลายแนว",
+   "title": "Micron’s Next Big AI Bet Has Nothing to Do With Data Centers",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXdxR2xkRTExSjF4SGhhSHFmVVlOZGlncGhqRVFuSUd0eXNOcWY0Mlc2TXhxWnBfeDFjaTJSZFBHanF1dEdCX3B0aGM1V09jVGE3eFRVdVpRSE5FcW1TS0NDQUxteFlYM185UXVJVlVMYXh4T1E1dnBySHVsTG1GeTFiMVJ6UQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "03c57836c499",
+   "date": "2026-12-12",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "NVDA เปลี่ยนช่องทาง supply chips เพื่อ control diversion อาจลด FY2028 revenue ตาม analyst forecast",
+   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2d56ae817313",
+   "date": "2026-12-12",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Amazon-backed X-energy สร้าง next-gen nuclear plant ยืนยันการเดิมพัน clean energy และ data center power",
+   "title": "Amazon-backed X-energy is eager to build its next-gen nuclear plant—next to a Texas chemical complex",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEZnSkR6VVlBaTJpZ25lNGZKaHdNWl9DUUNiMm5UV1hPTHR2WHVtSkc1dGJWbXFLRVNaU2liV0FmcjZyQ2MxQm5YTVVvU25OeVV2UHdaV1lzZ1A3Z1lNSlduTGtTSy02TVpXa010ai1HNC03RUVQN0xxenBwcFZobjdYSGtneXBKSTFKalB5UTNHLXl3S0NUVlB0Ni0?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "12953b040462",
+   "date": "2026-12-12",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "NY Fed เริ่มต้น reserve management purchases ใหม่ชี้ให้เห็นการสนับสนุนสภาพคล่องสำหรับตลาด",
+   "title": "NY Fed to restart reserve management purchases",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXJiZktSSi1MRHRzMTZEc0JlQzdwelpMN2VHM0tMc3F4UG91YnlRZFlrMUFEMlVKb1I4aUdVSW9zN0dLWGZHUTZ4cmNKdnVtaXh0QVk2M2xzT2VVNDVTeUU0VjhLV3M0ZEZHZ3dzdkJXLVZNNHJidlNnMjg1Wkw0WlM3QXhEcDQwNnlnZzctN25NUQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "9e2c3a2e492e",
+   "date": "2026-12-12",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Fed policymakers แสดงความกังวล inflation path อาจนำไปสู่ shock rate policy ที่ไม่คาดหวัง",
+   "title": "Fed policymakers express concerns about inflation path",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
+   "paywall": false,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e54cc372154b",
+   "date": "2026-12-12",
+   "tickers": [
+    "XAUUSD"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "macro",
+   "reason": "Gold rebound เนื่องจาก dollar และ Treasury yields retreat สะท้อนการไหลกลับมาหา safe haven",
+   "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+   "paywall": false,
+   "categories": [
+    "fed",
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b80f098eb479",
+   "date": "2026-12-12",
+   "tickers": [
+    "XAUUSD"
+   ],
+   "direction": "unclear",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "Gold Reserve ฟ้องสหรัฐฯ $1.2 billion จาก Venezuela mining deal stress เจาะ geopolitical exposure",
+   "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "efcae0c28f26",
+   "date": "2026-12-12",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "Goldman Sachs ถอน Bitcoin Premium Income ETF application ลดทางเข้าการลงทุนสถาบัน",
+   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e6e3392309cc",
+   "date": "2026-12-12",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Bitcoin miners หาญหากรรม hashprice ต่ำทำให้บาง operators ต้องขาย reserves หรือหมุนไป AI",
+   "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "6b605904961b",
    "date": "2026-12-11",
@@ -488,6 +738,101 @@
    "paywall": false,
    "categories": [
     "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "ab8cdf6842bb",
+   "date": "2026-12-11",
+   "tickers": [
+    "6758"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "regulation",
+   "reason": "Turkey สอบสวนข้อตกลง Sony ในการเข้าถึง music platform อาจส่งผลต่อรายได้จากสิทธิ์เพลง",
+   "title": "Turkey opens competition probe into Universal, Sony and Warner over music platform agreements",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcldSZlI1MXl5TTAtdWd5bTdGNUJGeXl5RVlvZ3d1WW1WY1pfZnVKbmszeHBndTM1UTZYckV0dmlWMl9uei1pNTZXYnNidi0yMkFzb2xIWk42dkdFamdVb29UMU5PNkhjbWdUSXBnbTFoMVIxN1RMN1ZqUHZnRjQ1UmFCM2drYm9tek15XzFwZGZvUkU1S0RGODRneEZGbVp2dDJDY0lUUEVQX2JtVi1Fb3kyS25fcDR3VDNlSFhlai1sV3JzUDRaMk93?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "bab94b5fe6f2",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "US House member เตือนว่า NVDA chips อาจไม่ถือตามข้อกำหนด export controls ก่อให้เกิดความเสี่ยงจากการควบคุม",
+   "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7a62da552930",
+   "date": "2026-12-11",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Starlink ไม่พึ่ง Falcon 9 แล้ว และ Super Heavy เตรียมไป KSC ชี้ให้เห็นความก้าวหน้า operational independence",
+   "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+   "source": "Ars Technica",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "265be7923828",
+   "date": "2026-12-11",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Capitol Hill ทำหลักฐาน NVDA ไม่ถือตาม export controls อาจทำให้สูญเสียตลาด China ในระยะยาว",
+   "title": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVi1DOVRvTjBkZUZTcXU5eG1WeDV6UURIeklCM1U0bXJIWWJDeHpuQk1ZbnF2M0Q3Y0w2Zm1rT3IwUFEzbEZ6QTA1RHVtaHZLZDg3MHZGOENPTEpURDVGNGJSaWI1NVVnaUV1ZTVPdXZwYU01NXNIeldzQ0NyemJBcnNlaUM0ZGFWNWhjZC16TTdpTEd0dUdZd0kwaUc5RDV5VWczNDFMSkpERVlZRC1lRXpsZDVtcTN4c1RVbmlCTWF3V00?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5f102e50d040",
+   "date": "2026-12-11",
+   "tickers": [
+    "SMR"
+   ],
+   "direction": "unclear",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "NuScale Power Corporation price data report ขาด context ทำให้ไม่ชัดเจนถึงข้อมูลพื้นฐานใดๆ",
+   "title": "NuScale Power Corporation (SMR) Stock Price and Data",
+   "source": "Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hS2loZWhJREZtWW1WdGt4YlFiQzNyUElUTDRKQVhDU3htOHp0bmhnNGpqMzVHT080T1F0UmR3c3ZMUDJxdF9EeTBPMzFxdl9rcGxIWHZ6SXZERGRkTWJyQTAyOG5QTDg?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
    ],
    "model": "claude-haiku-4-5"
   },
