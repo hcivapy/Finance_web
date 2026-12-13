@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:58:46Z",
+ "generated": "2026-12-13T10:47:13Z",
  "months": [
   "2026-09",
   "2026-10",
@@ -7,6 +7,25 @@
   "2026-12"
  ],
  "items": [
+  {
+   "id": "6d034afb13a6",
+   "date": "2026-12-13",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Bitcoin spot ETFs รับเงินไหลเข้า $571 million สะท้อนความต้องการสถาบัน",
+   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "64676ba67570",
    "date": "2026-12-12",
@@ -254,6 +273,25 @@
    "paywall": false,
    "categories": [
     "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1c9209a2c6cb",
+   "date": "2026-12-12",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "Fed Waller สนับสนุน rate hike quarter-point สะท้อน立場hawkish ของ FOMC",
+   "title": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEZReXh0Q19jZ3FuZVFQRE9UVEJTODJxYjdKeHBvd3lGb2lLamkzWjljakRDSHNwMnY5NG51LXhHRlpxa1c4OWtwTDEtdmd1Q0psa01yTjRTZDdEMXdrWThVdC1zZ0wxakF6ZlpUTHdXajA3M0QycHo1ZEl2RXF3cm9OZWFQcGFlaURvY1VDR2RHeDcxLWhoZm5LV0VrR3JiN2Nsd0JyVWdPblpqUkg2UjBRNjhmN3U2TThYTEZUdldGa1R1?oc=5",
+   "paywall": false,
+   "categories": [
+    "fed"
    ],
    "model": "claude-haiku-4-5"
   },
@@ -833,6 +871,25 @@
    "paywall": true,
    "categories": [
     "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "52870a942e4a",
+   "date": "2026-12-11",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Ledger พบข้อบกพร่องใน Bitcoin app รุ่นเก่า ต้องย้ายเงินหลบความเสี่ยง",
+   "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
    ],
    "model": "claude-haiku-4-5"
   },
