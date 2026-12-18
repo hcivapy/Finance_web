@@ -2,6 +2,236 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "c2b910026cbe",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Sembcorp signs power supply deal with Micron สำหรับ $1.9 billion project ซึ่งสนับสนุนความต้องการพลังงานของการผลิต chip",
+   "title": "Sembcorp signs power supply deal with Micron, announces $1.9 billion project",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZPZXRrY1lsRGFOZEFHbE9CcHhyamg1TnlfQWN1OGkzaGl2YVI5VUxpNEE0M3hzbExjNzBFQXRQeDR0UjRSNXZocFFSS2pibVhJM3hma3ZHMk1tVFczN3NZZVBaamRmeldxcW00b1J1N3l6YTFJYnJ6MzlLOUZHR1VGYTlxcTlkTS1ydXpsRUdkdlN0YTBCMHhYbGJRMnlzX214eFdKekhTeTgzdHZKWC1OeU5NQlI2a2Z0S3RpMnRsd2c?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "79ace54a39a5",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Micron flags pressure on chip demand จาก export controls และความอ่อนแอของตลาดจีน",
+   "title": "Micron flags pressure on chip demand from export controls, China weakness",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "09296a295102",
+   "date": "2026-12-18",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "H200 is most advanced chip US will sell to China แต่ limit จะสูงขึ้นตามข้อเสนอ",
+   "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "015f0e6458b5",
+   "date": "2026-12-18",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "New York City approves safety bill regulating Amazon package deliveries ซึ่งเพิ่มข้อจำกัดการบริหารจัดการ",
+   "title": "New York City approves safety bill regulating Amazon package deliveries",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjA1ZE8xVjNOR252czJueE91Sk42WWdsVzlHNWQteGdQaXdHNXAyaC1jWmpfd2ZpOUNfRzNyRFducmY1MTlwTjlHVDZ3SXRkd1VrUng4LXIyb2VxeGs0bU9hai1DeGNZNk5hMGJzNXFvMnBvXzQxNURwb01rMVVEdmxHeFplYmhxNXh1UkRWN3lNNDhyYnZPR0l2ZmFSdlRxdHJhNTdFQ29zcHNFLXJHTW9CR296czlVV0pZUGt5UUZhQQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2a038155dde7",
+   "date": "2026-12-18",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "US Senate panel threatens to compel Nvidia board to testify on China chip exports scandal",
+   "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "981305badd1c",
+   "date": "2026-12-18",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "US appeals court overturns $525 million patent verdict against Amazon ลดหนึ่งอุปสรรค",
+   "title": "US appeals court overturns $525 million patent verdict against Amazon",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "f19e1a2ffe42",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Micron secures more long-term sales commitments as memory prices climb แสดงความเข้มแข็งอุปสงค์",
+   "title": "Micron secures more long-term sales commitments as memory prices climb",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGtYUlpSV1lLRml3Q1lvV2JKR2RGbmJQOXE1b2lqWlFyM042ZUNHX0dVNFF3ZGJvUnBhSWpBa0tXVEs0eEtEeEJVazU5MVYxOUMzdDlTdnFGUWQ1NWJFemNSYXhuVlJFOXdLdzBBVk1FUkg3VEdrLWZqRzJqWXJaaEVrTXg5aUdYUVdicmNNeDBLS1BoY1EtUzhMWTNrT0dzeDFDcGJsRGk1RW00Z3JLY1lkOA?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "82a70d128d3d",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "Apple and Micron announce $8.5 billion deal for American-made memory ยืนยันความเข้มแข็งอุปสงค์ระยะยาว",
+   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+   "source": "Ars Technica",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRElmS2Q5dUxNN3o0NE5kUzBKeXhNTHdJX0Vob19uNnRzVmdKdjdzUEVqN1BWWFNjRWMwQ2k3c2pxLUJvVkltWldxU1NVYmdIcHpvRmp6aW0wSGVLYVNLWW81bGtSVG1ORGE5YVZHU1doV2lQZWgtU1E5dllpZ2szTlYtdDMtbmJ6S0lROEFfczZWVmhmRXBROS1rcHJrTmwxM3JndUt3MXdxSEZP?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "901b2fb11b87",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "Micron reported $47.21 billion profit Q1 and $36 billion buyback boost ยืนยันการเติบโตอัดฉีดด้วย AI",
+   "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e?mod=pls_whats_news_us_business_f",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "d6c7f916e609",
+   "date": "2026-12-18",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "importance": "medium",
+   "impact_area": "management",
+   "reason": "Nvidia files delayed 10-Q और awards CFO $15M retention bonus ชี้แนว management stability",
+   "title": "Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2d6a1f4dc4ae",
+   "date": "2026-12-18",
+   "tickers": [
+    "GEV"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "GE Vernova's dividend hike signals confidence in long-term growth prospects",
+   "title": "GE Vernova’s Dividend Hike Was Strategically Brilliant. Here’s Why.",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdHNlaTdZWnItVUF1Q1NYNTF0NG5US2dCUUhldW94M1pIOWU2TS03Uk9YLXNXaFlhS0tMS3lFemJCR0ZLb182OVVPS05HV3ZqdmltMFhlbDNrYUgtNmwxUE5kbTlvdS1qR2lJTVdybTRaUnF2TUJCSVFpMXp6eFlyeEp2RW1DQQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "880c8369d457",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "unclear",
+   "importance": "medium",
+   "impact_area": "margin",
+   "reason": "Micron expects low-20% bit growth through 2028 ด้วย flat 87% margins สะท้อนสภาวะตลาด",
+   "title": "Micron expects low-20% bit growth through 2028 while guiding flat 87% margins amid fab start-up costs",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4684181-micron-expects-lowminus-20-percent-bit-growth-through-2028-while-guiding-flat-87-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "05710da3ebc8",
    "date": "2026-12-17",
    "tickers": [
@@ -346,6 +576,103 @@
    "paywall": false,
    "categories": [
     "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "eb6f996f0b97",
+   "date": "2026-12-17",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "Micron deepens US chipmaking push with $25 billion New York investment เพื่อเพิ่มความจุการผลิต",
+   "title": "Micron deepens US chipmaking push with $25 billion New York investment",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "ae454587183b",
+   "date": "2026-12-17",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan highlights supply chain security risk",
+   "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5aeb1b22f66e",
+   "date": "2026-12-17",
+   "tickers": [
+    "RYCEY"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "competitive_advantage",
+   "reason": "Rolls-Royce hails durability improvements for Trent XWB-97 after ground tests เพิ่มข้อได้เปรียบแข่งขัน",
+   "title": "Rolls-Royce hails latest durability improvements for Trent XWB-97 after ground tests wrap up",
+   "source": "FlightGlobal",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQalc5Yl9iXzd3RDRKV19faHYyVmxhSy1KTGFDb0hsMHhvblRCVFFkUnloMC1halJHV2ZxbGMxblZscWFXS0hKSXg4MEgwUUNmRXYzSVNtSm5tSzNNZG5PbExxM3FnWk9wYl82OGpOUll5WTFIaFVhbThXUDZBVFRsODlYV2c4OGVESWwydnpRdjBZbXVBbW9NQlRYcGZUcEpwNmViU1RuR2xsdjB1TVZVNTNXYmtFanE0cUp0eElvOGRkajUtbktETmMtTktGelgwcGFvOERBaw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "4f5071f3fb4a",
+   "date": "2026-12-17",
+   "tickers": [
+    "6981"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Murata eyes more investment as AI MLCC orders overwhelm capacity สะท้อนความแข็งแรงอุปสงค์",
+   "title": "Murata eyes more investment as AI MLCC orders overwhelm capacity",
+   "source": "digitimes",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRnJ4TW1YWVFBcTBwVU1IeUN1Y3p4QndHMlE0cGdhSXR3RXFpQWVfbFI1N05xcTBxV2xpNWRobHEyNFpJY3N0MDhCS0ZWdVFvZGdWNDJ3STV4WDNsa3ExYjlpWWtyc3ZDb2Q1QUJMekdFQVBRc0tzbktsNkdnQXpUdzZiT0Y5OU1NVkpuOFpUX0JJNUE?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "f520c0b6f238",
+   "date": "2026-12-17",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "regulation",
+   "reason": "Google's $1 billion FTC settlement แสดงความเสี่ยงกฎระเบียบที่เพิ่มขึ้น",
+   "title": "Companies Are Revising Price Forecasts More Often, Contributing to Inflation’s Stickiness",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/cfo-journal/companies-are-revising-price-forecasts-more-often-contributing-to-inflations-stickiness-55d8d7b5?mod=pls_whats_news_us_business_f",
+   "paywall": true,
+   "categories": [
+    "watchlist"
    ],
    "model": "claude-haiku-4-5"
   },
