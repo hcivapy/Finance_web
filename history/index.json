@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T03:12:12Z",
+ "generated": "2026-12-19T03:05:47Z",
  "months": [
   "2026-09",
   "2026-10",
@@ -7,6 +7,222 @@
   "2026-12"
  ],
  "items": [
+  {
+   "id": "0f4f5900b620",
+   "date": "2026-12-19",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Microsoft ประกาศเร่งการ adopt post-quantum cryptography ให้เสร็จสิ้นป 2027 หลังจาก NSA warning เกี่ยวกับความเสี่ยงจาก AI",
+   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "110938ef1422",
+   "date": "2026-12-19",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Microsoft ถูกฟ้องร้องเกี่ยวกับเทคโนโลยีที่ใช้ใน AI processing chips",
+   "title": "Microsoft sued over technology used in AI processing chips",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSngwZ3F2QU5LNTMzZWotaGI0bElsQWsyTjZ3NmpncUdNVUxKd0dHT0IzVWhhY0JKSDQ1cFJ6SHg1S1Z5bzFtRDVmU0RybF9wMlg2TkxQOUxkaXBfaVBDTDhESmZMQUc2Ql9MSXZhanhZOUN6QUNicTd1OFdNTm55TTJwTkJVU3M2VHBIa3hXcUFVM1p0S29EV3I0TUZ4WVlTQ1lkcmR2YjkyQjdRc09fQQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "fd06bf6a22f7",
+   "date": "2026-12-19",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Commerce Department blacklist Megaspeed Indonesia และเอนทิตีเพิ่มเติมหลังจาก Lutnick Senate hearing เกี่ยวกับการ divert Nvidia chips",
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "27f399f1e7f8",
+   "date": "2026-12-19",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Micron คาดการณ์ว่า year-over-year revenue จะเพิ่มขึ้นเกือบ 3 เท่าในไตรมาส ปัจจุบัน ด้วยความต้องการ AI ที่แข็งแรง",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2a02b145eb89",
+   "date": "2026-12-19",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon ลงนามสัญญากับ Zipline เพื่อเพิ่ม drone delivery ตั้งแต่ปีหน้า",
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "ac1a2e00b63f",
+   "date": "2026-12-19",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Google เปิดตัว Gemini Helium ที่สามารถลดค่าใช้งาน coding tasks ได้ถึง 30 เปอร์เซ็นต์",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "52a2d3b8a366",
+   "date": "2026-12-19",
+   "tickers": [
+    "META"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Meta เปิดตัว Muse personal AI agent และ AI glasses พร้อมความสามารถ AI ใหม่ๆ",
+   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "source": "Meta Newsroom",
+   "link": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "c17a025625ec",
+   "date": "2026-12-19",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon วางแผนลงทุนในโครงการ Vistra Pennsylvania small nuclear reactors เพื่อพลังงาน AI",
+   "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "deals",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2a30801f6ed3",
+   "date": "2026-12-19",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Google ได้อนุมัติจาก Chile สำหรับ Humboldt Cable ไปยัง Australia",
+   "title": "Google Wins Chile Nod to Complete Humboldt Cable to Australia",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHlSYmRDeHhYckVWeC1hYks0eUhEU0kzRzIzTjY0WWhUbXJvaEhzOHJac2ktTXdnSmpfVkxLV21Ld016Y3FzTm9VU2VpSFZLeEx2MTFOZ184YmRTYkU5NzVwTlZObzhabGZ0czRhaXlPVV82TUVwalRvc2RWRDZfeGlMODU5QmZSLW5iMjFSY2VMZ3dxcThHRTlUYnJyOU1IaUlEdjlfNG5iVUdnenk2OEdR?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5fa8bb3cd44e",
+   "date": "2026-12-19",
+   "tickers": [
+    "META"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Meta จะแบ่งปันข้อมูล Muse ระหว่างแอปพ์เพื่อปรับปรุง ad targeting",
+   "title": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
+   "source": "The Information",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnprS3VSODdjNXdjR1RqeF9JNXJaUTgzRjZCOEwxT01WLWZFTFV4TjB4ZHp3UUczcW1pZ2FIQ1dXUFZWN2FKaWR3N3RqRk1wTE9XLTJvUlJRMUs4UjA5WWt6RFc3ZlRSVjBFZlE4ajFsa3YzT0JJc0x5MHNSWURBMHU0TG1Id25nemJhREpicFJHbGctNkZZVGx3?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "0635d515ba40",
+   "date": "2026-12-19",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "USSF ว่าจ้าง SpaceX และ ULA เปิดตัว GEO missions 5 ชุดภายในปี 2029",
+   "title": "USSF Taps SpaceX, ULA To Launch Five New Missions To GEO By 2029",
+   "source": "Aviation Week",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2RsWnNSaGZCRF82R0JSODIzcDY3MU9lZFM5WUNqZDZkcXJJZnFGbUJrWUxmbnE1ZUVHakVWV0FOZ0lIbDlZbWxTcXBieFZWcjZZS0plRnRGYnhYY2xEUEZCTEE0VGRRWWczbUczdlNRanpXRjZYcm5JdzdzeHUyRnRTbzczblVDcGwyX1RmM2NRN0FRbjQ4Nk82alQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "c2b910026cbe",
    "date": "2026-12-18",
@@ -234,6 +450,215 @@
    "paywall": true,
    "categories": [
     "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e373fa5ece7e",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Micron ตกต่ำจากความกังวลเกี่ยวกับความอ่อนแอของตลาด consumer และ regulations ที่กำลังจะมาถึงใน data center",
+   "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "f4a66281523b",
+   "date": "2026-12-18",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "SpaceX Starship และ Super Heavy v3 Booster บิน test flight ที่ 14 สำเร็จ",
+   "title": "The SpaceX Starship and Super Heavy v3 Booster lift off on its 14h test flight",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2Y1bjYyT1lBejljNkZoY2s5YmpKbXMzX0xOOFFKSm9aUXcyYTlpS0UyZUhHaU9STExOMDJkNi1mdHBlQUx6OGE3OEpfMHVTa3B3ODh1MHN3OWwyRXlUdDNYSHl1aUU5ZnBMQ1hXNjVRZk9hR0lwNTNua0xSd0VIRzBRdzBPWThyai1TLXNjM1F0UnZPWEh1VzBjTnduZGYtWmRyMGJyVnFUeW5w?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e6b79d22e244",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Micron CEO รายงานว่า data center demand ยังคงแข็งแรง สูงกว่าการคาดการณ์",
+   "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3AyaGFMRURCUWwzZ0RJMGkxM3RpRXZPaHRYODRyNnFHVlBDZTVlOHA0eUJmWFVJZFhfdmFHNmxBRXdTTXZ3SV9jRHI0XzlYdFFjUndsS3hxWWRTQUgxOUxydTNDSjVIT0NJaXlBYVpMblZ1RlI3bk5RS2czVWRQcQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7ba3edfcdff4",
+   "date": "2026-12-18",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Nvidia ร้องขอให้ cloud providers ตรวจสอบลูกค้าเพื่อให้ปฏิบัติตามมาตรการควบคุมการส่งออก",
+   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "09618a110f7b",
+   "date": "2026-12-18",
+   "tickers": [
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Meta แพ้การทำให้เป็นโมฆะคำพิพากษา Ofcom's Online Safety Act ซึ่งเรียกเก็บค่าปรับ",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yNEszREUzVEJIc3ZoY1ZQeXQ0RVFfa19heWJWZjNZNVNFRFBST3lwbDVqYmtwRDFWUlJDRkFNSl9iZUd1TElGTnJ1dEtkNEw0OUNxWWVnelBfMjA?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "993484efad68",
+   "date": "2026-12-18",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Nvidia ตัด CEO Jensen Huang compensation เป็น $1 และเปิดเผย legal challenges ใหม่",
+   "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5fd2d6b18b8f",
+   "date": "2026-12-18",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "CMA CGM วางแผนขยาย Port of L.A. terminal 1 พันล้านดอลลาร์",
+   "title": "CMA CGM Plans $1 Billion Port of L.A. Terminal Expansion",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/logistics-report/cma-cgm-plans-1-billion-port-of-l-a-terminal-expansion-c80d034f?mod=pls_whats_news_us_business_f",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "59feeb066bde",
+   "date": "2026-12-18",
+   "tickers": [
+    "RYCEY"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Rolls-Royce แปลงผนึกสายธุรกิจต่างๆ เพื่อการเติบโต",
+   "title": "Transforming Rolls-Royce’s Business Lines",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/cfo-journal/transforming-rolls-royces-business-lines-0ac02151?mod=pls_whats_news_us_business_f",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a085b46bcdb4",
+   "date": "2026-12-18",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "SpaceX พยายามโยก booster rocket ในการทำ catch ซึ่งเป็นก้าวใหญ่สำหรับเทคโนโลยี",
+   "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0NOd1FlSVQ0aVlXaVdZSTB0QVczVnZyTldsRkk2aW82NHV5N1JRSWxWRmtiLWhPc2RMaGNDcmRPY3ljSVBMSExnbElTNi1CNjV2VjhyRUhpN1NvRTF4TmI3NmtzeC1ua2VTbW5qa09xZTh4Vm82anB3d1lacUh1dHFjNXlONGgyOVZPeEFaSzBaX0llUl9yQi1sTllQSEpub2x3a2piRERkZF9qS3ZPM3pDU1lPUUl1dWtfdHBkcUdBUUJYZ01sRzc4ZlZ4dw?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b11b762439ac",
+   "date": "2026-12-18",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "BOJ ยกอัตราดอกเบี้ยเป็นระดับสูงสุด 31 ปีท่ามกลางความกังวลด้านอัตราเงินเฟ้อ",
+   "title": "BOJ raises interest rates to 31-year high",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFQwaFZrcVN3Yk0wTXpJRzZzMlNvdDFqRXUtMnhzMWx3Nzc5R0NsWnZDQVNGUk1feGc5Tl93NWs4SGV0bU5MUEJGbXNqc2lQUFhXOFYzdTUxXzlPVENWRTVOTkgzeTgwNWprMWducU1uVWk2NktIVVpTN2dKQUIxRGU4bWpFUktSM04wYWJoa08?oc=5",
+   "paywall": false,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2f27993b68b5",
+   "date": "2026-12-18",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Bitcoin developers เผยแพร่ Waystone quantum upgrade proposal เอกสารแก้ไขลบ Tripwire feature",
+   "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
    ],
    "model": "claude-haiku-4-5"
   },
@@ -679,6 +1104,44 @@
    "paywall": true,
    "categories": [
     "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "660353a49d7f",
+   "date": "2026-12-17",
+   "tickers": [
+    "6981"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Japan's Murata มองหา AI agents เนื่องจากอุปกรณ์อิเล็กทรอนิกส์มีความซับซ้อนมากขึ้น",
+   "title": "Japan's Murata eyes AI agents as electronic devices become more complex",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVhDQ0Q4S3BBUVczV2x1cFJWSF90bzRlcFI0NWYxRlM5am9VUndRRDN3VDFvdF9lcDJ0QlVTdHpvOVNfeEZKcGp4cWdGY3dXWV92aVIwVjNHS0ZVWUo2NFVkVVZZejBkNlRLTW5TenZrQWNwd1BCRmp6dzdacUdTZDJXdEtvOHRGSGpiZDJiMHRydmNRLXBKaXZ4SmpMaURQcVI2ejhEdXNQWW56bVdSLXNLTk8yYkE4RVVBQ0pNbTg2b3Izb0ZORVU0akdFdk9SZEMySWhR?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "c70130a48372",
+   "date": "2026-12-17",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "Taiwan ยกอัตราดอกเบี้ยมาตรฐานเป็นครั้งแรกใน 3 ปีเพื่อควบคุมอัตราเงินเฟ้อ",
+   "title": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlE2MkJOQzVnd0M4U3o5aUplYktCYUctU0xFOHRSOWo2V1NpdTVuSzZUN1lXaEtFQmtZVVIwRlBzdVpOSnFhNlZ6Vk5IMDBiYzl6T1pJaWJ0SUU2RlMxb01XTlFxMTRjMXNNNHQ0UlFSc1pSaWVfdnIzNXRqM2tKRi01bEVNMFR1cEhjOTQtLTBtZkFpb2NRSmtR?oc=5",
+   "paywall": false,
+   "categories": [
+    "fed"
    ],
    "model": "claude-haiku-4-5"
   },
