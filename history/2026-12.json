@@ -2,6 +2,25 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "9b86491fa44a",
+   "date": "2026-12-20",
+   "tickers": [
+    "TSM"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "TSMC กำลังขยายการผลิตในฟีนิกซ์เพื่อเป็นศูนย์กลาง microchip ของสหรัฐฯ เพิ่มความสามารถ manufacturing capacity",
+   "title": "How TSMC is turning Phoenix into nation's microchip capital",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "0f4f5900b620",
    "date": "2026-12-19",
    "tickers": [
@@ -214,6 +233,160 @@
    "categories": [
     "watchlist",
     "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "9dabbc480c37",
+   "date": "2026-12-19",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon Leo เสร็จสิ้นตารางการเปิดตัว 2026 ด้วยภารกิจ Falcon 9 ขยาย satellite constellation",
+   "title": "Amazon Leo finishes 2026 launch schedule with Falcon 9 mission",
+   "source": "SpaceNews",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSENCcHd4YW9UV0FFV1huMGRaQnZQeFhNc2hDdXB2TFFPeDFhLWlpTnJUN09WZzlLTjNkTWoyLTFaMkJIWlBwcmZkeFVtN0VYekRwZFhhTzVPWWk5cng4b2ZweWhUdWtUeHp3cUZDQTk2ejJKMUdIZS1GeVQ0S1BQSFZGMUJ5NnAxQVVwX0F3?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "4cd097ffab4d",
+   "date": "2026-12-19",
+   "tickers": [
+    "6981"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Murata Manufacturing จะเพิ่มการลงทุน MLCC เพื่อรองรับความต้องการ AI ที่เพิ่มขึ้น",
+   "title": "Murata Manufacturing stock: AI demand may lift MLCC investment",
+   "source": "AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEFRYnVyd2x3Ym94UEtSTmxnUnZMQjNXaXl0RVpqNkRkSWtQNElrRjY0ZzZUaXFDYjJrcVNjMU01M3l1RlBWU1F5RzB1Ty00aHpCcDJqb1F3bG0zLVYwbHhoZkJPQlNkUlMwclFyVDJRaUJ5OHZsOFVabERLdmVjc2QzWGxBdnQ3X0VSaUtLTnI3a2JqckFza0tOX1hCcEg5SE1MekJtckZ3MWdGaEhPVXZKWkpxMlJuYmZnZzNmc3Rudw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "73c56df5a73f",
+   "date": "2026-12-19",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Micron เตือนเกี่ยวกับการจำกัด memory supply แม้มีการ earnings beat ที่แข็งแรง",
+   "title": "Micron’s Memory Supply Warning Spoils Investors’ Buoyant Mood",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0xoY0Q5cXRneDVjYXp4dmhiZ0JvMHdSVlpxQkF5eVNEaUtsQ3VZNXYtN29YdndaZ0hsaEV0aXl6cEt6b2ZEZ2ZvblR4Q2NZR1BCanpyeVdjYzEyb2ZDWkdvZXVOS202ckhsTjhCVWtBNF9QSVRoWEdMeVA5VWVRZ09wRTg3UmZMU2lCZ3Vkdm04Wm1yRlloTDhBaG1ZSUJ1SEhkRGx6Z3VZb0ZnY0lrTnJXU0M?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "0ac178590fc9",
+   "date": "2026-12-19",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "unclear",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "Texas outgoing GOP administration พิจารณาขายที่ดินรอบหาดสาธารณะให้ SpaceX แต่สถานะยังไม่ชัดเจน",
+   "title": "In Texas's lame-duck season, an outgoing GOP administration is moving to sell SpaceX the park around a public beach",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOTBWdlRXdUtQTUgzc1NZbTVUcmVnMlpKckRkRUZSZFJTUkhmZ0NEdWdpSU92ZmdLbVRGZy11elhCZW1rNHF1cGQtSzYtUmdCT3Nqc2VVWEg5YkgtdzJubF83Mlo1OFZTY2VPNGtRcFRhSUFaenBaQ2c2VV8zajUzR0NHS2N5dFN3UW13Sg?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "0a5faf4b6e49",
+   "date": "2026-12-19",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Howard Lutnick เรียกร้องให้ Nvidia ติดตั้ง GPS ใน AI chips เพื่อปิดใช้งานหากส่งไปจีน ส่งผลต่อ export controls",
+   "title": "Howard Lutnick wants Nvidia to install the equivalent of GPS in its AI chips and shut them down if they reach China",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmNZNy1UNDBMWlh3a0ZJSzdXT2RKVTV1S2xpM21FTk9zUUFPX05mY0hTQnl5UnVpX3gwdlU1VTZzTUFWLU1PdF9PaDl6bWs4NzNEUUJ1V0M2REx1UkR0aXY4TWdGOHFHb240UE5YMHlrY2ZCeHhEdzdjdThFNUdVa2VFM214SC1uNklwVTRHMV9DU2lkdEY0MEk3cFJZSDVudkk4MHdwV1dRRW9ybl9KYlNUaXRpVjd2cHhocWtqVQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "11d087b7ed9b",
+   "date": "2026-12-19",
+   "tickers": [
+    "6758"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "SoftBank และ Sony-backed venture พัฒนา sovereign physical AI models สำหรับญี่ปุ่น เปิดตลาดใหม่",
+   "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObjNIS2FlOWtSSjB6VEFvNzdTYk9aRG4wcmV0dV9hZXZBRjBGQ1J4NFEyZEVFY0JUX0hsR2xPTF9jTHZ6ZVBmUWYwWWphZFdnRnBVbjBuc1FheEpvc2FjTkJfZ3hjNFFTaTJ4Y3lEbkZ2UFU5MDB1REI2cEd1aDRDc05VRjdNT2pxWkxoSHE2OHljRmNZaVRmakdaZVZMVS1BbnU5TnNuQkpuM21GSEtUTkEzX0pXLURzY3JnZ1kwRmhnbzNHN3FSRVVjYXVBbURFRENtODNJbVJieTVw?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "489339f6865e",
+   "date": "2026-12-19",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "unclear",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "Bitcoin developers แก้ไข quantum upgrade proposal หลังจากการวิจารณ์จากชุมชน",
+   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "661e7df0338b",
+   "date": "2026-12-19",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Texas นำระเบียบค่าธรรมเนียม power grid ใหม่สำหรับ Bitcoin miners เพิ่ม electricity costs",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
    ],
    "model": "claude-haiku-4-5"
   },
@@ -653,6 +826,45 @@
    "paywall": false,
    "categories": [
     "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "d485c60f6b91",
+   "date": "2026-12-18",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "Micron ประกาศแผน $100 billion เพื่อสร้าง AI chip manufacturing hub ในนิวยอร์ก สะท้อนการเพิ่มทำลายความสามารถในการผลิต",
+   "title": "Micron’s $100 billion plan to turn New York into an AI chip hub",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ3o5c1FzUzNHQmxSS2RDdXhhcWREbkJ6YUpHUlhMVGdVam1HNVZfazRGbHJoNkJDY1FwOUV2N1ktVGw1TDBlOEpOZVJTM0tTaTc4ZUc5YWl0QXU4RVgtV3hCSTNXY3dVSGxuRlBoV0s5X0JTVE9zSUk5SW9aY0VIQ0FSMEZEZHdjTlVUajVmWjlzN3BNRXdGaUU0LTF6LVd6ZzhDTlMtbw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "eca28680ccf7",
+   "date": "2026-12-18",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Amazon ลงนามสัญญา partnership กับ Zipline สำหรับ drone delivery ครั้งแรก",
+   "title": "Exclusive: Amazon taps Zipline for its first drone delivery partnership",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxKQXpjMEQ2bU1iWEF5YWd6eXN1YVZLVnQtUC1SMEdtdVVlLWtmWFpVNTlGV3RUSkoyWWJQU0FWRktsa2pKaFc3bldGUUN2Wk9OYUFxSlNKN013aG9HcnFsZWlxc2RnS0JPWDFqYmY0cTcyRmNrVVd3eTRKNDFNVDJiOXlkT1l1eTY2RUFneHd2Sno2?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
    ],
    "model": "claude-haiku-4-5"
   },
@@ -1136,6 +1348,26 @@
    "paywall": false,
    "categories": [
     "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "039a74361f7d",
+   "date": "2026-12-17",
+   "tickers": [
+    "ASML"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "BAE ลงทุนใน ASML-linked startup พัฒนา secure chips หนุนการแข่งขัน",
+   "title": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlBhZVZXY051WllrUUstRFRuMmp3aWFOTkFGWmFjZi1iQzU4NzR5QXhvMFYzT29GbkFuanVjZzFVY3JXUDZZaTZGVDVFdk0zM2VYMjdVYm51cTRORk43dHkySHVmWFhCQUtWdHc2dlZOTGpRR2k2azNsSUhyT1NuQjlKaHFqZ3FSYWVETmdRVjh6QzY1X2RBTms5czNPeFp2VjRBOGR4dDlSRzVub3c?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "deals"
    ],
    "model": "claude-haiku-4-5"
   },
