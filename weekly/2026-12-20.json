@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-20",
+ "period_start": "2026-12-13",
+ "period_end": "2026-12-19",
+ "generated": "2026-12-20T04:27:58Z",
+ "news_count": 174,
+ "model": "claude-sonnet-5",
+ "summary": {
+  "headline": "สัปดาห์แห่งการลงทุนขยายกำลังผลิตชิปในสหรัฐฯ ควบคู่กับแรงกดดันด้าน regulatory และ governance ต่อ Nvidia",
+  "overview": "สัปดาห์นี้มีข่าวเชิงบวกด้าน capacity expansion เด่นชัดจาก TSMC และ Micron ที่ประกาศลงทุนขนาดใหญ่ในสหรัฐฯ พร้อมดีล Apple-Micron มูลค่า $8.5 billion อย่างไรก็ตาม Nvidia เผชิญแรงกดดันหลายด้านพร้อมกัน ทั้งการหยุดส่งออก AI chips ไปจีน การสอบสวนจาก New York AG เกี่ยวกับ CEO Jensen Huang และการตรวจสอบจาก Senate เรื่อง chip smuggling ขณะที่ Google ยอมจ่าย $1 billion settlement กับ FTC เรื่อง AI ในโรงเรียน ด้านมหภาค ธนาคารกลางหลายแห่ง (Fed, Taiwan, BOJ) ส่งสัญญาณ hawkish ต่อเนื่อง",
+  "companies": [
+   {
+    "t": "NVDA",
+    "direction": "mixed",
+    "summary": "Nvidia เผชิญแรงกดดันด้าน export controls อย่างหนัก หยุดส่งออก AI chips บางรุ่นไปจีน ถูก New York AG สอบสวนกรณี CEO Jensen Huang และถูก Senate เรียกให้ board ชี้แจงเรื่อง chip smuggling รวมถึงมีการพบ chip ที่ถูกขโมยมูลค่ากว่า $200 million แต่ขณะเดียวกันมีดีลเชิงบวก เช่น Anthropic เตรียม financing $17 billion เพื่อซื้อชิป Nvidia และการให้ Amazon ผ่อนชำระค่าชิปนาน 364 วัน"
+   },
+   {
+    "t": "MU",
+    "direction": "mixed",
+    "summary": "Micron ประกาศดีล partnership กับ Apple มูลค่า $8.5 billion สำหรับ memory chips ที่ผลิตในสหรัฐฯ พร้อมแผนลงทุน $25 billion ในนิวยอร์กและแผนรวม $100 billion เพื่อสร้าง AI chip hub ผลประกอบการ Q1 แข็งแกร่งพร้อมเพิ่ม buyback $36 billion แต่หุ้นปรับตัวลงจากความกังวลเรื่องตลาด consumer ที่อ่อนแอและ regulation ด้าน data center รวมถึงแรงกดดันจาก export controls ต่อความต้องการจากจีน"
+   },
+   {
+    "t": "TSM",
+    "direction": "positive",
+    "summary": "TSMC ยืนยันแผนสร้างโรงงานชิปมูลค่า $22.6 billion ในรัฐ Texas สหรัฐฯ เพื่อขยายกำลังการผลิตขั้นสูง พร้อมขยายฐานการผลิตในฟีนิกซ์ให้เป็นศูนย์กลาง microchip ของสหรัฐฯ"
+   },
+   {
+    "t": "GOOG",
+    "direction": "mixed",
+    "summary": "Google ยอมจ่าย $1 billion settlement กับ FTC และอนุญาตให้โรงเรียนปิดการใช้งาน AI ใน Search หลังถูกฟ้องร่วมกับบริษัทอื่นเรื่องความปลอดภัยของ AI แต่ขณะเดียวกันเปิดตัวโมเดลใหม่ Gemini Helium และ Titanium cybersecurity model เพื่อแข่งขันด้าน AI agent และ cyber security"
+   },
+   {
+    "t": "META",
+    "direction": "mixed",
+    "summary": "Meta ถูกฝรั่งเศสปรับ €275 million ฐานใช้อำนาจเหนือตลาดโฆษณาออนไลน์ และแพ้คดีค่าปรับจาก Ofcom รวมถึงถูกอังกฤษสั่งเปิดให้ rival AI agents ทำงานบน WhatsApp แต่ก็มีความเคลื่อนไหวเชิงบวก เช่น เปิดตัวฟีเจอร์ความปลอดภัยสำหรับวัยรุ่นหลัง settlement $18 billion และได้รับอนุมัติพลังงานสำหรับ data center ขนาดใหญ่ในลุยเซียนา"
+   },
+   {
+    "t": "MSFT",
+    "direction": "mixed",
+    "summary": "Microsoft เผชิญปัญหาด้านความปลอดภัยจาก flaw ที่ถูกแฮกเกอร์ใช้โจมตีหน่วยงานรัฐและถูกฟ้องร้องเรื่องเทคโนโลยี AI chip แต่ก็มีความเคลื่อนไหวเชิงบวก เช่น เร่งแผน post-quantum cryptography ให้เสร็จปี 2027 และ Copilot มีผู้ใช้งานรายสัปดาห์ถึง 80 million ราย"
+   },
+   {
+    "t": "ASML",
+    "direction": "mixed",
+    "summary": "ASML ถูกดึงเข้าไปในประเด็น export controls ต่อจีนที่อาจถูกหยิบยกใน G20 แต่ก็ได้รับผลบวกจากการที่จีนยกเลิก sanctions ต่อ supplier ในห่วงโซ่อุปทานของ ASML ซึ่งเปิดโอกาสทางธุรกิจในจีนมากขึ้น"
+   },
+   {
+    "t": "AMZN",
+    "direction": "mixed",
+    "summary": "Amazon เผชิญแรงกดดันจากกฎหมายใหม่ของ NYC ที่อาจกระทบโมเดล delivery ต้นทุนต่ำ และแพ้คดีเรื่อง NLRB แต่มีข่าวบวกหลายด้าน เช่น ดีล laser chip กับ STMicroelectronics, ความร่วมมือ drone delivery กับ Zipline, การได้รับผ่อนชำระค่าชิปจาก Nvidia, แผนลงทุนโครงการ nuclear ของ Vistra และการชนะพลิกคำตัดสินคดีสิทธิบัตรมูลค่า $525 million"
+   },
+   {
+    "t": "AVGO",
+    "direction": "positive",
+    "summary": "มีรายงานว่า SpaceX กำลังพัฒนา AI chip ทางเลือกร่วมกับ Broadcom เพื่อลดการพึ่งพา Nvidia ซึ่งเป็นสัญญาณบวกต่อโอกาสทางธุรกิจของ Broadcom ในตลาด AI chip"
+   },
+   {
+    "t": "CRM",
+    "direction": "positive",
+    "summary": "Salesforce ขยาย Marketing Cloud เพื่อช่วย CMO ใช้ AI ร่วมกับทีมงานมนุษย์ได้ดีขึ้น"
+   },
+   {
+    "t": "GEV",
+    "direction": "positive",
+    "summary": "GE Vernova ประกาศเพิ่ม dividend เป็นสองเท่า สะท้อนความเชื่อมั่นต่อผลประกอบการและแนวโน้มการเติบโตระยะยาว"
+   },
+   {
+    "t": "SPCX",
+    "direction": "mixed",
+    "summary": "SpaceX เผชิญแรงกดดันด้าน regulatory จากการที่ EU เล็งคว่ำบาตร Starlink ในรัสเซีย และ House Democrats พยายามระงับเงินทุนของรัฐบาลกลางจนกว่าการสอบสวน Starlink ในยูเครนจะเสร็จสิ้น รวมถึงถูกฟ้องร่วมกับบริษัท AI อื่นเรื่องความปลอดภัย แต่ก็มีข่าวบวก เช่น ได้รับใบอนุญาตให้บริการ Starlink ในซีเรีย ทดสอบบิน Starship สำเร็จ และได้รับสัญญาภารกิจ GEO จาก USSF พร้อมการพัฒนา AI chip ร่วมกับ Broadcom"
+   },
+   {
+    "t": "6758",
+    "direction": "positive",
+    "summary": "Sony ร่วมกับ SoftBank พัฒนา sovereign physical AI models สำหรับญี่ปุ่น เปิดตลาดใหม่ด้าน AI infrastructure"
+   },
+   {
+    "t": "6981",
+    "direction": "positive",
+    "summary": "Murata เล็งลงทุนเพิ่มเติมด้าน MLCC และ AI agents เนื่องจากความต้องการจาก AI ที่เพิ่มขึ้นจนล้นกำลังการผลิต"
+   },
+   {
+    "t": "RYCEY",
+    "direction": "positive",
+    "summary": "Rolls-Royce ได้รับการลงทุนจากสหราชอาณาจักรมูลค่า £600 million และสัญญา $773 million เพื่อขยายการผลิต submarine reactor core ภายใต้โครงการ AUKUS พร้อมความคืบหน้าด้านเทคนิคของเครื่องยนต์ Trent XWB-97"
+   },
+   {
+    "t": "BTCUSD",
+    "direction": "mixed",
+    "summary": "Bitcoin spot ETF มีเงินไหลเข้า $571 million ยุติสถิติไหลออก 6 สัปดาห์ติดต่อกัน แต่มีข่าวลบจากช่องโหว่ security ใน Ledger ที่กระทบผู้ใช้ Taproot และการที่ Texas เริ่มเก็บค่าธรรมเนียม power grid ใหม่กับ Bitcoin miners ขณะที่ชุมชน developer ยังถกเถียงข้อเสนอ quantum upgrade"
+   },
+   {
+    "t": "XAUUSD",
+    "direction": "mixed",
+    "summary": "ราคาทองคำผันผวน ลดลงจากความแข็งแกร่งของ dollar และการคาดการณ์ hawkish Fed รวมถึงธนาคารกลางออสเตรเลียลดทุนสำรองทองคำ แต่ภายหลังมีการรีบาวด์เมื่อตลาดประเมิน Fed rate outlook ใหม่"
+   }
+  ],
+  "macro": "ธนาคารกลางหลักส่งสัญญาณ hawkish พร้อมกัน โดย Fed's Waller สนับสนุนการขึ้นดอกเบี้ย quarter-point ขณะที่ไต้หวันขึ้นดอกเบี้ยครั้งแรกในรอบ 3 ปี และ Bank of Japan ขึ้นดอกเบี้ยสู่ระดับสูงสุดในรอบ 31 ปี เพื่อรับมือกับแรงกดดันด้านเงินเฟ้อ",
+  "crypto_gold": "Bitcoin ได้แรงหนุนจากเงินไหลเข้า ETF กลับมาเป็นบวกแต่ยังเผชิญความเสี่ยงด้าน security และต้นทุน mining ที่สูงขึ้นในเท็กซัส ส่วนทองคำเคลื่อนไหวผันผวนตามทิศทาง dollar และการคาดการณ์นโยบายของ Fed",
+  "watch_next": "ติดตามผลการตัดสินใจของ Trump เกี่ยวกับ export controls ต่อ ASML ในเวที G20, ความคืบหน้าการสอบสวน Nvidia โดย New York AG และ Senate, รวมถึงผลกระทบของกฎหมาย delivery ใหม่ของ NYC ต่อ Amazon"
+ }
+}
