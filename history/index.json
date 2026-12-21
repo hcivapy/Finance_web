@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:50:49Z",
+ "generated": "2026-12-21T03:07:07Z",
  "months": [
   "2026-09",
   "2026-10",
@@ -7,6 +7,121 @@
   "2026-12"
  ],
  "items": [
+  {
+   "id": "238ac307948d",
+   "date": "2026-12-21",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "US Senate ผ่านกฎหมายควบคุมการส่งออก AI chip ที่เป็นอุปสรรคต่อ Nvidia",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e2fdaee5856c",
+   "date": "2026-12-21",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "regulation",
+   "reason": "Alphabet จ่ายภาษี EU 362 ล้านดอลลาร์นอก Ireland สะท้อนการตรวจสอบหนักขึ้น",
+   "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "03a672c4350d",
+   "date": "2026-12-21",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Nvidia พัฒนา research centre กับ Sheba medical center Israel เพิ่มโอกาสรายได้ใหม่",
+   "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "56674c7040dc",
+   "date": "2026-12-21",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Megaspeed ลูกค้า Nvidia อาจเผชิญการดำเนินการเพิ่มเติมของ Singapore สำหรับการหมุนเวียน chip",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "89a14e0c3f53",
+   "date": "2026-12-21",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "SpaceX ยกเลิกทดสอบ Starship เนื่องจากรั่วไฟของระบบ propellant",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a1ead771682b",
+   "date": "2026-12-21",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Nvidia ขยายการขายที่ China ผ่านวิธี compliance shortcuts ก่อนการตรวจสอบ",
+   "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+   "source": "WSJ",
+   "link": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=pls_whats_news_us_business_f",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "9b86491fa44a",
    "date": "2026-12-20",
@@ -21,6 +136,44 @@
    "source": "Axios",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
    "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a0c1d3daebd3",
+   "date": "2026-12-20",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "วิกฤตน้ำ Amazon ส่งผลต่อการขยาย data center Brazil ของ Amazon",
+   "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVW5HdVhmTWJ6MmRwSGtWeWdNNjZHMDJUenQwazJUbWlVVUE4S2RDTjZpVlc0alk0R3ZkdGxnU1c1YWRyUk4weVVsbUxYWlFyM0lieE8zMWdfdFdfOWZlRUpwTlUzQVNpMWNiYk4ySkNEeHlXX192WnhZdUtPb3A0ZUNZUWpTYWZ0aF9wVnEyclVCMlBpT2JaUnVFZU5FaDFUc25sZ1hjbWlWMXNxUEdNX1N5aXNtRjZnb3p2d2pheTQ4VkFnd0VxeU1n?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "dd44c4ad3984",
+   "date": "2026-12-20",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "Micron คาดจะมี operating profit เป็นอันดับสอง S&P 500 หลัง Nvidia ในปีหน้า",
+   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "paywall": true,
    "categories": [
     "watchlist"
    ],
