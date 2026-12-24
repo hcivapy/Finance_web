@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T04:01:32Z",
+ "generated": "2026-12-24T04:06:31Z",
  "months": [
   "2026-09",
   "2026-10",
@@ -7,6 +7,220 @@
   "2026-12"
  ],
  "items": [
+  {
+   "id": "885f26f43af3",
+   "date": "2026-12-24",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "SpaceX ลดความเร็ว Starlink ที่ Ukraine เพื่อป้องกัน unauthorized drone use ส่งผลต่อระบบสินทรัยที่สำคัญต่อการป้องกันประเทศ",
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "75f4f704a34e",
+   "date": "2026-12-24",
+   "tickers": [
+    "GOOG",
+    "META",
+    "SPCX"
+   ],
+   "direction": "unclear",
+   "importance": "low",
+   "impact_area": "regulation",
+   "reason": "US senator ระบุคำเตือนต่อ Meta, Google, OpenAI, SpaceX เกี่ยวกับการตอบแทน whistleblower ซึ่งอาจส่งผลต่อการเก็บรักษา talent",
+   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a7e81de61097",
+   "date": "2026-12-24",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "other",
+   "reason": "SpaceX สำเร็จโครงการ historic double catch ของ Starship rocket ซึ่งสำคัญต่อเป้าหมาย reusability และทำให้บิน cheaper",
+   "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWszSXRKUlQ1cDZhR2JiR01XSDhMUWFlekdDM2JzYVJ4Vl9ISko0NXVZd2plQ1R2S1RlSUdiZ1czMldIQ0FuS1lrNFFHT3pERGQwT3QzRlRFR3gzLUt6REIyWXlaVzc0MW4zbnJObVkwR3dPLWtCZENCa01FY0IwUGN1NFlDZy1EWkE?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "e42d687ffe53",
+   "date": "2026-12-24",
+   "tickers": [
+    "ASML",
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "ASML ทำการ lobbying push เพื่อต่อต้าน US legislation ที่ระบุ Nvidia ซึ่งอาจจำกัดการขายเครื่องผลิตชิปในจีน",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5fc33f60a805",
+   "date": "2026-12-24",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "US และ China ตกลงขยาย trade truce เพิ่มอีก 6 เดือน ลดความเสี่ยง tariff ของ Nvidia ใน China market",
+   "title": "US and China Agree to Extend Trade Truce",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a43d70900f4e",
+   "date": "2026-12-24",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "US export controls ใหม่เข้มข้นต่อ AI chips ทำให้ outlook ของ Nvidia ในจีน หมดหวัง อย่างมากขึ้น",
+   "title": "Is this the end for Nvidia in China?",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "9ffcc8a0c3a9",
+   "date": "2026-12-24",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Broadcom stock ได้ upgrade เป็น Buy ถึงแม้จะตกในช่วง chip export curbs จึงสะท้อนมูลค่าซ่อน",
+   "title": "Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy.",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWhzeGpTZlpKWjVRYjhzZ3ltSWU5dmJLemFkcGNoWWI1Uy1VNWpIcmN0X2wzZm5rOTFTSFItdVcwODg2ZUI4TXRtMW5TOHZ4TXZfN2xpQ0YzUTRxNzFTbmJVQWtkRmhlYnlyZHVqSnBHUFZFYXJ1aVc5RG8xSGdxaVRrSEpGdi11VkdJ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "06888475971d",
+   "date": "2026-12-24",
+   "tickers": [
+    "XAUUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Gold near one-month low ตามการ Fed rate-hike bets แม้ว่า soft inflation data จะโรยตัวลง",
+   "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+   "paywall": false,
+   "categories": [
+    "fed",
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "5f6377327a4f",
+   "date": "2026-12-24",
+   "tickers": [
+    "XAUUSD"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "macro",
+   "reason": "Gold edge lower เนื่องจากผู้ค้าประเมิน Fed interest-rate path หลังข้อมูล US consumer spending pickup",
+   "title": "Gold Edges Lower as Traders Assess Fed Rate Path After US Data",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+   "paywall": true,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "d3f6532853ef",
+   "date": "2026-12-24",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "unclear",
+   "importance": "low",
+   "impact_area": "other",
+   "reason": "SK Hynix commit $10 billion ให้กับ AI และ semiconductor fund เพื่อเข้า capitalize market opportunity",
+   "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+   "paywall": true,
+   "categories": [
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "3d12bc8cabfc",
+   "date": "2026-12-24",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Bitcoin trade near $47K ตามคาดการณ์ rate hike 85% แต่ Bitcoin ETF outflows ถึง $2 billion ใน December",
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "e6d29fdd86d7",
    "date": "2026-12-23",
@@ -177,6 +391,122 @@
    "paywall": true,
    "categories": [
     "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1c63398cf751",
+   "date": "2026-12-23",
+   "tickers": [
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Meta smart glasses อาจเผชิญการแบนใน Netherlands เนื่องจากความกังวล privacy ที่อาจส่งผลต่อการขยายตัวในยุโรป",
+   "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "919de59f0b89",
+   "date": "2026-12-23",
+   "tickers": [
+    "NVDA",
+    "SPCX"
+   ],
+   "direction": "unclear",
+   "importance": "high",
+   "impact_area": "other",
+   "reason": "SpaceX กำลังซื้อชิป Nvidia มูลค่า $250 billion แต่ Wall Street ไม่ร่วมสนใจในข้อเสนอนี้",
+   "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN2NfNTV5bFVuclBmd1M2dmY3T0hCSEk2aU9rUlBveW9Mb0RPVkRnVy1vamp6dzZmd3BCSTVUcER1TEVyWm1JWnJlbVRHS2NzTTRiVkJZUnJhc2NadDZSS2RrSnZoVzRkRjUxQ0tLWml6THhUamdHNFdQRVlObE42SGRzaFpybTJncFV2bm9kRFI4Mk9VOG9fVDFrY1FTUWlPcEtOelF4clUySmJ0RUM5RjllcFRlVlZUWkRidmtObl9ucVF5eE5PdW5uU2U5Mlp3SzV4NEFadGRsZw?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "4d3ba0f79852",
+   "date": "2026-12-23",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "Core inflation accelerate ถึง three-year high ตามตัวชี้วัด Fed PCE ซึ่งแข็งค่า rate hike outlook",
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "paywall": false,
+   "categories": [
+    "fed",
+    "market"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2d40c711b717",
+   "date": "2026-12-23",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "unclear",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Personal income increase 0.3% month over month ใน November 2026 ตามข้อมูลจาก BEA ที่เสมอตัวเทียบปี",
+   "title": "Personal Income and Outlays, November 2026",
+   "source": "BEA",
+   "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "paywall": false,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2bc54572c754",
+   "date": "2026-12-23",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "Real GDP growth rate 4.3% annualized ใน Q3 2026 แสดงความแข็งแรงทางเศรษฐกิจ US economy",
+   "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "source": "BEA",
+   "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "paywall": false,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "51eee52b2fba",
+   "date": "2026-12-23",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "US PCE inflation affirm outlook สำหรับ Fed rate hikes ส่งผลต่อ Treasury yield และการลงทุนในสินทรัยหุ้น",
+   "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+   "paywall": true,
+   "categories": [
+    "fed"
    ],
    "model": "claude-haiku-4-5"
   },
