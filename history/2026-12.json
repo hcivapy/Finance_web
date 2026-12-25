@@ -2,6 +2,63 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "c6fe2d638557",
+   "date": "2026-12-25",
+   "tickers": [
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Dutch court สั่งห้ามจำหน่าย Meta smart glasses ในเนเธอร์แลนด์เนื่องจากความกังวล privacy",
+   "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "64a4c6224ddc",
+   "date": "2026-12-25",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Singapore ฟ้องอาญา Megaspeed ในคดี chip smuggling ที่เกี่ยวข้อง Nvidia",
+   "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "8cb25f9a6270",
+   "date": "2026-12-25",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Trump แสดงความกังวลเกี่ยวกับ Nvidia chips ที่ถูกใช้สำหรับ Iran drones",
+   "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones | CNN Politics",
+   "source": "CNN",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jTkF3RlB2aE5nS0tKdldnSk1rYmFLTVliOXBIQUVBQlduby03aGZFNU5ObzlkQUF2YnRmQVR3WS1MbE9pVXhnTnNmM09ObmtacTFXRmFDa3QzYXg3QVA1NThDUWRWUUs5OHJheVN2dVh5YXROWEwyN2x6LXd6VG8?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "885f26f43af3",
    "date": "2026-12-24",
    "tickers": [
@@ -209,6 +266,83 @@
    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7ac9d8716e48",
+   "date": "2026-12-24",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "SpaceX ยอมรับว่าลดความเร็ว Starlink ในยูเครนเนื่องจากความเสี่ยงจาก drone warfare",
+   "title": "SpaceX acknowledges it throttled Starlink speeds in Ukraine",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGdTeEJHdVA0N000ZUZYekRmMl96X2JnWGNuZ09pSnI1OGxpZVZIaW4wRDJjR1VzWkNiX0gzbFI1Y21kdmNyNjhBQ3hab3Y2Rll6ZkVIMVI4bklFd3djQWc3UF9ZODJYNmxKZjA3NjlUNnVJbUNXQV9lZ1FIaXhpb0hSY2tnOVNqM2tnZnRaVjhHREY4NW9iT3U4cTEzV1Ixc3VaMw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "21836236211c",
+   "date": "2026-12-24",
+   "tickers": [
+    "ASML"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Chip export controls ลดยอดตั้ง ASML และสร้าง shortage risk",
+   "title": "Watch Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdk9zMjFKbEwtRUtNOURhS082VVE4X2xJbzM0eFVUOVVNSjBWQkltMkxsMEF1Q1h2bWpWVThaUUhLZ3ZHX2MyOGtTVHZVNC1uSGZ3M2ctNlRGU0hLbmRObi1UM2hnVDZWbWZMZmIzRXRtVDdTNWxXYktGZk02aTJuREZucHF1ejd2TThmSFlGQTZOVlFNaTJZSHpJbFZVUzJXMHN6Q3p4V0ZKWEU?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "8783d80e9b18",
+   "date": "2026-12-24",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Micron ทำ Wolfspeed deal เพื่อเสริมความแข็งแกร่ง AI memory strategy",
+   "title": "Micron’s Wolfspeed Deal Bolsters Its AI Central Banker Ambitions",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPXzNNM1FnNlRXaU43YU9KUWw0QVBZdlVmemQzMzV3R1Y1YWFTOWUtY2ZXV1VkaHdxdUpVQkdjajVNMkhoTHduOGNhSFJnOUF3NU16ZXdJMGhOTUxyblVIX1lfczhIbmR1eW11ZWFLLUJCZmQ3S2RJcEVOcEVNdWpFRmtn?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "3c9536d72a3f",
+   "date": "2026-12-24",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Sberbank Russia เปิด Bitcoin และ Ether trading ในแอป banking",
+   "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "paywall": false,
    "categories": [
     "crypto_gold"
