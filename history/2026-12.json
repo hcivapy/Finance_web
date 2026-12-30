@@ -2,6 +2,101 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "87e857f45c0a",
+   "date": "2026-12-30",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Google ประกาศว่า hacker ขโมย code ของ Gemini AI models จาก testing environment ทำให้มี IP risk",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1f5ded16a387",
+   "date": "2026-12-30",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "SpaceX ยื่นขอ FCC approval สำหรับ Lunarlink satellite network 605 ดวง รอบดวงจันทร์",
+   "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "59fb4af131cc",
+   "date": "2026-12-30",
+   "tickers": [
+    "XAUUSD"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "macro",
+   "reason": "Gold ตกลงต่ำสุดห้าสัปดาห์เนื่องจาก US dollar strengthen และ Treasury yields climb",
+   "title": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
+   "source": "Kitco",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWhmWUtWYmE0NEZuV01HUW9CTmNBQ0ZzQUJOZ1JXWXc2cGRfTk83ZlZvT3ItZFVUd28yc2J2TFFyVDR3a2hXaHB5SngzcFRVUmVHYjhDRU1LbU9VMXZELWh5SFVjcTdfNE43ZmJjQzlUcFZ5SW5oV3Q4NEdtcVhySVAwOEhJXzgwTTQxeGs3aVhUZlY0cFJvaUE2eXMxQU9CeTNWRXYxTW5JbGNyQU15X0dJM1E?oc=5",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1f40152b1968",
+   "date": "2026-12-30",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Kazakhstan นำ Bitcoin mining เข้า strategic program โดยให้รัฐได้ 10% ของ Bitcoin ที่ขุด",
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "f4f2c1426051",
+   "date": "2026-12-30",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Brasil Bitcoin exchange halts operations หลังจาก suspected $6.7M hack ลดความเชื่อมั่น",
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "85daade659a3",
    "date": "2026-12-29",
    "tickers": [
@@ -15,6 +110,65 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b19379fe554b",
+   "date": "2026-12-29",
+   "tickers": [
+    "GOOG",
+    "META",
+    "SPCX"
+   ],
+   "direction": "unclear",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Tech CEO รวม Musk, Altman, Pichai ยอมรับการเป็น witness ที่ US House AI hearing ในเดือน February",
+   "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "289c9709aa8a",
+   "date": "2026-12-29",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Pentagon ease restrictions on CXMT memory rival ของ Micron ทำให้ MU เผชิญการแข่งขัน",
+   "title": "Micron Stock Faces Fresh China Threat After Pentagon Eases Up on Memory Rival CXMT",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdHdXLVRJUlJqQ1hlWGpfenZfWFM1SDRCU09oaEJYcW00dnJsd2h3QWhpUmdYOUNNSDcxMlREOUxHeE03Wm9fbGF4S3c5Q2stV1oyeV9hbnNoQ284Yk1Bclg5ZEg5Vm5PTDZFeU0zMVA1aHNFS3dGVUpSWHZBaGJyUQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "920293d3a7cc",
+   "date": "2026-12-29",
+   "tickers": [
+    "TSM"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "TSMC ประกาศ record capex spending estimate สำหรับ 2027 สะท้อน AI demand ที่แข็งแรง",
+   "title": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EdTl5Ujk4V2xfc19tRUxFQ044T1hUaXFrWVJGTnowRmhmY0dzTVdXLXJQYkZpNWZ5Rk1uZWlIeE5WVGJyMHdhM3JiVXJVS01MRGliU0xKM1UzZlJWbHY2c0hkaU9qY0xKeUZj?oc=5",
+   "paywall": true,
    "categories": [
     "watchlist"
    ],
