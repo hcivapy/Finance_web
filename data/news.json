@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-30T04:08:07Z",
+ "generated": "2026-12-31T04:18:53Z",
  "ai": {
   "ok": true,
-  "sent": 94,
-  "labeled": 92,
+  "sent": 106,
+  "labeled": 101,
   "over_cap": 0,
   "model": "claude-haiku-4-5",
-  "input_tokens": 6007,
-  "output_tokens": 2313,
-  "cost_usd": 0.01757,
-  "month_to_date_usd": 0.9027
+  "input_tokens": 6183,
+  "output_tokens": 1601,
+  "cost_usd": 0.01419,
+  "month_to_date_usd": 0.9169
  },
  "stats": {
-  "new_items": 94,
-  "total_items": 407,
+  "new_items": 104,
+  "total_items": 398,
   "history_added": 8,
-  "sources_ok": 65,
+  "sources_ok": 61,
   "sources_total": 68,
   "deleted_old_files": []
  },
@@ -25,7 +25,7 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "relevant": 9
+   "relevant": 8
   },
   {
    "name": "CNBC Business",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "relevant": 4
+   "relevant": 7
   },
   {
    "name": "CNBC Investing",
@@ -74,7 +74,7 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "relevant": 3
+   "relevant": 2
   },
   {
    "name": "WSJ Markets",
@@ -88,49 +88,49 @@
    "ok": true,
    "error": null,
    "fetched": 85,
-   "relevant": 4
+   "relevant": 9
   },
   {
    "name": "WSJ Tech",
    "ok": true,
    "error": null,
    "fetched": 40,
-   "relevant": 8
+   "relevant": 11
   },
   {
    "name": "Bloomberg Markets",
    "ok": true,
    "error": null,
    "fetched": 20,
-   "relevant": 7
+   "relevant": 9
   },
   {
    "name": "Bloomberg Technology",
    "ok": true,
    "error": null,
    "fetched": 20,
-   "relevant": 10
+   "relevant": 4
   },
   {
    "name": "FT Markets",
    "ok": true,
    "error": null,
    "fetched": 25,
-   "relevant": 4
+   "relevant": 7
   },
   {
    "name": "FT Companies",
    "ok": true,
    "error": null,
    "fetched": 25,
-   "relevant": 3
+   "relevant": 1
   },
   {
    "name": "BBC Business",
    "ok": true,
    "error": null,
    "fetched": 49,
-   "relevant": 1
+   "relevant": 2
   },
   {
    "name": "Guardian Business",
@@ -144,14 +144,14 @@
    "ok": true,
    "error": null,
    "fetched": 7,
-   "relevant": 0
+   "relevant": 3
   },
   {
    "name": "Federal Reserve (Monetary Policy)",
    "ok": true,
    "error": null,
    "fetched": 15,
-   "relevant": 0
+   "relevant": 1
   },
   {
    "name": "Federal Reserve (Speeches)",
@@ -193,7 +193,7 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "relevant": 0
+   "relevant": 1
   },
   {
    "name": "Ars Technica",
@@ -214,7 +214,7 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "relevant": 3
+   "relevant": 2
   },
   {
    "name": "Meta Newsroom",
@@ -228,7 +228,7 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "relevant": 0
+   "relevant": 4
   },
   {
    "name": "Salesforce News",
@@ -255,50 +255,50 @@
    "name": "Decrypt",
    "ok": true,
    "error": null,
-   "fetched": 36,
-   "relevant": 4
+   "fetched": 33,
+   "relevant": 2
   },
   {
    "name": "Cointelegraph",
    "ok": true,
    "error": null,
    "fetched": 30,
-   "relevant": 12
+   "relevant": 13
   },
   {
    "name": "Mining.com (Gold)",
    "ok": true,
    "error": null,
    "fetched": 36,
-   "relevant": 4
+   "relevant": 3
   },
   {
    "name": "Reuters (Fed)",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 7
+   "relevant": 15
   },
   {
    "name": "Reuters (ทองคำ)",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 4
+   "relevant": 3
   },
   {
    "name": "Reuters (Bitcoin)",
    "ok": true,
    "error": null,
-   "fetched": 29,
+   "fetched": 30,
    "relevant": 0
   },
   {
    "name": "Kitco (ทองคำ)",
    "ok": true,
    "error": null,
-   "fetched": 100,
-   "relevant": 18
+   "fetched": 73,
+   "relevant": 20
   },
   {
    "name": "AP (ภาพรวมตลาด)",
@@ -312,76 +312,76 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 2
+   "relevant": 1
   },
   {
    "name": "Google News: AMZN",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 3
+   "relevant": 4
   },
   {
    "name": "Google News: ASML",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 0
+   "relevant": 4
   },
   {
    "name": "Google News: AVGO",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 1
+   "relevant": 4
   },
   {
    "name": "Google News: CRM",
    "ok": true,
    "error": null,
-   "fetched": 69,
+   "fetched": 76,
    "relevant": 1
   },
   {
    "name": "Google News: GEV",
    "ok": true,
    "error": null,
-   "fetched": 46,
-   "relevant": 0
+   "fetched": 52,
+   "relevant": 1
   },
   {
    "name": "Google News: GOOG",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 19
+   "relevant": 18
   },
   {
    "name": "Google News: META",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 4
+   "relevant": 18
   },
   {
    "name": "Google News: MSFT",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 4
+   "relevant": 9
   },
   {
    "name": "Google News: MU",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "relevant": 4
+   "ok": false,
+   "error": "HTTP 429",
+   "fetched": 0,
+   "relevant": 0
   },
   {
    "name": "Google News: NOW",
    "ok": true,
    "error": null,
-   "fetched": 49,
+   "fetched": 50,
    "relevant": 0
   },
   {
@@ -389,62 +389,62 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 10
+   "relevant": 5
   },
   {
    "name": "Google News: OUST",
    "ok": true,
    "error": null,
-   "fetched": 53,
+   "fetched": 57,
    "relevant": 0
   },
   {
    "name": "Google News: SMR",
    "ok": true,
    "error": null,
-   "fetched": 39,
+   "fetched": 42,
    "relevant": 0
   },
   {
    "name": "Google News: SPCX",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "relevant": 13
+   "ok": false,
+   "error": "HTTP 429",
+   "fetched": 0,
+   "relevant": 0
   },
   {
    "name": "Google News: TSM",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 1
+   "relevant": 2
   },
   {
    "name": "Google News: 6758",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "relevant": 3
+   "ok": false,
+   "error": "HTTP 429",
+   "fetched": 0,
+   "relevant": 0
   },
   {
    "name": "Google News: 6981",
    "ok": true,
    "error": null,
-   "fetched": 9,
+   "fetched": 7,
    "relevant": 1
   },
   {
    "name": "Google News: TYOYY",
    "ok": true,
    "error": null,
-   "fetched": 2,
+   "fetched": 1,
    "relevant": 0
   },
   {
    "name": "Google News: RYCEY",
-   "ok": true,
-   "error": null,
-   "fetched": 61,
+   "ok": false,
+   "error": "HTTP 429",
+   "fetched": 0,
    "relevant": 0
   },
   {
@@ -452,41 +452,41 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 1
+   "relevant": 3
   },
   {
    "name": "Reuters: AVGO,CRM,GEV",
    "ok": true,
    "error": null,
-   "fetched": 6,
-   "relevant": 0
+   "fetched": 5,
+   "relevant": 1
   },
   {
    "name": "Reuters: GOOG,META,MSFT",
    "ok": true,
    "error": null,
    "fetched": 100,
-   "relevant": 2
+   "relevant": 10
   },
   {
    "name": "Reuters: MU,NOW,NVDA",
    "ok": true,
    "error": null,
-   "fetched": 100,
-   "relevant": 4
+   "fetched": 84,
+   "relevant": 5
   },
   {
    "name": "Reuters: OUST,SMR,SPCX",
    "ok": true,
    "error": null,
-   "fetched": 91,
-   "relevant": 1
+   "fetched": 100,
+   "relevant": 10
   },
   {
    "name": "Reuters: TSM,6758,6981",
    "ok": true,
    "error": null,
-   "fetched": 24,
+   "fetched": 12,
    "relevant": 1
   },
   {
@@ -506,6 +506,2145 @@
   "crypto_gold": "BTC & ทองคำ"
  },
  "items": [
+  {
+   "id": "854f921443da",
+   "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
+   "summary": "Stocks followed a downbeat lead from the U.S. overnight, as artificial-intelligence trades again lost ground and minutes from the Federal Reserve’s last meeting cemented expectations for more rate hikes ahead, dimming risk appetite.",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-31T04:07:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed",
+    "market"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "4211ee35dea6",
+   "title": "Critical infrastructure will be attacked in 2027, Microsoft AI exec warns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYkZ5YVVPeU1hN0dhNEFxMjR0MV9RXzRuMmtnTGF3Ukh1TzZUY1cxam5KWlR3ZWxzcXJKRHRTTEViR21kRzNwRXA1V3ltWFdETE9vWXVwMzhQYVFaRGloRUtsZjhWa1QtLVFaM2NtZ0trTFg1ZVBBWlJsRjM2SWw4bHBMaTc2U0dVbWFOazBXa1lMcWxST05tYmNvLUdOcW9KSE1IUUM2VmtnV2pV?oc=5",
+   "source": "Sky News",
+   "paywall": false,
+   "published": "2026-12-31T03:23:41Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "87fa715da649",
+   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-31T03:18:24Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG",
+    "META"
+   ],
+   "also": [
+    {
+     "source": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1J2bUc5ZTA5QllZd1E3cTdjTk5sYjJiRnFuNVJJRm1rVVRZdzd3aFg1RE9xMFpseVlUWXJBaVdzak9XU2FZNkZJbzFhSWRTOHJEdTA4MXJIcUlxYW40OVRPcWp1TjVzTENKMU91WjhXSmtFQlhidThndjkydDdpZWRzSG5keTFUR1I3QlZ3SDYzNkNmaldZeEllMk4xUQ?oc=5",
+     "paywall": false
+    }
+   ],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "GOOG",
+     "META"
+    ],
+    "direction": "negative",
+    "impact_area": "regulation",
+    "importance": "medium",
+    "reason": "ศาลปฏิเสธการขอบล็อกกฎหมายเยาวชนสื่อสังคมของแคลิฟอร์เนีย ยืนกำหนดข้อ จำกัด เนื้อหาสำหรับ GOOG และ META",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "6bf3f197b10e",
+   "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-31T03:16:54Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "6197c7263925",
+   "title": "Gold could gain 20% in 2027 as the Fed risks breaking the economy – Thorsten Polleit",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGdJVlBxMkhJZXJnZmtZdmdpSHZMcDFOa0huT25wRmUxdW1CNEFmOTk3bGRDU2Zua3g1SXQ4TzdZTlZoSWtFekNPV2tjM0s4WHFaM25RQy1EOU9vUXBvSnRPSGhOdEdVRUp4TTVoUUZEeVF1MTdQREplb250cTNaelZoQW51dGFRZDlHakUzaDIweWI1UHU0TGxNZzhXY2dWY0pMQUhxQjVlNGhpU21PSTRoTQ?oc=5",
+   "source": "Kitco",
+   "paywall": false,
+   "published": "2026-12-31T02:59:30Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "crypto_gold"
+   ],
+   "tickers": [
+    "XAUUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "822c080dd45a",
+   "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-31T02:48:07Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "10658e83931e",
+   "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
+   "summary": "The dollar was ending 2026 near its highs, driven by hawkish Fed expectations, solid U.S. growth and safe-haven demand amid Middle East and Cuba tensions, Saxo Markets’ said.",
+   "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-31T02:43:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "33bb85074d93",
+   "title": "The dollar just broke out. So why isn't Bitcoin falling?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzR4SjlZN1E5Q2VmcU1Mb01lV0J0RXhCdFdOOGNWNmVRNHB4V1RQc2ltLVFOZGJxa2Nfd1V4ZF8tb3NFNmxrbGsySDhWS2RiVzFjQ0NmNGZ0d3BaY3hveUNocHk2MmN0Q1dWQlJBY1huTFliZ1ZRYUJzcUhZVUN3N25LZXoySlJoNlJkRkRBMUtaaWpv?oc=5",
+   "source": "Kitco",
+   "paywall": false,
+   "published": "2026-12-31T02:33:47Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "crypto_gold"
+   ],
+   "tickers": [
+    "BTCUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "2b10878938a8",
+   "title": "Gold price falls again as the Fed signals more rate hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
+   "source": "Kitco",
+   "paywall": false,
+   "published": "2026-12-31T02:16:35Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "crypto_gold"
+   ],
+   "tickers": [
+    "XAUUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "e5aff9d28267",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "paywall": false,
+   "published": "2026-12-31T02:14:05Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "crypto_gold"
+   ],
+   "tickers": [
+    "BTCUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "21e5fb47d5d0",
+   "title": "What Happens When Executives Say What They Really Think About Their Customers",
+   "summary": "Gaffes at Gucci and Meta highlight the perils of speaking unfiltered about consumers—and humankind in general.",
+   "link": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-31T01:42:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "047fb6d7878d",
+   "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-31T00:36:08Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed",
+    "crypto_gold"
+   ],
+   "tickers": [
+    "XAUUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "ed7dd2e2280e",
+   "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+   "summary": "The US Treasury market’s benchmark yield is set to end the year above 5% for the first time since 2001, capping a yearly increase driven by inflationary angst and higher interest rates.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-31T00:23:28Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "c43f7c86644c",
+   "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+   "summary": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal for precious metals.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-31T00:22:11Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "a8895db5601d",
+   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+   "summary": "Gold dropped in the early Asian session. The latest Federal Reserve meeting minutes likely boosted expectations that the central bank would raise its rates.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-31T00:05:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "74d05071d271",
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
+   "source": "The Guardian",
+   "paywall": false,
+   "published": "2026-12-31T00:03:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [
+    {
+     "source": "CNN",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
+     "paywall": false
+    }
+   ],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "c58fc754c248",
+   "title": "Bitcoin Is Almost 18. It’s Having a Midlife Crisis.",
+   "summary": "Plus, Meta’s AI chief apologizes for disparaging remarks, and another social-media company pays up.",
+   "link": "https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-30T22:56:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "f053efe46f00",
+   "title": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
+   "summary": "Get the latest updates on how Amazon supports small businesses, creates jobs, sets up sustainability initiatives, and develops educational programs near AWS data centers.",
+   "link": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
+   "source": "Amazon News",
+   "paywall": false,
+   "published": "2026-12-30T22:50:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "c5a635208cb7",
+   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+   "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "source": "The Block",
+   "paywall": false,
+   "published": "2026-12-30T22:31:02Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "crypto_gold"
+   ],
+   "tickers": [
+    "BTCUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "77b314d82387",
+   "title": "Brookfield and CDK Reach Debt Revamp Deal Giving It More Time",
+   "summary": "Brookfield Business Partners has reached a deal to subordinate around $1.2 billion of its debt in CDK Global in exchange for a 2 1/2-year maturity extension, according to people familiar with the matter.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/brookfield-and-cdk-reach-debt-revamp-deal-giving-it-more-time",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T22:25:04Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "deals"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "f9cf8cbf170e",
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T22:21:39Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "META"
+    ],
+    "direction": "negative",
+    "impact_area": "regulation",
+    "importance": "medium",
+    "reason": "Snap จ่าย settlement สูงถึง $500 ล้านกับ AGs เรื่องความปลอดภัยเยาวชน ตามมาจาก Meta settlement ที่โปรดเกิดขึ้น",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "b3d715fecd4e",
+   "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+   "summary": "U.S. stocks fell sharply after the Federal Reserve’s latest meeting minutes confirmed expectations of more interest rate hikes in the new year.",
+   "link": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-30T22:01:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "9aa8da3ed45e",
+   "title": "Meta’s AI chief Alexandr Wang touts ‘empowering individuals.’ The leaked tape says otherwise",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeVpwa21Vc2JNRVJkd2hJOTFkbUQzQXcwY3FTUnhmcDNuU1lQcW04ckdlNmprbWRsQW9GSElYXzVsTEdteHAycG8wTjc3QVVZc01heHkzZkVSbG1oZzRLcUNJTi1wNEszaHZLdnljaThELURyaGJSOWtDcFlZaDBvNFhPYUZKMUlz?oc=5",
+   "source": "Fortune",
+   "paywall": true,
+   "published": "2026-12-30T22:00:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "e2d5df50e575",
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "paywall": false,
+   "published": "2026-12-30T21:46:13Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "crypto_gold"
+   ],
+   "tickers": [
+    "BTCUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "3fab9b17c9e4",
+   "title": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5",
+   "source": "Kitco",
+   "paywall": false,
+   "published": "2026-12-30T21:43:48Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "crypto_gold"
+   ],
+   "tickers": [
+    "XAUUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "577b07448700",
+   "title": "5 ways Amazon is investing in Wyoming",
+   "summary": "Amazon’s investments are boosting the Cowboy State’s economy while creating opportunities for those who call Wyoming home.",
+   "link": "https://www.aboutamazon.com/news/community/amazon-investment-wyoming-jobs-infrastructure-small-business?utm_source=rss",
+   "source": "Amazon News",
+   "paywall": false,
+   "published": "2026-12-30T21:29:47Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "de33973528ca",
+   "title": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYUVjQzhFa25iQXdYbC1XSHk2Z21tbWd3ZVAtY1RhdVFuMUt4dDVRUVRQZ1c4NzBqTGFIQncyNW1IUU9zR2lrRzVhTzcwVG9IaE84NGRJdFZ2ZkpmMUNIQlY4dFo?oc=5",
+   "source": "Barron's",
+   "paywall": true,
+   "published": "2026-12-30T21:25:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "NVDA",
+    "SPCX"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "16d0d11c4358",
+   "title": "5 Ways Amazon is investing in Indiana",
+   "summary": "Amazon’s investments are boosting the Yellowhammer State’s economy while creating opportunities for those who call Alabama home.",
+   "link": "https://www.aboutamazon.com/news/community/amazon-investment-alabama-jobs-infrastructure-small-business?utm_source=rss",
+   "source": "Amazon News",
+   "paywall": false,
+   "published": "2026-12-30T21:23:05Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "62c4e12616b1",
+   "title": "5 ways Amazon is investing in North Dakota",
+   "summary": "Amazon’s investments are boosting the Peace Garden State’s economy while creating opportunities for those who call North Dakota home.",
+   "link": "https://www.aboutamazon.com/news/community/amazon-investment-north-dakota-jobs-infrastructure-small-business?utm_source=rss",
+   "source": "Amazon News",
+   "paywall": false,
+   "published": "2026-12-30T21:21:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "e848ad1d6df7",
+   "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+   "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100…",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T21:20:50Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist",
+    "fed",
+    "market"
+   ],
+   "tickers": [
+    "META",
+    "NVDA"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "bbd39743cb72",
+   "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5",
+   "source": "AP News",
+   "paywall": false,
+   "published": "2026-12-30T21:19:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "market"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "7af4700e620f",
+   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "summary": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T21:17:47Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "2ed819813f6d",
+   "title": "US stocks slip after Fed minutes hint at further rate rises",
+   "summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+   "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "paywall": true,
+   "published": "2026-12-30T21:14:13Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "5d382871621b",
+   "title": "Jensen Huang Makes $126M Stock Donation. What His Nvidia Holdings Are Worth Now.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdnl5NDByOTk0dzNqTEtfZjFOWV9DejdFQ0RPSlgycnZNNjBBQWVFU0x6Y0M1RFVGX0NvVVI3MG52OUcwa3hobWFUYUdRcmsxTnhOLVEwU0Y4X2JrajcwZEg0NEp4YVVKVkotQnB6aUtXTWN4Y3lka3hubmdGYklzcnJn?oc=5",
+   "source": "Barron's",
+   "paywall": true,
+   "published": "2026-12-30T21:06:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "NVDA"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "61e09f35f371",
+   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FQ2I4UU9SYlVrSEFFMnlkQURzRmI0UWZsTUhkT1RUM0I3czZaNldHT2p4ZHFJN2dVQlN0OTYwSlZJZ2ctSFl1dnliblhrUmswdUpxOTJZTFJQeDVwd1BLWUdGOUVydUZYTURERElqWVlrLURRMy1CY3d2Yw?oc=5",
+   "source": "Decrypt",
+   "paywall": false,
+   "published": "2026-12-30T20:56:52Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "7878fd1c122b",
+   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T20:53:31Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "603d67c32729",
+   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T20:50:41Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "9479fcb5b986",
+   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "summary": "All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks. “Almost all participants judged that further increases in the target range for the…",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T20:42:12Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "MACRO"
+    ],
+    "direction": "negative",
+    "impact_area": "macro",
+    "importance": "high",
+    "reason": "Fed minutes แสดงเจ้าหน้าที่ทั้งหมดสนับสนุน rate hike ธันวาคมและคาดการณ์ hikes เพิ่มเติม",
+    "model": "claude-haiku-4-5",
+    "same_event_as": "b6e52e0669e3"
+   }
+  },
+  {
+   "id": "bea91ad4a4c5",
+   "title": "Fed minutes point to greater reliance on repo operations for money market pressure",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOemdxSjRpeGphRW1sakwtcmpqcHhUSWVabUdxVUlPdDBSeEF3VVlfdlozMEQxNFdNWGluZmw4X2pXekYzWDd6RHM2R2NjTFZ4RV80aVRjUmxxU3FEWlZhWXRHNGJnQW51S3pkclc3cmFwYXRzT0gtV0lNUFhGNTIxOW9LXzhyLWNKOXpzUXJQTmxOU1ZuUktFTXNRa0c1VHFkVEtFdV93QlktX1RCRVNpVXc2LUJyUnJH?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T20:37:43Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "cfa47419addc",
+   "title": "Hacker steals Gemini AI code, alarming security experts",
+   "summary": "A hacker breached a cloud-testing environment and stole copies of code for versions of Google’s Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models. Lynn Doan reports. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T20:23:17Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "GOOG"
+    ],
+    "direction": "negative",
+    "impact_area": "other",
+    "importance": "medium",
+    "reason": "แฮกเกอร์ขโมย Gemini 4 AI code จาก Google cloud environment เปิดเผยความเสี่ยงด้านความปลอดภัยของระบบ",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "09845bea0e6f",
+   "title": "Dan Ives: Microsoft is perhaps the most underestimated large cap name out there",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWFJjMDgwYjhiWVFVNXp6OVFLdDhPZUFUM3FtX1EyQkdLU0JRb3FDODlLb3N2WlNZb2doZFdfZ3AtdEhCVEdZNGowYk5GVjBKSlpCS2dMRU95X3phbzM3akR0bHNkYjhhRVNQcmZadFNXcEI2R183bjQ0WHI4bXd5RjJKdkpIX0FKc1Q1cHY4aVZTakVxclhoTTQ1TkpoY01YVHQ1VXZQUlRGbXRsUFJoOXljNGxzV0F3enVwcXV3?oc=5",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T20:05:30Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "caca5b71d0cc",
+   "title": "Dollar holds gains after Fed meeting minutes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T20:02:24Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "c7f3254fc713",
+   "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+   "summary": "Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Television. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T19:58:10Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "1c1772d6c587",
+   "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
+   "summary": "Alexandr Wang said language he used “was totally dumb and wrong.” Meta has predicted AI will empower individuals and businesses.",
+   "link": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?mod=rss_Technology",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-30T19:51:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "92972af7089e",
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T19:48:36Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "SPCX"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "0b9bf63f7a1c",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T19:43:41Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "MACRO"
+    ],
+    "direction": "negative",
+    "impact_area": "macro",
+    "importance": "high",
+    "reason": "Fed officials ประกาศเลื่อม rate hikes มากขึ้นจากเดือนธันวาคม 2026 ส่งสัญญาณการแน่นตัวเงิน",
+    "model": "claude-haiku-4-5",
+    "same_event_as": "b6e52e0669e3"
+   }
+  },
+  {
+   "id": "f5ab795b11c9",
+   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T19:43:26Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist",
+    "products"
+   ],
+   "tickers": [
+    "SPCX"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "ec878d126dc4",
+   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+   "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "paywall": true,
+   "published": "2026-12-30T19:42:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "b0cd05840921",
+   "title": "Microsoft AI chief predicts major ‘loss of control’ event in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEFJMUdmOXNjS0lvbjBJVGo0UWFrelhnQ1g1ZDk4M1V6a3o4NWZtTWFMTUpyNVFIVkJjR2lxZnVUY1lBUHJvQnNVaEFuclBuQXlDbkRiOWE4Rjl1c2pSV21hVWRZcjBLSVZuSGFqT0dkS0lxX19EdGFhX0o3b3UtQURua2lDbUhneGtfdElsbG1Jc3dBZGpGUVdmZ29ZeXpEQlVuRkhGRVcxQ2c?oc=5",
+   "source": "The Times",
+   "paywall": true,
+   "published": "2026-12-30T19:32:24Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "403a0c3abee3",
+   "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+   "source": "AP News",
+   "paywall": false,
+   "published": "2026-12-30T19:17:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "b6e52e0669e3",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "Federal Reserve",
+   "paywall": false,
+   "published": "2026-12-30T19:00:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "MACRO"
+    ],
+    "direction": "negative",
+    "impact_area": "macro",
+    "importance": "high",
+    "reason": "FOMC minutes จาก 8-9 ธันวาคม 2026 แสดงวิธีการเพิ่มอัตราดอกเบี้ยเพิ่มเติมและความกังวลเรื่องเงินเฟ้อ",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "b0489de5445b",
+   "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVBOWENwVnBXRDNrLVNNRlJodVEyd2t2UGQwYm5yRENockhkS0dWWTFoTlhiRzV3bGMzUlVBT2pkUWFPUnN4Qk5nRkMzaWdobDlhN0Fxc1g3QllGVnJzaEwyTmxiTGxmMFNlaDJYcGVDWXlRRVJlLW9RdWRRZEpibzhqWGRKTnViY0JqMmpwYk1tX3R6NEk2WURFNE44MFd2b1ZBWFJDSEtlbzFRMlh5aGF2cEhMblBEX0E?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T18:45:29Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "dee9a61667da",
+   "title": "Oura Removes Pricing, Size from IPO Filing",
+   "summary": "The maker of biometric smart rings had previously aimed to raise as much as $2.2 billion in a listing that valued it at around $15.6 billion.",
+   "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=rss_markets_main",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-30T18:39:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "deals"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "2b5d9098af54",
+   "title": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5",
+   "source": "Barron's",
+   "paywall": true,
+   "published": "2026-12-30T18:39:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "tickers": [
+    "ASML",
+    "MU"
+   ],
+   "also": [],
+   "ai": null
+  },
+  {
+   "id": "6791825f2ff9",
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+   "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T18:24:15Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "6b93e1b1051e",
+   "title": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUk5JbFVmTUg1VWJ2QTl5R1lCRDNIdlhNQUFHdUN6Y2RWUDh3SDJhZllmZS0xVm9jRk9oNXpyYXhFRmRxNk9iQk9OT2dQZUVGLXdOUXk0V3NVS2o5cEVSNGZaUUtKcjcyQ1RmY0NRVTk3NU5ycDNoQ1AzMjhhRVk?oc=5",
+   "source": "Barron's",
+   "paywall": true,
+   "published": "2026-12-30T18:09:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "39ec033a6b55",
+   "title": "Gil Luria discusses Broadcom's AI financing strategy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQm9XOUg5dkZKR2R5MS11WG5TbUVZSmtNYkQ0ZkUzRGk4WmlwbVNQaUdoa29TR1lBWnlaSk4ydWJKb0g0Qi1LR2M0eDAwMDJjMTNlemk4OWVVZTVFTjhWaU5iZnVOSVhpSHJ4WFVTd1JRd3ExekhmUGF5Qi1Td1E5b3ZwcTBubS02WV9iVGVRR0NweG10YzdlUTNR?oc=5",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T18:05:31Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AVGO"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "20d40db580bc",
+   "title": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1I3M0U0WUlSQjNwNS1iZjVQUzBJdzJDUl9wdFQ3M05xTlQwd2JtS18yV3lqbDFiRmlGbEMwVEc0d0pkb1U3UVp3aWZUNHpvMm15YzhpODNCUjh3a3Bzb0lyMWtIenVodTBZUzN3ZExEbW5pT19tQnVHS0ZPdFh1bnhha0tMU0pBVlY4RGhNUE1RRHBFdXhuLWpyX2Ztdw?oc=5",
+   "source": "Business Insider",
+   "paywall": true,
+   "published": "2026-12-30T18:04:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "00702ad2efb4",
+   "title": "Japan 'very well positioned' in AI data center optical tech: AWS exec",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMW51U1ZrZThzZU4tYVVYdmwyOUkxR1hqVWFuUkVQVzdHeHdKWTMycUhBNDZBNXM4RUFLcEF6MFRnZlhQV0pDeUJROEotWlVkNVR3Q1djUVZvWkFQSGo0cmlHWTFoTHowSF9UUjkycFhmVUVLdEktQnpDMTlabVpXSmV5dzF1YVpIeTBYRjNTeU1xMlVsTVFBUjNsekluNXBBck9XN01aa3NWS184NGgzYUdsQVNRdw?oc=5",
+   "source": "Nikkei Asia",
+   "paywall": true,
+   "published": "2026-12-30T18:01:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "4cffc1617e73",
+   "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnR5VHRzZEx1VVZKU2lsakhoRDluMVN0bEpHaC1seGJhS2ZhVXVySVZIb2dTWGVyQnpEdThUT1hJZkE1R2gtLVRhYlhtWHRORWxnU1FtQjY5alJFOXBMcHVVTWlpemYzdEJQbGp4a1FBYnZKSi1DY2J5Z194eFlzSnJPdkl4UUNaODNWOWlZLU8xUHBnOHUyWTllUk5LcHhKQi14R25vVjhHeFFMZnl3?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T17:42:28Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "c934ec11accf",
+   "title": "Meta drops appeal against €25 million fine for Italy election data collection",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T17:22:54Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "162b14a71031",
+   "title": "Watch Cybersecurity Stocks Lift Tech After Google Gemini Hack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0hKRTZMc2VwanhObnVUcktWSkFkYXkyaFJNdHJhSWRzQmdEZm4xTktRWHNZMi1OYmFCa1BiMTFlTVkwejRNN2VSR2VCal8tZ0dOWnpBVnFRTVdqSU9NWUwzQng0cnZ4anNjS1JLVlBIMlRnLXpaSURLN2RTWnJNdVJqNHJjN055OWZYclFkQmFUdw?oc=5",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T16:55:26Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "d2c5d27c4718",
+   "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T16:45:46Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "60bc46be7987",
+   "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T16:43:50Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GEV"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "6032329801c0",
+   "title": "Meta AI chief apologizes for disparaging humans",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1kwNkhoX1U3MjJwRWNubzV3NEVzN05BZnNoRi1VY2JnLUM2TXRzUkJqQnFpQUxmVVpSTUJuZ1FkeHlIVUYtOUtaa0h0RkMxWUg0SXhCYWlVQ1dmY3ZDNl82aFNCd3pPSFIzMXQ2cWppWmgxMnNsb0FfNU5WVFlOa05UaWlUeGNCWmlNQkxSLUxXU0FqZG1GM1JsYUVMeEI5Y2U5emtaMGI4b013MnlUSHRjMmVlcnlfYkFXNUZR?oc=5",
+   "source": "CNN",
+   "paywall": false,
+   "published": "2026-12-30T16:23:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "c3f1c7dfd5bb",
+   "title": "Predictions 2027: Google Will Buy Instinct",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamxfVmxsd2duRmUyODNjd0NQREhabkw1S3JLY19XWDFWN1QzNlA1RGFrUGpobms5dm9XOG9Hd2l3djQwRWNPV0V0bFE5N1V6WXhseXp2U1l3MUVmZk9XQ3QwRmZGVlpKVEZEN1lJcnZKb0E2RVVqZ2Q2R1QtOUNBWl9ITDRlNTN5?oc=5",
+   "source": "The Information",
+   "paywall": true,
+   "published": "2026-12-30T16:14:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "f1a889b8aff9",
+   "title": "How Anthropic’s Earnings Could Be an Issue for Amazon Stock",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5",
+   "source": "Barron's",
+   "paywall": true,
+   "published": "2026-12-30T16:03:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "90ab836b3a79",
+   "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+   "summary": "Elon Musk said SpaceX and Anthropic PBC had resolved their differences over access to Anthropic’s artificial intelligence models, taking issue with a New York Times report that Musk’s company had been cut off from the technology after using it improperly.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T15:58:50Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "SPCX"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "8367fffcf872",
+   "title": "Microsoft Developer Is 'Done With Software' Thanks to AI",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGRQWUtsVUljM0RNTVVVanoyanFiSnNkOVRqeDNVdnhHMnhyT0xDc2dlZ2ljUUhfaTdvdmMwRWNTelVYWDAtbVJKSlBfdW40WlFEZHF1eHhBVkhQZFdnRkxJSFdsZ1l0R3MwUzZBWkFtWk43dEhsXzJXaXJud1NyT05B?oc=5",
+   "source": "Business Insider",
+   "paywall": true,
+   "published": "2026-12-30T15:48:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "751180310293",
+   "title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5",
+   "source": "Fortune",
+   "paywall": true,
+   "published": "2026-12-30T15:47:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": null
+  },
+  {
+   "id": "22ca2aea766c",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "paywall": false,
+   "published": "2026-12-30T15:32:19Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "1e49cd1b903a",
+   "title": "What we know about the hack that hit Google's AI models",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T15:27:29Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "4d9d9a95eab1",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41dVAxZHo5M3lHSHRTSFR4SVpYdHh3bFBQTzRqTDAtZjNJaVhoeXZadEhlbEpPbnEwYU1CTmdJMHRxNEV6ZkltaWhVTFhVdHZSbjN3bVMwc21pUGQwa24yR195STJhbzY4cVdZZlh3aFhvLVlmellOREkwSVpCZw?oc=5",
+   "source": "TechCrunch",
+   "paywall": false,
+   "published": "2026-12-30T15:27:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "6b8035a7fb7a",
+   "title": "Microsoft AI chief warns of risks: What you need to know",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOanpGdmhTZzdjd2ZsZXpqZzFmMk9zQk1USjJURjMwNVhGQ2FqdjctZnd0dEI2dEE4dklxNWY3T3FqRnVRZ0hfVktPYmJUZVhwbk90ZWVLVzJabGRsdjk0bXNtekFQY1JaWlB0c3Y0SV9YdWprRDBtYWJWUjRpOHBLTXRR?oc=5",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T15:12:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "10f80d818ddf",
+   "title": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlVlb0tmdFNIUWRubHhKSzFJeDNaT2NQcGZ5NXhzaDN2ejg1MEdweGV1cFFLakxIeWZpcnNMcHRiNE5vdldURDlQMU14bEtJNERKanYxTVg0ZW1SNXhITGN4cXlFSHBIZGJxVUtpQm9pNWtNMm9CQVZyUGZaYmNuQzJtZkxzOFAyZHdLWWhoVnp5dw?oc=5",
+   "source": "Fortune",
+   "paywall": true,
+   "published": "2026-12-30T15:06:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "6cf97ba2c698",
+   "title": "The Google Model Hack Should Spur Better Security, Experts Say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFVNTXlfd0Fsem94ZTIyLUk1S2QtS3JaX2lCSTNLT0J0aDF5VThyVXh5a0FzelJrVnY1ekpFdnR5Um8weTZvU1J2enMzalh0TExnNkJWd2I0X2Q3SXVabEpmdjRMdlkwbG5MUE1oMXJrdUNoOEVVM2VNbEpuZHR6SmJVdTJqcktERGpsZW1LejNFYnVWMG03SnQ2Z21xX3I5N0NlNTNR?oc=5",
+   "source": "The Information",
+   "paywall": true,
+   "published": "2026-12-30T15:01:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "a6cd7049651d",
+   "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+   "summary": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+   "source": "The Block",
+   "paywall": false,
+   "published": "2026-12-30T14:46:11Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "crypto_gold"
+   ],
+   "tickers": [
+    "BTCUSD"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "ef567f8c38ef",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5",
+   "source": "The Verge",
+   "paywall": false,
+   "published": "2026-12-30T14:28:47Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": null
+  },
+  {
+   "id": "274df5ca5fcf",
+   "title": "CNBC’s 'Squawk on the Street' crew breaks down Microsoft AI chief's warnings",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdDNfb0dia1FlUjBoN2NSTzZ5djVKLUdKYzlDdDNjc0JIcFhtdnBTLWpRTk8xSEllOER2YUgtV1RqOHU5em12ejNScVhucVJsZkZNR0FmbHROR2J5ZGVFT0tCRk5ha280cGtyR2xIY1pxUFk0eUhlbkZHWFhZQWxWbm9DcjNQVnkwV1ZWR09BdEg5UmFFUjNlUmtVbnFWaHRCLUI3RDJFNll4Q193bG1QWQ?oc=5",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T14:27:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "fa81ad0619cd",
+   "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T14:26:31Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "d67625d1980f",
+   "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
+   "summary": "NRG Energy entered into a 15-year power-purchase agreement with an investment-grade cloud and artificial-intelligence hyperscaler for roughly 1 gigawatt of new data-center load in Texas.",
+   "link": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-30T14:17:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "deals"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "7e93f5c14c66",
+   "title": "Snap joins Meta in striking historic social media settlement over child safety",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VVHdZdzRMTmZpZ0s0NjJNejhqNXV2SGZBVkZxby1oYjNfWkhwNzZiUVhsUENXd0I3MFM1MmQwQTZ4UkY4UkRQaUJyZG9qcUZtS01rRlpMczZweUpCWl9EaExwb1pvZU1QN1BDY0d2TEdDMWZG?oc=5",
+   "source": "Axios",
+   "paywall": false,
+   "published": "2026-12-30T14:04:48Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": null
+  },
+  {
+   "id": "499d9900502c",
+   "title": "What we know after Google AI code stolen in Christmas hack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44MklHMXgxU3NVd0p0aWp5Tnk5YkpDVW95dklaSlU1ckw2RjJtQVZuMmxRQkp5UGlabTltREpWYnIwRjMyNUpSeV9EWnZ2QW1Sb0JhUVVxWkg?oc=5",
+   "source": "BBC",
+   "paywall": false,
+   "published": "2026-12-30T13:55:08Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "f3a7479e9d5f",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC",
+   "paywall": false,
+   "published": "2026-12-30T13:33:31Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AVGO",
+    "NVDA"
+   ],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "NVDA",
+     "AVGO"
+    ],
+    "direction": "negative",
+    "impact_area": "competitive_advantage",
+    "importance": "medium",
+    "reason": "Oracle สั่งซื้อ custom chips จาก Broadcom มูลค่า $15.7 พันล้านสำหรับ OpenAI ลดการพึ่งพา Nvidia inference",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "785d8f0f1854",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2NtRlJRVEpYVGtTSU1BSVhlMFo0Yi11RDBySjMtSjlCSVFndEt0cjdMOUZYRHk1clBzbmNoRmVMbTB1NjNrM3AxWUxSRGFoQzNNbTBZVHJzY1RINnd5NC1IVnRFaFVEeXhLdVdTbEZISk52bmM4R1hnZW0tYU5qdlBPUGVhWmlEZUhvVms4NVlWQ0J5Q3d2NkdhSQ?oc=5",
+   "source": "The Verge",
+   "paywall": false,
+   "published": "2026-12-30T13:00:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "NVDA"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "f9aef5646af6",
+   "title": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend",
+   "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T12:48:36Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist",
+    "fed",
+    "market"
+   ],
+   "tickers": [
+    "META",
+    "NVDA"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "83ab0a8f6ac8",
+   "title": "Sterling slips as dollar firms ahead of Fed minutes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPODdrcEZzZ01VV3FEV0pMZkswbFRHeXNMc25TWU1meW9xZ0dXZmVhWTk3VGpqZGRuTHU0M1FGczZFa2RXdnNCZVB6OE1SdW53MS13UnBLeTlsSU16ZHlJcS1SQTd3S1V4MXJYX3VqckM4NTI4Z3d1b012WWlOSGtBR2NBMGpiWk9jRTNwVFNEcUFxbjJm?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T11:31:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "139406b3affb",
+   "title": "How New York City Could Drive Innovation at Amazon",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON1RabFR0d1VQblRYTHljMHQzTjN6Z1A0V3hSMDA0X3BIaGpoa1J5cFU0ODBlLVBRZFRkam5QcHQ3cllINVhuS2V1RHR5bVdwU0tUZ3BCUWhMNk5EbVJDeG5QQllvdk5ZREJMUHZtMEM5Qy1jTEVOcm5iVHFaQjdKUVQ2MEdJMkQ3dlhDZ1JaXzV4YlM3Z3p2aXhHd3BhVUJRZlF2Vmk2NmF0UVZQbkR4aXAycw?oc=5",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T11:30:26Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "326b40b5cf64",
+   "title": "Canada futures flat as investors await Fed minutes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhlMEt3cFhHb1V5NnFsNC14QjNGUnRpUlpEYVg1OXB1TW85LUpBelRsdXlOcHlhVFJHaGlnSl9VU2ZWaTNseGlEZjVadktXVTd1S1NEQ011MnViNHgtZ0J6dkVZWFNyNDNnTXJvald6TDlHa3dpUUw2MzZlRm93bm16ZUJUdjh0ZVV6UFlpZnk5YlREOUIzdnFKUVcyMVE?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T11:24:06Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "36d844fb205c",
+   "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+   "summary": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion.",
+   "link": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-30T11:09:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "deals"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "f14b9ea124f3",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel…",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "paywall": false,
+   "published": "2026-12-30T11:00:48Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "products",
+    "watchlist"
+   ],
+   "tickers": [
+    "GOOG"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "48c7a9423fac",
+   "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T10:32:01Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "tickers": [
+    "ASML"
+   ],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "ASML"
+    ],
+    "direction": "positive",
+    "impact_area": "revenue",
+    "importance": "high",
+    "reason": "SK Hynix สั่งซื้อเครื่องมือ DUV มูลค่า $6.9 พันล้านจาก ASML ยืนยันความต้องการ chipmaking equipment ของ ASML",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "ebd9b8482d78",
+   "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes",
+   "summary": "Market was already bracing for more rate increases in 2027",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-30T10:08:56Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "262df6877b71",
+   "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+   "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
+   "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+   "source": "WSJ",
+   "paywall": true,
+   "published": "2026-12-30T09:31:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "tickers": [
+    "ASML"
+   ],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "ASML"
+    ],
+    "direction": "positive",
+    "impact_area": "revenue",
+    "importance": "high",
+    "reason": "SK Hynix ซื้อเครื่องมือ ASML ประมาณ $7 พันล้านเพื่อรองรับการผลิต memory chip",
+    "model": "claude-haiku-4-5",
+    "same_event_as": "48c7a9423fac"
+   }
+  },
+  {
+   "id": "9a351d22e822",
+   "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEhuTVR2S0pHVjZqdF9TeWw2RGhNQzl1TmItZFhvRHpLeXR4QUYyRGFrRDdsUWJjSlZQdVFOVTdtZW8tYTVnVGhpTHlUdGJiNUZ5ZVNPWVRNNzlYYnVvUW92QThaYW9vRXdWZmJqOXZJcXNtel9HeE9XUXdsR0tSQUNabmxvS2RKQXNrb2xoT2VUYTFhcnlHamEtX1ZWWFdRdWRSXzJtQURfNmtq?oc=5",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-30T08:58:59Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "ASML"
+   ],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "ASML"
+    ],
+    "direction": "positive",
+    "impact_area": "revenue",
+    "importance": "high",
+    "reason": "SK Hynix วางแผนใช้จ่าย $7 พันล้านสำหรับเครื่องมือ ASML ยืนยันการต่ออายุความต้องการ chipmaking equipment",
+    "model": "claude-haiku-4-5",
+    "same_event_as": "48c7a9423fac"
+   }
+  },
+  {
+   "id": "964d58c0a3bf",
+   "title": "Indonesia says it does not re-export Nvidia chips",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVVnZnJ5UGNnUWEyX0MwdDYyR2JHdDl3OE9ObUVJZzhRa1ItajFBV05WcENhVEMzcDZyWTU3aEpxVmZQVlpaTE44Sk1oM1dlMlNtMEZpRXcteHF2a3BleV9DMnN1TGRzMmJlTlFOUU9LbUI0OTg3WVpsTkp6YlNMcVBfelZYaWNudTZVZFducEJzanV1MFAxZUZ0SjJyTmNGbkExS2FLZw?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T08:34:28Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "NVDA"
+   ],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "NVDA"
+    ],
+    "direction": "positive",
+    "impact_area": "regulation",
+    "importance": "medium",
+    "reason": "อินโดนีเซียยืนยันว่าไม่ส่งออก Nvidia chips ใหม่ ลดความเสี่ยงจากข้อจำกัดการส่งออก",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "46be6bfc96ce",
+   "title": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5",
+   "source": "CNN",
+   "paywall": false,
+   "published": "2026-12-30T06:54:04Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "14e6f4f717de",
+   "title": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDAxanljQ0NIVFIzdVMtWU5fOEZkSFhOUERXbmQwWmlvX0JWSnh3RUFGZ3pnUzJMQVRobHd1enVqV0s2WWdQRGVQd3AyZ3J5dWRNVUd5bmlNMlh0MUJjTnZLWVFhYkRLSVc3M2ZSZ0I3X1RDVVNLVEFpNS1qSERiYi10VjJoaUM0N0xiRlJHQWMya1lqRmg5UWJLdk9KTmtFYi1DYmRCX0pOclJvc2c?oc=5",
+   "source": "Nikkei Asia",
+   "paywall": true,
+   "published": "2026-12-30T06:25:49Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "TSM"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "7a1359cec585",
+   "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+   "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure in 2027 is expected to surpass the rest of the S&P 500 combined",
+   "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "paywall": true,
+   "published": "2026-12-30T05:00:13Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "watchlist"
+   ],
+   "tickers": [
+    "AMZN",
+    "GOOG",
+    "META",
+    "MSFT"
+   ],
+   "also": [],
+   "ai": {
+    "label": "fundamental",
+    "tickers": [
+     "AMZN",
+     "GOOG",
+     "META",
+     "MSFT"
+    ],
+    "direction": "positive",
+    "impact_area": "revenue",
+    "importance": "medium",
+    "reason": "ไอที 5 บริษัทฉัน capex รวม $1.2 ล้านล้าน ในปี 2027 แสดงการลงทุน AI ขนาดใหญ่",
+    "model": "claude-haiku-4-5"
+   }
+  },
   {
    "id": "320969564566",
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -820,6 +2959,25 @@
    }
   },
   {
+   "id": "2d7c6bc861d1",
+   "title": "World shares stay down after hawkish Fed minutes, oil drops",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T01:30:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
    "id": "c979fd2c9380",
    "title": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books",
    "summary": "Recent court filings reveal the company’s extensive pirating activity and pivot to scanning physical books as it sought to keep up with AI competitors.",
@@ -833,6 +2991,28 @@
    ],
    "tickers": [
     "META"
+   ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "7eda3689dd86",
+   "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-30T00:23:00Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed",
+    "crypto_gold"
+   ],
+   "tickers": [
+    "XAUUSD"
    ],
    "also": [],
    "ai": {
@@ -911,6 +3091,25 @@
    "paywall": true,
    "published": "2026-12-29T23:57:14Z",
    "first_seen": "2026-12-30T04:08:07Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "c6db57b4a06b",
+   "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+   "summary": "Gold posted modest losses after minutes from the Federal Reserve’s December meeting showed nearly all officials anticipated further interest-rate hikes.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-29T23:32:32Z",
+   "first_seen": "2026-12-31T04:18:53Z",
    "categories": [
     "fed"
    ],
@@ -1067,6 +3266,26 @@
    "tickers": [
     "BTCUSD"
    ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "5a5d3a1445cb",
+   "title": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
+   "summary": "Stocks slid on Wednesday, as technology shares weakened and minutes from the Federal Reserve’s monetary policy meeting showed broad support for future interest rate increases.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg",
+   "paywall": true,
+   "published": "2026-12-29T22:20:55Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed",
+    "market"
+   ],
+   "tickers": [],
    "also": [],
    "ai": {
     "label": "noise",
@@ -1900,7 +4119,10 @@
     "SPCX"
    ],
    "also": [],
-   "ai": null
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
   },
   {
    "id": "4e9953dd6068",
@@ -2563,6 +4785,25 @@
     "AMZN",
     "META"
    ],
+   "also": [],
+   "ai": {
+    "label": "noise",
+    "model": "claude-haiku-4-5"
+   }
+  },
+  {
+   "id": "10fbae949a53",
+   "title": "COMMENTARY: Fed wins war of independence, but brickbats keep coming",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWRnMWFPVVFubm56WFdEM1Fvc1lrTWRvalpiMjdXV2NSRkNWYlgzRUF5ZG9DNGpYT0N3NDNBaDlIQ2p0bHVaQ1Y4TDlXUVFualBvWl9GMVY2dWNIWVJuZ2MyOXNWdHozenZOSUdJSGFPZUhKTElwVE5DNTV2aEtfeVdXcGxtVURubGdTOXg0cmpYQ3dUUkx5OUNJRHQ2aERpMWZzV0FOM25QbUlYMEFneTM0MmxrZDF6SWZEYk9fdXhpMS0xU0E?oc=5",
+   "source": "Reuters",
+   "paywall": false,
+   "published": "2026-12-29T11:26:21Z",
+   "first_seen": "2026-12-31T04:18:53Z",
+   "categories": [
+    "fed"
+   ],
+   "tickers": [],
    "also": [],
    "ai": {
     "label": "noise",
@@ -6821,302 +9062,6 @@
    }
   },
   {
-   "id": "158191fdd73d",
-   "title": "Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ190RlEwNTdYcFhoWjAzeGdLejR0OU5vOHUyNUNZUEhQWjZkYXFYdXFXZWJOTU84cFpVdXktaG5GYUNJb1FBMERJVERCcnF5MGJRbTBYZTNxU2RDTVZ2RlRIQWg0QUtyZ3h1bWxxam5paGlXdEJDMmFWU2s3VnhlNWF3aEZTeUdHenQ1Zm5xRXlGMFdYZGoyelRCZHlYeTU2dUNhTE5XWlB6VENoc0RjazZGOVBGSG9jQlE?oc=5",
-   "source": "Nikkei Asia",
-   "paywall": true,
-   "published": "2026-12-24T02:50:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "361a2598b44b",
-   "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-24T02:42:10Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "a57611f5a8d7",
-   "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-24T02:33:08Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "98bf4206864c",
-   "title": "New York Liberty general manager arrested on charge of taking Amazon driver's phone after argument",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnBpTDc4V1lvT3ExcHQzYVljUjYyaGZVdjd6bFhrREZoVFkwRXhJVDhnYVdPZ3ozbERWMTVTYUJyTjd0cDFNRzk3UVVLV0syQmdtOXc5Slk3ZjF1c2txMHAtVHVpVXRZOVViMlNjX0ZnMFVmR1dnemRpUTlXSjYyQjBaRFhwQ0NSTGQyN2x2RXktZ1dkMGRrblZqdXd1a1FNQUgzZmZPd0JzbEE?oc=5",
-   "source": "AP News",
-   "paywall": false,
-   "published": "2026-12-24T02:13:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "AMZN"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "572dcb7222fa",
-   "title": "Meta AI lawsuit quotes employees saying “we are disintermediating websites.”",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzhYTVlBTENtTFFpYmkyQWdOTEhaMzFpWWR6OXZsaHFRYXlYNTNOSC0yemhfZ1oyRW1BVGlpa2Q5bUpJdWJwYXZJaU5iRkpLUk5JNTMxdW5rV3VjNTE0b1A2U3NWal9WTVFQaUpIMXlsX1BZZTJOemdmSklwZ0dEZVVR?oc=5",
-   "source": "The Verge",
-   "paywall": false,
-   "published": "2026-12-24T01:11:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "META"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "68e883545e9d",
-   "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
-   "summary": "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets.",
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-24T01:07:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "a43d70900f4e",
-   "title": "Is this the end for Nvidia in China?",
-   "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
-   "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "paywall": true,
-   "published": "2026-12-24T01:04:15Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "NVDA"
-    ],
-    "direction": "negative",
-    "impact_area": "regulation",
-    "importance": "high",
-    "reason": "US export controls ใหม่เข้มข้นต่อ AI chips ทำให้ outlook ของ Nvidia ในจีน หมดหวัง อย่างมากขึ้น",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "39061af112f7",
-   "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
-   "summary": "The tech giant’s close relationship with OpenAI was at odds with the scathing portrayal of founder Sam Altman in “Artificial.”",
-   "link": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-24T01:00:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "AMZN"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "9ffc1648f88b",
-   "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVBMQ0E0aUNNeEhEbGNuOVNTU1FEZ2VrVkhnbzVXREx1Zm96ZFpTS1VLcjZhX0Y5c1NUZGFFUmItZXdId0h0YkJQX2tHOWhsbnpZUkZuOE1CNDlfTGk4cUNqX0RkRklCTkRCQjlkVlRxLXBCTFBNc3dteVF5Vlo1TXhNYUk4cjI1NWMzNg?oc=5",
-   "source": "The Japan Times",
-   "paywall": false,
-   "published": "2026-12-24T00:57:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX ยืนยันการ throttle Starlink ใน Ukraine โดยมีเหตุผลจากการใช้งาน unauthorized ซึ่งส่งผลต่อเครือข่ายสินทรัยการป้องกัน",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "5fc33f60a805",
-   "title": "US and China Agree to Extend Trade Truce",
-   "summary": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate disagreements over tariffs. It comes as the ongoing Nvidia scandal and a move from Congress to impose new export controls threaten to inflame tensions anew.…",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-24T00:49:59Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "NVDA"
-    ],
-    "direction": "positive",
-    "impact_area": "regulation",
-    "importance": "high",
-    "reason": "US และ China ตกลงขยาย trade truce เพิ่มอีก 6 เดือน ลดความเสี่ยง tariff ของ Nvidia ใน China market",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "5be5a105f0a3",
-   "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-24T00:33:24Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed",
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "810ed19da414",
-   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-   "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-24T00:27:47Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "deals"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "9f7a61e3f0a7",
-   "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tRV83ZG9Ma1dLX0dtWDlhNzQ2SkstZWljbktJNUtFeWlVZWxoa1BuYl9MbktMY0c0WTlXT3pyWXVtRm45Z0lpQ3Vld1RwM09xcXB2Q1NKZjJjeThpZ3lybm9DakVTd3VUQVdjR0ZUNVRfQ044RHhsUk5lMGwtMnM?oc=5",
-   "source": "Axios",
-   "paywall": false,
-   "published": "2026-12-24T00:25:13Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX สารภาพการ throttle Starlink ใน Ukraine ส่งผลให้ประเทศลำบากใจในการปกป้องตัวเองต่อรัสเซีย",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
    "id": "388b1e374b65",
    "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
    "summary": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest-rate hikes.",
@@ -7136,298 +9081,6 @@
    }
   },
   {
-   "id": "5f6377327a4f",
-   "title": "Gold Edges Lower as Traders Assess Fed Rate Path After US Data",
-   "summary": "Gold edged lower, paring some gains from the previous session as traders assessed the Federal Reserve’s interest-rate path after US consumer spending picked up in November.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-24T00:06:52Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "XAUUSD"
-    ],
-    "direction": "negative",
-    "impact_area": "macro",
-    "importance": "low",
-    "reason": "Gold edge lower เนื่องจากผู้ค้าประเมิน Fed interest-rate path หลังข้อมูล US consumer spending pickup",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "402e0d8d9f98",
-   "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-24T00:05:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX ยืนยันการ slow Starlink ใน Ukraine เนื่องจาก drone use ซึ่งเป็น precedent สำหรับ service control",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "2c0f3d804770",
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5VVBhT21nN2paU2lsNHQ5QV9MN3UxVENLaGhzbERObUs2R3JGR21RaHlCbktTMG1VenBRbUZ0ZHlPZjlJZ19MT2NCOWpaTWV1UzNyUVpsZVNKTzg?oc=5",
-   "source": "BBC",
-   "paywall": false,
-   "published": "2026-12-23T23:54:02Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX สารภาพว่าควบคุมระดับ Starlink ใน Ukraine เนื่องจาก drone use ที่ทำให้ประเทศอ่อนแอในการป้องกัน",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "6c1120ba8e89",
-   "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
-   "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
-   "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "paywall": true,
-   "published": "2026-12-23T23:40:38Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX ยืนยันว่า restrict war-torn Ukraine's use ของ Starshield system ซึ่งส่งผลต่อบริการ satellite communication",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "5a2eda625382",
-   "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T23:39:48Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "14e8e08865ac",
-   "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-   "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
-   "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-   "source": "The Block",
-   "paywall": false,
-   "published": "2026-12-23T23:31:02Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "BTCUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "5958eb3987a4",
-   "title": "SpaceX Confirms It Was Behind Starlink Slowdowns in Ukraine",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHFlMXMxb2FZTmFXZlJXNk1GQ2UtRnlpVlRpV2swcVlLQ0tRNUlJVUhyUXg2dV9HZjlPbWdkOHM5bWtMSUI2a3BZNzdteHBTOUgwRnhrMzAzSmw2cXB0Zm5rZU91azV1QnVCUkRWRzJXYUswODlSZlBiRjlCU1hYdk1FS3dCX3RRRlk2MDFyTHhma25WaWN4TlBvdHRIWVBqSGZMa0hRUQ?oc=5",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T23:01:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX ยืนยันว่าเป็นผู้กระทำการ Starlink slowdowns ใน Ukraine เนื่องจาก unauthorized military use",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "09fe9b6fcf40",
-   "title": "The New Shopping Scam: Fake Websites",
-   "summary": "Unsuspecting consumers are giving credit-card numbers and other sensitive information to counterfeit Amazon, Walmart and other sites.",
-   "link": "https://www.wsj.com/business/retail/the-new-shopping-scam-fake-websites-ae67440a?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T23:00:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "AMZN"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "d3f6532853ef",
-   "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
-   "summary": "SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial intelligence and semiconductors, as the South Korean chipmaker seeks to capitalize on the industry’s long-term growth.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T22:57:34Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "deals"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "MACRO"
-    ],
-    "direction": "unclear",
-    "impact_area": "other",
-    "importance": "low",
-    "reason": "SK Hynix commit $10 billion ให้กับ AI และ semiconductor fund เพื่อเข้า capitalize market opportunity",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "d617e465c602",
-   "title": "SpaceX Says It Throttled Starlink Internet in Ukraine",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXIyYXZ0cU05OVZuejVQUE9aWlZiNEhTNU5VcDAwMVBNUXNzNnIzMmpKeGYtS3I4R0RhMHVlOHkzd1Fwblctc1RTNWl3dm4zamtqb0dVbGVwTTVLWlg0ZWN5VmxiMzliak56TXluaEl1YnlwZVZjck1JOVR1SjFSS1BvV1M1LW0xWGlNZ0tIeTgtUQ?oc=5",
-   "source": "The Information",
-   "paywall": true,
-   "published": "2026-12-23T22:55:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX สารภาพการ throttle Starlink internet ใน Ukraine เนื่องจาก unauthorized network use",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "885f26f43af3",
-   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T22:40:26Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [
-    {
-     "source": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGg4T0VTYXBlYnhRRkV1X2dVcXZyVHBodXBZVVVSbXdpOUxVbUhUdHowU3hGRU02UlJiaGRJS2c3ZXFnRTU5WGlCczRITkZod3JBZ08zTWNHaXJBU1dxQTBwWkpvS0t1LUtFbWNJaE5LQ3puMmFDRmdkejhKRHUxSW5WaTRJMGdD?oc=5",
-     "paywall": false
-    }
-   ],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX ลดความเร็ว Starlink ที่ Ukraine เพื่อป้องกัน unauthorized drone use ส่งผลต่อระบบสินทรัยที่สำคัญต่อการป้องกันประเทศ",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
    "id": "ce490ab21a22",
    "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
    "summary": "The S&P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.",
@@ -7440,906 +9093,6 @@
     "market"
    ],
    "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "ad7fcf391ef0",
-   "title": "Asian Stocks Rise on Tech Rebound, Trade Truce: Markets Wrap",
-   "summary": "Asian stocks gained as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T22:23:07Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "market"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "e6d208384279",
-   "title": "US stocks rise in their last full day of trading for the week",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5",
-   "source": "AP News",
-   "paywall": false,
-   "published": "2026-12-23T22:15:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "market"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "13509834b653",
-   "title": "Space Exploration Technologies Corp. Class a Common Stock (SPCX) Stock Price and Data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOWlUWlhwRmI4bXNROU9mZXRUN3hfenFKVk81NldtbFNCTF9qbGx0Mlg2SjZ5WUM5MFA0MzF5Y09SVG9yMVZGLTVkN0lKM2lWblVVcC13RXlFRkRuQ0dzRldlSm9kYmlj?oc=5",
-   "source": "Business Insider",
-   "paywall": true,
-   "published": "2026-12-23T22:12:15Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "ca8f5cf8585f",
-   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T22:00:38Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "380ba3e92a04",
-   "title": "U.S. Stocks Rise as AI Optimism Returns",
-   "summary": "U.S. stocks rose as traders shrugged off interest-rate and inflation concerns and jumped back into artificial-intelligence bets.",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T21:56:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "ab578be0bbd5",
-   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-   "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T21:55:01Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX ค้นพบ extensive unauthorized drone use ใน Starlink network ของ Ukraine จึงจำเป็นต้องควบคุมระบบให้บริการ",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "db330663cf67",
-   "title": "Sticky inflation and resilient spending may lead to more rate hikes, says CIO",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12cWFmbFFnTklVZENXXzByd244UDhCQnpCY0dWUjFRc09PaVN0eHBZV1EwcXJDanNJbUZuaGRZYjZlbjdwMUQwMGhJTXktRjNJaXNDUnRoVDVTY1VPeW84elh5SWdXMkE?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T21:52:22Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "ebba339eaa64",
-   "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T21:51:36Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "1c1b42c2dbcc",
-   "title": "Anthropic, SpaceX, Nvidia, Broadcom, MP Materials, Super Micro, and More Stocks That Explain Today’s Market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRHJJOTBrNmV6TVpVM2RHT3R6VHp3TWpmQ0Z3dEJzVDBmN3N2VkhmQnBTVjNobmRlRnBJTGlPOTRKMXlaeHNuQUpXNXlHNVk3U0RZZERjdGVySGNTZHBVQllVNDg?oc=5",
-   "source": "Barron's",
-   "paywall": true,
-   "published": "2026-12-23T21:49:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "AVGO",
-    "NVDA",
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "dc8579c0e5c9",
-   "title": "Gabelli's John Belton: ASML not priced for perfection",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGZZRXpOZTB3ZUFBdFl3ZmVaa191Z2Y0QmNoZzN1aXh2VFQ2QUh2S1VRNDRZckZzRkhOUXlMU2hlb08xTjYyaGNwS3U1SHdGRzFraTBPc0Zldi1kOFRZM2dCTXlQNW5GOTFETzVyVmFYNFktbkdBcFdJeDNmdkkyd2hrMDExNHVyenBrTUdqMDFVU1MwY1ZCVGlR?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T21:43:39Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "ASML"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "f838ec9664c6",
-   "title": "Wall Street gains, oil dips after US inflation report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T21:43:38Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "73084b01d50a",
-   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvc2NqS1JrRDVUS0tlcXYyTXJ4TUNWd255XzJnYmlWaVJpejdnTWVEaVlYQjJrZ1NrWXpfTklXNEtiaFpmU0ZheXVqTU84akZXM3diampjQzMxa3NIVm13VnlzdXA2T196TG1BaFVWV2tZam9CZDJfeHRB?oc=5",
-   "source": "The Verge",
-   "paywall": false,
-   "published": "2026-12-23T21:40:44Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX ยืนยันว่าจำตัว Starlink ใน Ukraine โดยจงใจเพื่อ prevent misuse ของระบบ drone attack",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "7b27ad6c8742",
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T21:37:12Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist",
-    "market"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "9687e88a4623",
-   "title": "Chip Stocks Swing On Trump Question",
-   "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
-   "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T21:26:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist",
-    "fed"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "5320a1deecb7",
-   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T21:10:57Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "11e61dde0b72",
-   "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-   "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "paywall": true,
-   "published": "2026-12-23T21:04:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "AMZN"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "e85b5b9f22b0",
-   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T21:02:02Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "bd64f6037a95",
-   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdkkxUVp4ZlNDRUhra0xJX1NWZXdMZ0VKanpXT3pCeWVUdENUQU1UWGlnM0N1ZVI4Tk1FWV9XRG1kVFFRbVFLXzhyMnAwMG52NVZFTUtEM2FzVkxSWi04NXJYUFUyT1NWaVdzSEhBN1hDRHVZbXczZUp3OVJTdmI4aVRxa3BwaGltSEJBeGhKVXdEQVNDMHVUNUc1RTFGa0FpdDgteDJ3U2stUG9QVUxYU1JHUjhYMjl3eGJ6VjRyVURSQQ?oc=5",
-   "source": "Ars Technica",
-   "paywall": false,
-   "published": "2026-12-23T21:00:50Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX อธิบายรายละเอียดการ restriction บน Starlink ใน Ukraine ต่อสมาชิก Congress จึงเพิ่มความเสี่ยง regulatory",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "9d02bce655cf",
-   "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGVWeUw1OWhfNzFPMHYybjlhcFNrQmo2TkEzeEtpNjMyeXFwRFI2RmRNMzU0cUd6VnZpdC0tbUxzSGJ1RjVycmpRTXNITW41dk5HV2VadEdkbnRMSDVKWklsOVZQMlBma2UyNXlUQk1KOXJhbWt1V1pCRFNncFhiWWRXM2lDcVBzTzNURVRrMU56N3VDdUg5d1h0ZWc5LUNiUW5maTNWM1JobWtQOVNQWTRuM2pSeGoxTVcwRg?oc=5",
-   "source": "Kitco",
-   "paywall": false,
-   "published": "2026-12-23T20:58:04Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "XAUUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "1db322dacfe3",
-   "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-   "summary": "Mitsubishi UFJ Financial Group Inc. predicts the two-year US Treasury yield will fall to 3.75% by the end of next year as the Federal Reserve is forced to cut interest rates.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T20:19:34Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "86ccfa9b0998",
-   "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHlzSjVtR0EtU1c2TWJyN3pxeElXTU50T0ZsdUFxNEowZnY5ckttaEtMNC16NmowY09sWVJKV2lLLVh1M1dTVGVzRVB0RGFVamNoS20xMi0wbzYyUVZVdVhNVjhYM2RucUJsendGenA5LV9HblRKYkJiSmEtT2ZGTk9JT1hWZ3h6RjExcFhIZw?oc=5",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T20:18:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "SpaceX สารภาพการ throttle Starlink ให้ Ukraine drone forces ซึ่งส่งผลต่อบริการทางสินทรัยของประเทศ",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "a670535bbdef",
-   "title": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazZKLWgyelNEQ284OWF1WTNCcWtLc1pGbnU3WXFSVVF0QnJueGlnMm1TVl8wMm5BZ2p3dEtkb3lFaUNZMkliMHBlSE9ZaWlyc0Q5ZkFhdFBJdlU2aVVEUXY4SGhYNmdNUUNDYzVXbF9pYTFZMHp5Mnlfa1UzQmRWcUVwLTY?oc=5",
-   "source": "Barron's",
-   "paywall": true,
-   "published": "2026-12-23T20:14:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "06888475971d",
-   "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T20:05:22Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed",
-    "crypto_gold"
-   ],
-   "tickers": [
-    "XAUUSD"
-   ],
-   "also": [
-    {
-     "source": "MINING.COM",
-     "link": "https://www.mining.com/web/gold-price-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data/",
-     "paywall": false
-    }
-   ],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "XAUUSD"
-    ],
-    "direction": "negative",
-    "impact_area": "macro",
-    "importance": "medium",
-    "reason": "Gold near one-month low ตามการ Fed rate-hike bets แม้ว่า soft inflation data จะโรยตัวลง",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "02cbe55f136b",
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-   "source": "Decrypt",
-   "paywall": false,
-   "published": "2026-12-23T20:01:02Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "BTCUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "79933b5ce395",
-   "title": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg?oc=5",
-   "source": "CNN",
-   "paywall": false,
-   "published": "2026-12-23T19:58:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "negative",
-    "impact_area": "other",
-    "importance": "medium",
-    "reason": "Musk's SpaceX สารภาพการ restrict Starlink ใน Ukraine โดยเลือกระหว่าง service availability กับ strategic warfare responsibility",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "885f26f43af3"
-   }
-  },
-  {
-   "id": "71125d181955",
-   "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXp1dnJSZWRyTmJsQkwtb0VSSGV3Q2dfYy1Nc215NlVMY3RRYmk4eGpMajV6eV9DVTZlZ3NockdsQmFKUTQ4NzRmTEl6QjVsUXdSZ3ZYVVlPdS00cG00T3M0Rk1xbGVya0JOaW5tREJWTzFYd25TdXBNUFNtVTBqNVJPZmwtU3NPaUE4SXhNOE5wSktfUTA4YWJPVEp2dGUxV2U4WFpYQWhnaUVGUU5acHkxWHpHUTg5eWxoYzM3bk1BblJGclFjZy1jTzliUXM?oc=5",
-   "source": "MarketWatch",
-   "paywall": true,
-   "published": "2026-12-23T19:51:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "META"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "9ffcc8a0c3a9",
-   "title": "Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWhzeGpTZlpKWjVRYjhzZ3ltSWU5dmJLemFkcGNoWWI1Uy1VNWpIcmN0X2wzZm5rOTFTSFItdVcwODg2ZUI4TXRtMW5TOHZ4TXZfN2xpQ0YzUTRxNzFTbmJVQWtkRmhlYnlyZHVqSnBHUFZFYXJ1aVc5RG8xSGdxaVRrSEpGdi11VkdJ?oc=5",
-   "source": "Barron's",
-   "paywall": true,
-   "published": "2026-12-23T19:26:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist",
-    "deals"
-   ],
-   "tickers": [
-    "AVGO"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "AVGO"
-    ],
-    "direction": "positive",
-    "impact_area": "regulation",
-    "importance": "high",
-    "reason": "Broadcom stock ได้ upgrade เป็น Buy ถึงแม้จะตกในช่วง chip export curbs จึงสะท้อนมูลค่าซ่อน",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "8d327220c7fd",
-   "title": "SpaceX Just Pulled Off a ‘Double Catch’ and Scored an Upgrade",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmp2VzJjd2MtUkszN3RzOWd2aUctSFJZZmtMSmtiS2xfbUI1c1Nma3g2Q2hjQXZCMzM2ME1rSEUyM3NyWFFQbkpSdjJtblhUWVJBeHZPM2VnUE5KWGhLMURtemtaTjFnZkNTb1VGWVU2dmVSUExUYlpwQkFPUF9FVTh1RGxFUE9VVk1TRA?oc=5",
-   "source": "Barron's",
-   "paywall": true,
-   "published": "2026-12-23T19:11:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "positive",
-    "impact_area": "other",
-    "importance": "high",
-    "reason": "SpaceX ทำ double catch สำเร็จ และได้ upgrade ซึ่งสะท้อนความสำเร็จในโครงการ reusable rocket platform",
-    "model": "claude-haiku-4-5",
-    "same_event_as": "a7e81de61097"
-   }
-  },
-  {
-   "id": "cbe45812ea14",
-   "title": "How Nvidia's credit rating cut could impact OpenAI",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0doT01EVC1fV2VpSFZhXy1KeXUxaDREUUdydlR2c2RHWTBITHYyejZLRGhmc3FvZ2o5Sm91c1RNNVNiWXhvWEZIUFVYVHlnM25QVjdVMTllQVdKQjVMVmZKTHEzQk5fZ0ZLcXRGZDNXeUwxRHRiak1vQjMxeUREMFJQSGJ2c0g1YVUyZlVndi1UbXY2T2pF?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T18:53:23Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "66866c8557ce",
-   "title": "The S&P 500 and Nvidia are flashing warning signs heading into 2027, says Todd Gordon",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU0wbVNlZFlTeWxTa25WY0ZQZ0hIX01jLWRfS1FNNndKX1RJWFVnS1RWZUhLS19Sa2xWQk9RRDg4eHo5Y1dQb1NtaXZSb0JCMldqdlJSdkNreTFoRHBVU3h4eExqUlR6MV92UjNoRHc5Uzk0bk9ZY21QcFFFallwWkRNMnJTYjNXUzJ4UlR2SnBkczVRaUZKWWRVTzBOb1NlVW9MeF9qa2tkd0xsOTN4NUN4SS12T1FQZ2FMcy00bGRLSng0?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T18:42:19Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "86cdedec4185",
-   "title": "Nvidia Buybacks Could Be the Most Generous of All Time, Beating Apple",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MeGpfLWJNd3BKdklxbzh0U0lqZnBXMHNQa0hDM3BIN0FfUVpoay1zSmU4WFktdXZWaDVqZnhBeHR0YmE4X0VfLTZwd2VLQXhZR2c1amd3NGZnTzlubk9jVm9vSm9QWkZPNnJkdDBmSnE1MVVHUE5uSA?oc=5",
-   "source": "Barron's",
-   "paywall": true,
-   "published": "2026-12-23T18:34:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "6a00fa812097",
-   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
-   "source": "The Guardian",
-   "paywall": false,
-   "published": "2026-12-23T18:28:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "a7e81de61097",
-   "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWszSXRKUlQ1cDZhR2JiR01XSDhMUWFlekdDM2JzYVJ4Vl9ISko0NXVZd2plQ1R2S1RlSUdiZ1czMldIQ0FuS1lrNFFHT3pERGQwT3QzRlRFR3gzLUt6REIyWXlaVzc0MW4zbnJObVkwR3dPLWtCZENCa01FY0IwUGN1NFlDZy1EWkE?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T18:09:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "SPCX"
-    ],
-    "direction": "positive",
-    "impact_area": "other",
-    "importance": "high",
-    "reason": "SpaceX สำเร็จโครงการ historic double catch ของ Starship rocket ซึ่งสำคัญต่อเป้าหมาย reusability และทำให้บิน cheaper",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "75f4f704a34e",
-   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T18:02:20Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "GOOG",
-    "META",
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "GOOG",
-     "META",
-     "SPCX"
-    ],
-    "direction": "unclear",
-    "impact_area": "regulation",
-    "importance": "low",
-    "reason": "US senator ระบุคำเตือนต่อ Meta, Google, OpenAI, SpaceX เกี่ยวกับการตอบแทน whistleblower ซึ่งอาจส่งผลต่อการเก็บรักษา talent",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "ecb3b157ec76",
-   "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T17:51:13Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "e217f1f70bc5",
-   "title": "DCLA's Sarat Sethi on holding Nvidia stock: They are still in the sweet spot",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkY2emxsS3k5YnZ1T2ZIbDdVUzlyTTQ2SFdaYVk2SElrakJzSF81SXdFTzBFNGJqTGRDUHZTa2dVR003dG9RZVg1RWMzUkRIc0lFcFdveHRzckNnT2YwNWJFMkhYcjB0S1pWR05DOWZpOFNVckN3LXliS1hhNmlDZEQtanpRSXU3UFNYWE9BeWRoTTZmRmZBdzhJMUgwUUZxaVN2ZGgwUy05NXA0bEtBUTJJazFaQ0ho?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T17:47:49Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "0a4a92d0058d",
-   "title": "Bitcoin just did something it hasn't done all month. Then hot inflation hit.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmljcW5LTlJBdnpJempieFlld0c4OHN2U3FNVWdsUUZvR3EwZ2hOZk1Ga25VWnR4NFNtbl9sRDN2RDNqNmNnQmliT1d5Rk5QR1ZXYzBmWTY5c0EtYmM1Q1dVQ0o2b3o1SUowZ3p3dGlaalRCc3pwZGhsRVMyQ296TWVZTkZ6TUVweC1DUnk5YnQ0dWxKb1ppQU5DMVpJalZVN1ZQQzFQWFRZV3JjdUJudnpJOWc?oc=5",
-   "source": "Kitco",
-   "paywall": false,
-   "published": "2026-12-23T17:44:13Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "BTCUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "3d12bc8cabfc",
-   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "paywall": false,
-   "published": "2026-12-23T17:40:18Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "BTCUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "BTCUSD"
-    ],
-    "direction": "negative",
-    "impact_area": "macro",
-    "importance": "medium",
-    "reason": "Bitcoin trade near $47K ตามคาดการณ์ rate hike 85% แต่ Bitcoin ETF outflows ถึง $2 billion ใน December",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "e97867907d1a",
-   "title": "Brad Gerstner: We added back positions like Nvidia and CoreWeave that we had previously taken off",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRm5HRmJKel8wSGV2VTcxRzlpemxQSkppTlNpWnRUbFNBbDh1c21jTXhJNGtmN2VkMGpkLThOcUxyUFRPcXNubVF6cnFCY2JlZjBuUzBjZnpVLWFJMEstZjBZMkVpajk4dzJmQXRTRm5KQWtmMnViU2tYeXI0bVVJZl9uR0owOWRCU1gzV09YWUQyOHY3aXJaYW5BODNlcnVKVE1aVld3MWZNRE40cEpYa0dzcWw3cFk0VHp0MnFjeGpkVV92OVRwYTRmNVQ3UV9nQ3JFd1ZB?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T17:40:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
    "also": [],
    "ai": {
     "label": "noise",
@@ -8368,351 +9121,6 @@
    }
   },
   {
-   "id": "c83c3ac75199",
-   "title": "6 stats that show how Amazon’s data center investments strengthen the US economy and support communities",
-   "summary": "From jobs and manufacturing to expanding the local tax base, Amazon’s data center investments are delivering tangible economic benefits to communities across the U.S.",
-   "link": "https://www.aboutamazon.com/news/company-news/amazon-data-center-investment-us-economy?utm_source=rss",
-   "source": "Amazon News",
-   "paywall": false,
-   "published": "2026-12-23T17:11:35Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "AMZN"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "e42d687ffe53",
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T17:10:38Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "ASML",
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "ASML",
-     "NVDA"
-    ],
-    "direction": "negative",
-    "impact_area": "regulation",
-    "importance": "high",
-    "reason": "ASML ทำการ lobbying push เพื่อต่อต้าน US legislation ที่ระบุ Nvidia ซึ่งอาจจำกัดการขายเครื่องผลิตชิปในจีน",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "9a5fbea11033",
-   "title": "Rolls-Royce Holdings advances Wednesday, outperforms market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa3pPbGtKOTExWU1QM09yb2ppYk1yaHFTa3VERUZmQTNMN3FhaW95b0NLLThGaDYydHpoa0ZGODZ0Rk4tbHpoNjdkYk90eW5BU25vUTJzb1VKdkNYZ1lyU0h2WktkNGxBVHpFSUl2bE43R25LU3ByVzdIYzIwTi1BRFg5RGVOS08zVUNya1FpQWJSSWxpa0djMWpSWkhueV94cjRmbXVyZk5QX2dOSXd4MTg0NEJJUi1sbGpySXU1M0ZrbVRDMlhWb0NTVG1mME5memc?oc=5",
-   "source": "MarketWatch",
-   "paywall": true,
-   "published": "2026-12-23T17:07:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "RYCEY"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "bd13f77b8b8b",
-   "title": "‘Can’t afford food’ Google searches doubled under Biden, then doubled again under Trump",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWNyMC04S2oxbjl1Q2c0U3pkR2Y4TW05amRZZFRDRE9xNUJZWGUwUm12Q19YczFhdmhVTXRvY3JkanBfMVNlUFl5RURkR2hFa0p5UkxhcVZuWG4zanVybUxiaFdIVzlFN0NRQlNSWExaRFBLVkJIVDlDSnlraXZoaUNweUpXMlE0b1BvcUJYQU5nVG5JR0JLYw?oc=5",
-   "source": "Fortune",
-   "paywall": true,
-   "published": "2026-12-23T16:21:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "GOOG"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "31b5880d1a10",
-   "title": "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmUtdTZEQmxPMlJ2QjFKbzJZNHc2ZlM1OFFKWG9lbUtWTUxYempYa2ZuS3NtdjVMNmZ1QWlZWVZQRlc3NzlhcUJwbHBsdTFyallQRjBjY0hfZXFlc1g5N3k5Y2lFa3ZkMXYtcHBaYkR0LVdRRUQtdElLRjY5ZFAtMF9nZFg1UDF4WENuM3NHT1JZTUo4dVBrMkRLejFDeXFRWWN6U1FvR2dVQnVPcUZ6di1LcmVPZWI5N3F5VVZHcmt6b1U?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T16:02:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist",
-    "deals"
-   ],
-   "tickers": [
-    "NVDA",
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "4a62cc181f40",
-   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T15:56:31Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "market"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "4d3ba0f79852",
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T15:16:06Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed",
-    "market"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "MACRO"
-    ],
-    "direction": "negative",
-    "impact_area": "macro",
-    "importance": "high",
-    "reason": "Core inflation accelerate ถึง three-year high ตามตัวชี้วัด Fed PCE ซึ่งแข็งค่า rate hike outlook",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "8b69af2079c7",
-   "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
-   "summary": "Ten-year Treasury yields rose to 5.032% after the data before retreating, and ten-year German Bund yields rose to 3.260% from 3.252% beforehand.",
-   "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T15:03:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "88b6f7d1d033",
-   "title": "Micron Stock Isn’t Immune to a U.S.-China Trade War. Here’s Why.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlN1TVBFZ1J2WUZnS1lxRzBXNmFmWnlicG9sUGpFQ01CVS1Lc2RWNlF1cW02bFlPYmFWUlVZRkxieFNsdl9pNW04YTlqMWpZQ2pMRS0xSGJfNGlMRDB6clEwbDhDa2Z1LXZMV0o2eW5fb3FjUmlCUW9yUlZfLW10aVpn?oc=5",
-   "source": "Barron's",
-   "paywall": true,
-   "published": "2026-12-23T15:03:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "MU"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "97e234d000be",
-   "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkYteDNmMXFXYlNyallnTGtJRElEWjZITzh3bXIyN21iUTlfZjJ0dGl0TGd3aXJWeE1SUGp3UGxDRFpxZmRXb2V3eUsxYnNTSnNmZFhkTHA0TkZCV3Q4TVdpMVNTMjlkODJqYTdFT3dDUmVVQ0wtQm1jVFIzXzBoVmhlc3RUYWhuNkRVOEd6MnQtXzNPTFhpVkFNSExTbExpLUVKd2FPNA?oc=5",
-   "source": "Kitco",
-   "paywall": false,
-   "published": "2026-12-23T15:00:23Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "XAUUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "a872e2c185ff",
-   "title": "Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents",
-   "summary": "Plus, missing Pixel 11 deliveries are forcing Google and retailers to walk a tightrope between curbing refund fraud and keeping loyal shoppers happy.",
-   "link": "https://www.wsj.com/cmo-today/luxury-toy-cars-turn-toddlers-into-rolling-billboards-for-parents-3b028515?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T15:00:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "GOOG"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "2c983d8e4d37",
-   "title": "Power On: Will the Smart Glass Market Overcome Privacy Concerns?",
-   "summary": "On this episode of the Power On podcast, Chris Welch shares his experience of the Google smart glass with Mark Gurman and Vlad Savov. They also unpack the privacy issues surrounding the smart glass market. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-23/will-the-smart-glass-market-overcome-privacy-concerns-video",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T14:51:37Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "GOOG"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "428347aefa17",
-   "title": "How Nvidia's downgrade in credit could hurt OpenAI's bottom line",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXRoN3F3Q2FjdmlydXprQVRrdEYyWFJITE5mam5HWFRhLW5idk5JWG1lVEFmSUgxeW9RMjNpaUdrWnJNZXEzWTJzOGV1VHVyT2FTblcyT0lIZmQ4Wk9wSXRoLVNnOEhFYVpObGI2UllhUHg5YU1OX1E0NzJCVTM3dGpWWlhWQ2lmRWE5di1uTDlIdnRtMlNZVFhoY3FTUTkxWFY1YjlNakY?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T14:51:33Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "db5f0dbc015d",
-   "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeDRGYk14MXFuMUcwWFluX180X1d0a24zZGdxc09iU2lQSlR4bHNPMkJzVUc1LTZORmI3MWE5c0o2N2ZSRmxJbl9CZHRfeG9SdktMR21YTU05N0wyRXJCT2hUUDJNX3ZPVENldG91Z3BNaS1BSEtRRzVscFE5NUdOaGlmRkJCTTV5UWRiazF5alZnd3FGY3VoQUNDVGNyYTRIaVlnVHNNUVIxTEJqZmFic1FCTTJJSTdWbGotdW9pX1htbUFC?oc=5",
-   "source": "MarketWatch",
-   "paywall": true,
-   "published": "2026-12-23T14:37:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "MU"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "db6ecdd0ed78",
-   "title": "Dollar Rises After U.S. Inflation Data",
-   "summary": "The dollar climbed after November’s personal consumption expenditures data came in above forecasts.",
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T14:34:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "c9c50dae3aca",
-   "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
-   "summary": "Marlboro maker Altria Group and consortium partner Japan Tobacco raised their proposed offer to buy U.K. peer Imperial Brands to $38.58 billion, calling it their best and final proposal.",
-   "link": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T14:30:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "deals"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
    "id": "c636c45085c8",
    "title": "High-Frequency Transformer Market Forecast to Grow from $2.89 Billion (2026) to $3.99 Billion by 2032, Profiling TDK, Murata, Delta Electronics & 22 Other Key Players",
    "summary": "",
@@ -8726,124 +9134,6 @@
    ],
    "tickers": [
     "6981"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "a0a11565a290",
-   "title": "Power On Podcast: 2026 Tech Recap & Look Ahead to 2027",
-   "summary": "In Power On’s final episode of 2026, Mark Gurman is joined by Bloomberg’s Vlad Savov and Chris Welch to look back at the biggest technology stories of the year and preview what Apple has in store for 2027. They discuss Nvidia’s extraordinary year and soaring consumer…",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-23/power-on-podcast-2026-tech-recap-look-ahead-to-2027-video",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T14:08:53Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "80b3068a69d7",
-   "title": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGVhQW5yYjhmdUZ0cE14SVM5MWt2ZUFOQ2R5VGVJSW9uQzNySzR3SjBZbE81ZHFGMzVScjRiZ2JFX1dIa2JCeDBTMktMMzFOamVZa0NJczdDajVBTklDT1JxQ1hzc3pza3V0NDZ1YTJ1WU5rZlRGS1owSzdWTk1WdzFyMGxaZlE5WXgxUXdIb1g3NmFELTFUUGF5T2pid01xVVlBWmhDMkFKRkxUenBKdk53LW9YampD?oc=5",
-   "source": "Kitco",
-   "paywall": false,
-   "published": "2026-12-23T14:08:23Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "XAUUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "1c63398cf751",
-   "title": "Meta smart glasses could face Dutch ban over privacy backlash",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T14:01:35Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "META"
-   ],
-   "also": [
-    {
-     "source": "The Japan Times",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRlk0c0EtbzRzWXNBdk5VMnRDSDBSM1J2SDlPQzI5S2l5QlA3MjlfaGRyTnpFdVVQanZaRG1EV0RIU1IteF9Sc1FDb0g4N0JtaWhsX0c5cndCUmI0bWlBcG9NMk5KWVdZZkExc1ZSeWV2XzJLdmJnNjVQSXp0OW1rdEp0ZFl5dnZwd3VSUGl3?oc=5",
-     "paywall": false
-    }
-   ],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "META"
-    ],
-    "direction": "negative",
-    "impact_area": "regulation",
-    "importance": "medium",
-    "reason": "Meta smart glasses อาจเผชิญการแบนใน Netherlands เนื่องจากความกังวล privacy ที่อาจส่งผลต่อการขยายตัวในยุโรป",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "bf6711324616",
-   "title": "Five Trends That Will Change Enterprise Tech in 2027",
-   "summary": "Plus, Commerce’s failure to blacklist Megaspeed; Nvidia gets downgraded.",
-   "link": "https://www.wsj.com/cio-journal/five-trends-that-will-change-enterprise-tech-in-2027-85a5e1c2?mod=rss_Technology",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T14:00:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "15ae8be2e879",
-   "title": "Parents are joking about the antics of their baby SpaceX shareholders",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRl90RW9xZWFycmNkckhxcjlyOHpHdzBQdUNwSENHbmVpNXJTazFNeFhzeFFtUG5tZHhSMlozUGVUbzlDV3FIYjVTZGU2c21oT0FmbDdHbU1PUXdINmRUMzBxRFJhNEFXd3M4Z2Fvd2ZhWm13MWdYd1RrZEFkTjRrSzdxWnVlMWEyeS00NnJNQkpaX3M?oc=5",
-   "source": "Business Insider",
-   "paywall": true,
-   "published": "2026-12-23T13:49:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "SPCX"
    ],
    "also": [],
    "ai": {
@@ -8871,27 +9161,6 @@
    }
   },
   {
-   "id": "a7e969d27dde",
-   "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUk4ydjk4OURTMFlGVmo5bnJDV0hSdVlmem1vam11MS1uMjREN2Nka2VDUnF5Q1g3a1lLNm5pMWRvYW5xZzVpWHJyVm1vTzBEY205czNTV1pEWXB4YWVZY0hzaktKOHNqLU5CRDJITUJYbE1fTTd2a1BKR3N0WTd6c1liSl83MEFUYWlWWG9mQmlhY3hlZEcyOEQxcUZvcTVzSWtDN00tUHI3QWg5SUJyVWN6TlVvS0E?oc=5",
-   "source": "Kitco",
-   "paywall": false,
-   "published": "2026-12-23T13:31:59Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "XAUUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
    "id": "5d96e6ad18a2",
    "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November",
    "summary": "",
@@ -8905,261 +9174,6 @@
    ],
    "tickers": [
     "XAUUSD"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "2d40c711b717",
-   "title": "Personal Income and Outlays, November 2026",
-   "summary": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3…",
-   "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-   "source": "BEA",
-   "paywall": false,
-   "published": "2026-12-23T13:30:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "MACRO"
-    ],
-    "direction": "unclear",
-    "impact_area": "macro",
-    "importance": "medium",
-    "reason": "Personal income increase 0.3% month over month ใน November 2026 ตามข้อมูลจาก BEA ที่เสมอตัวเทียบปี",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "2bc54572c754",
-   "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-   "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the third estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2…",
-   "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-   "source": "BEA",
-   "paywall": false,
-   "published": "2026-12-23T13:30:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "MACRO"
-    ],
-    "direction": "positive",
-    "impact_area": "macro",
-    "importance": "high",
-    "reason": "Real GDP growth rate 4.3% annualized ใน Q3 2026 แสดงความแข็งแรงทางเศรษฐกิจ US economy",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "2931557010a0",
-   "title": "OpenAI exposed to Nvidia downgrade: Here's what to know",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFpWY3dybEllclM5ajY2M2dHWFlNRlNfV09tUEllOWZyMWs1LWltWlJBUzlGdFF0U1dlaGtIWkRvNXBsZWRpVGpJSlY5Mkx0djItUm93eUplazBEYmt4RnlCZ08zeVo4MnNKbTQ4OFpLUjZlM0pJREh1Nm91ZVJOaU8zWEhwYU94S1RXVGpDTXFkRURQN2RDMEhCel8?oc=5",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T13:12:24Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "0dbabdaa4e3c",
-   "title": "Meta is ‘glasslighting’ me on smart glasses privacy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1ByTXF5WkhjMkswVGlFREhscHkwVGppM0xiNFliMXNtREctVEI5TlEyaGcydmdJdXhHN0phb2g0LXpLVW14S0VIVVZKUlQwNkxoeFNXN1VCbmxmOU1FRHhJWGQ3VjItWTJQVFVSZ25ZWDFSVS1fU2ZwS2w3bG9JbkFITkY2Z1NJYUF0V1puODd1OE40MDRxSGNBcXpoSXBwNWI0YnhISWdfWjlzTTNzQw?oc=5",
-   "source": "The Verge",
-   "paywall": false,
-   "published": "2026-12-23T12:30:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "META"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "919de59f0b89",
-   "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN2NfNTV5bFVuclBmd1M2dmY3T0hCSEk2aU9rUlBveW9Mb0RPVkRnVy1vamp6dzZmd3BCSTVUcER1TEVyWm1JWnJlbVRHS2NzTTRiVkJZUnJhc2NadDZSS2RrSnZoVzRkRjUxQ0tLWml6THhUamdHNFdQRVlObE42SGRzaFpybTJncFV2bm9kRFI4Mk9VOG9fVDFrY1FTUWlPcEtOelF4clUySmJ0RUM5RjllcFRlVlZUWkRidmtObl9ucVF5eE5PdW5uU2U5Mlp3SzV4NEFadGRsZw?oc=5",
-   "source": "MarketWatch",
-   "paywall": true,
-   "published": "2026-12-23T12:20:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA",
-    "SPCX"
-   ],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "NVDA",
-     "SPCX"
-    ],
-    "direction": "unclear",
-    "impact_area": "other",
-    "importance": "high",
-    "reason": "SpaceX กำลังซื้อชิป Nvidia มูลค่า $250 billion แต่ Wall Street ไม่ร่วมสนใจในข้อเสนอนี้",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "e52a8e5b7f17",
-   "title": "Amazon Makeshift Delivery Hubs Bring ‘Chaos’ to NYC Sidewalks",
-   "summary": "It’s a common occurrence in New York, from wide thoroughfares like Park Avenue to narrow streets in Brooklyn and Queens. A box truck pulls up, snagging precious curbside space or double parking. The rear door rolls up, and Amazon.com Inc. couriers gather with push carts to…",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T12:15:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "AMZN"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "273580d07848",
-   "title": "How AI Is Changing KPMG’s Auditing Process",
-   "summary": "Plus: S&P Global Ratings lowers its long-term issuer credit rating on Nvidia.",
-   "link": "https://www.wsj.com/cfo-journal/how-ai-is-changing-kpmgs-auditing-process-0df6bedf?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T12:01:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "4508b11ba68f",
-   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-   "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
-   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T12:00:01Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "META"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "df12162635c7",
-   "title": "PC sacked after messaging sexual assault victim on Facebook",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13LTFlLUxYLUR5RVp4ZkFManVfNUVWZmYtclVYQkFjeXcxZmxsRGJ1MERWbUtHZEN6QWV4LURVaTZqZ2d2ZEwtU05VaTdEemxYdklyNEYycHlqOEU?oc=5",
-   "source": "BBC",
-   "paywall": false,
-   "published": "2026-12-23T11:42:24Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "META"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "51eee52b2fba",
-   "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-   "summary": "Treasuries drifted in a narrow range after the Federal Reserve’s preferred inflation gauge came in slightly higher than economists expected, cementing the bond market’s outlook for further interest-rate hikes in the new year.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T11:33:12Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "fundamental",
-    "tickers": [
-     "MACRO"
-    ],
-    "direction": "negative",
-    "impact_area": "macro",
-    "importance": "high",
-    "reason": "US PCE inflation affirm outlook สำหรับ Fed rate hikes ส่งผลต่อ Treasury yield และการลงทุนในสินทรัยหุ้น",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "756337b26b0e",
-   "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-   "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
-   "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "paywall": true,
-   "published": "2026-12-23T11:00:02Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
    ],
    "also": [],
    "ai": {
@@ -9189,131 +9203,6 @@
    }
   },
   {
-   "id": "418f2a13ebcc",
-   "title": "Our year in Google searches revealed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdjJYVEp6VGZ2OFJXTFVtZGtvX21seEJnWlRvZmlGX1VYRVhUSUozQ1hSVHVIcG5FSkl6MjlMUERoTTV1SnFteWJyVUY3RUVJOGhtNExQRVJKZ01xYUhLbzFJbkJGODJVM2RaNTZ1LVZhQ0pTOTE2aXBKQlZ0TW9XTzBtU1NqMWZsUWJj?oc=5",
-   "source": "Axios",
-   "paywall": false,
-   "published": "2026-12-23T10:48:36Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "GOOG"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "62fac5387083",
-   "title": "Sterling holds at multi-month lows against dollar ahead of US inflation data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2NvSXdGbzVJMTUyVElmLUlZVnJKdklCMVlKQjY1cmZjTnptTHNEOHBnRmhPUkRvT2dudUVqaVlveHNWMDlZM1ZBdjNnNVhXOFRZYk1hTEtTMm02TWg3RFJzU3JHZnhnemlRSV82ekt0dEh2UGFmYkxBaU14ZXJDQ2hBTXlEdXo5ZVJiTFJxeHB4YmxvQlNEVVBiSlI3R1VkRGpSY0ctNDA2QUlFRVozX1MySExKUQ?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T10:42:12Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "81151671425b",
-   "title": "I'm the ex-VP of HR at Microsoft. If you decline a buyout offer, here's what to do in the next 30 days.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlh3TW8tcW1ka0xlcHJtOUQ0c2VSQzRPbVVkZUJIWmkwZEhyQVJSV0ZzNzRXYmV3UXZLU0ZyUXBlMUhLb1cydm9lcEstemRXVElGeGtPRzNiMzJSN2JWSXJuSG1GZkxidFczbURrOTdSdDRaUERoeEw0QUNIMVBKZ2VJNEp1aXlKTnpUVVpzbHA0QVlRRmFLcmwwYWxpbDUw?oc=5",
-   "source": "Business Insider",
-   "paywall": true,
-   "published": "2026-12-23T10:00:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist",
-    "deals"
-   ],
-   "tickers": [
-    "MSFT"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "96d44f13cd49",
-   "title": "Nvidia salary data reveals a vice president of legal can make up to $661,250",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkYybzNXUGs3OFRIekFhakpnaXY1Y0FtdkNSemY5RWRuc2FDRUVMeGJvWVZmcFNvU1ZuNV9NX2c0Q0tEVVhRTEZnZHFsaU8tcFBtWDFVaTZCbkNhVmMwaG1FcW83ZG1HcGFvdU5CNm5EVGxFUnpIbnBWcXJfUlZSSTJYWFl3V3FOTEpraTF3OTBJSElyRzczT0JyUndYM3B2QV9DMQ?oc=5",
-   "source": "Business Insider",
-   "paywall": true,
-   "published": "2026-12-23T10:00:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist",
-    "products"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "7f24274c085d",
-   "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
-   "summary": "PCE inflation comes in slightly higher than expected",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-23T09:52:56Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "615eb71172c4",
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "source": "CNBC",
-   "paywall": false,
-   "published": "2026-12-23T08:46:15Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist",
-    "deals"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
    "id": "37ce595d8d91",
    "title": "Thai central bank keeps key interest rate unchanged",
    "summary": "",
@@ -9326,67 +9215,6 @@
     "fed"
    ],
    "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "9f0d06114de8",
-   "title": "A Google DeepMind Leader Explains His Beef With Personal AI Agents",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWMzUmpLbVhBbWpiZk1faVBNdWJKQzJ5OXVseEdPODR0dElFVHZBS3o5YmpnMlAwTU1qaWZRUkdrdDcxR2U4MkhZZFRZLTMxUjJSTDR6emswcGEtak5NQWw1QVVWblRRWDFSQnZEZ05qQUl0aXZwT2llS1hjOVJtUTRzR29Ld2dDX3dmSGRYRFc1di1VZndIVGMtc3pZNnBKRUh2VlU5RjJtZG80bHc?oc=5",
-   "source": "Business Insider",
-   "paywall": true,
-   "published": "2026-12-23T06:52:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "GOOG"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "8b55ce5d93ef",
-   "title": "South African rand under pressure as focus turns to US inflation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcEJnekptTTRhVFBpeEczeXZoamF6VkNxY0hmUGNhUl8wOFdLekY0LVo2WGdWQnBnV2Zwd29tNFdGNEt2WDFHOVp6NHplYW5ZRHlGeEpGUWg1Nk1aeDVHY01lYjd2QzJvMFVoUWloOGhnT0FqRGIzUXJUbWlaQzJsUjZZNjRFSDhkR1hGdy1GWUdWSE05SGR0QlpBRG4zc1ZKcElacW5ORjNKeDg?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T06:19:43Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "dbe3cb37f796",
-   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-   "source": "The Block",
-   "paywall": false,
-   "published": "2026-12-23T06:00:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "crypto_gold"
-   ],
-   "tickers": [
-    "BTCUSD"
-   ],
    "also": [],
    "ai": {
     "label": "noise",
@@ -9423,168 +9251,6 @@
    "paywall": false,
    "published": "2026-12-23T05:05:05Z",
    "first_seen": "2026-12-25T03:51:11Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "00a6e32b2518",
-   "title": "How Big Are the Legal Risks for Nvidia and Jensen Huang?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3h0Zk5KZ1c1T21qd0lRSDkweng4WFJsQWd5X1V5cU5nejA3MXFXNFp5WGtuRExpNi1QVWQzSnBxME9NVURKWnRWSUUwM0dMLTRaWXVZaUxsdlgzcW5ySjdRMkxKNXVHelFxN0RPbDZKckZfY3RzU2d3X2N5dHRmWXBfVEdrWHVXWVAyZ1hURXlYTmR2OW42U05ZRXo3TUtXbmF2SUVEcnJuM0ttbTVOMEh5amJqYmJm?oc=5",
-   "source": "Bloomberg",
-   "paywall": true,
-   "published": "2026-12-23T05:01:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "NVDA"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "579ff0651993",
-   "title": "Tokai Tokyo Intelligence Laboratory Adjusts Taiyo Yuden's Price Target to 8,600 Yen",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdEdxalUyaHpZVThudFRvaUlOdW5LSi1FekViNGg4S0s0T1BnMmwzMXZrUVUwcHVvbVgzSzZ0cVZfelVWeVcyNHZkVmN2QjQ0N3pXVEZUUmNPY0gyTk9yN2ZfOWloMFZXMnRrWFRPUTdBWUpsUmliVnJlRWNGc1Z4WXdOYXVqdGdWbWN2RHV6NW0wYVVLQzU3NHpGcllNY1E5WTJnclJ1ekJiN1ZBalAzTUJIaDFaNG5BODcwME1TV0NUeTI3bmR1Z0NTNG4wejJiaVE?oc=5",
-   "source": "www.marketscreener.com",
-   "paywall": false,
-   "published": "2026-12-23T04:23:11Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "TYOYY"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "f88a6aadee8c",
-   "title": "Dollar gains as inflation, growth data back Fed hike bets",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-23T01:44:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "fed"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "72baad573b95",
-   "title": "Taiyo Yuden Co., Ltd. Market Cap – FWB:TYC1",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rcXZIaUdLUDAyRVA3MmE2anlSZU43bDVSLUpzdWEzY1NiLUdKMk9nYXBqVDJqMktZdDRlSHdTdzdnYW1IdU4ySHV1ZTNWSUVfS283Q3dpMExZdGkweURaY3NQbTdFTGU3XzhBOGZVbDhhUjk1bUE?oc=5",
-   "source": "TradingView",
-   "paywall": false,
-   "published": "2026-12-23T01:12:03Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "TYOYY"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "57090bb59f43",
-   "title": "Defiance Daily Target 2X Long OUST ETF (OUSL) ETF Price and Holdings",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2dUY0NYZWhxNTBGZjljRXRCR0Zfby0xUFpOV3N6TXhHUzUyejZlR09tSDRFRjBlVVR2M3BMOE5TdVJyTFBmSVdmQURHOUxPeGwtWmhPZy1oNVlZRzFOZFBaNUx2QmhOYkhsRkQzbDJMVmVWX0JZZ1VKYTg5OHBNaFBRX2huMXJLX3JVV0dmLXNYWHNfOW5LZDk4ZW8?oc=5",
-   "source": "Business Insider",
-   "paywall": true,
-   "published": "2026-12-22T23:45:23Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "OUST"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "195bbbf342cf",
-   "title": "Murata Manufacturing Co., Ltd. (MURATA80.BK) Latest Stock News & Headlines - Yahoo Finance",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mV0U2a1FPQlR5cGNCTUJfdWg3by1kXzFTenhROC1zWXFSc0Q5Y2hDRFhPNGkwRHN0czRTLTJ2LVVEZmpRMjZaNDNqMHdSQ2RjQXAtQ0pnSUlKZUYzdzlnc1NB?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "paywall": false,
-   "published": "2026-12-22T23:20:23Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "watchlist"
-   ],
-   "tickers": [
-    "6981"
-   ],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "a69241ab740f",
-   "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
-   "summary": "The software group is working toward a deal to acquire Pigment, a platform that uses artificial intelligence to help companies plan their operations.",
-   "link": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "paywall": true,
-   "published": "2026-12-22T09:54:00Z",
-   "first_seen": "2026-12-24T04:05:15Z",
-   "categories": [
-    "deals"
-   ],
-   "tickers": [],
-   "also": [],
-   "ai": {
-    "label": "noise",
-    "model": "claude-haiku-4-5"
-   }
-  },
-  {
-   "id": "cf531d0f0f9c",
-   "title": "Sweden's Riksbank eyes rate hike some time into 2027, minutes show",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0tmN21fRnFGVlFHZGFZZldnNUlUS2hCX2RGbzgyd2hucGl4NjQ3RHB5LUhUaXEwNjRRUHlKM01uZE5zNkVyV2g2RGRadWZFWEh6dkhrNDEyTDJUNnZBVkUtRzJmd1h0aTUxakpRRGdUWHJNcWl1dmR0LXZIdm5Zb1BHU2pwYjBmWjEyTEtfSDlYb0k5dnB4aVZWaExFTUsxVUhGT0k5Q21VNThuLUotLXE1WWxWYW5N?oc=5",
-   "source": "Reuters",
-   "paywall": false,
-   "published": "2026-12-22T09:12:32Z",
-   "first_seen": "2026-12-24T04:05:15Z",
    "categories": [
     "fed"
    ],

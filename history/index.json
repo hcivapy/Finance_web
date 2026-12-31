@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T04:09:12Z",
+ "generated": "2026-12-31T04:19:57Z",
  "months": [
   "2026-09",
   "2026-10",
@@ -7,6 +7,83 @@
   "2026-12"
  ],
  "items": [
+  {
+   "id": "87fa715da649",
+   "date": "2026-12-31",
+   "tickers": [
+    "GOOG",
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "ศาลปฏิเสธการขอบล็อกกฎหมายเยาวชนสื่อสังคมของแคลิฟอร์เนีย ยืนกำหนดข้อ จำกัด เนื้อหาสำหรับ GOOG และ META",
+   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "f9cf8cbf170e",
+   "date": "2026-12-31",
+   "tickers": [
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "Snap จ่าย settlement สูงถึง $500 ล้านกับ AGs เรื่องความปลอดภัยเยาวชน ตามมาจาก Meta settlement ที่โปรดเกิดขึ้น",
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "cfa47419addc",
+   "date": "2026-12-31",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "แฮกเกอร์ขโมย Gemini 4 AI code จาก Google cloud environment เปิดเผยความเสี่ยงด้านความปลอดภัยของระบบ",
+   "title": "Hacker steals Gemini AI code, alarming security experts",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b6e52e0669e3",
+   "date": "2026-12-31",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "FOMC minutes จาก 8-9 ธันวาคม 2026 แสดงวิธีการเพิ่มอัตราดอกเบี้ยเพิ่มเติมและความกังวลเรื่องเงินเฟ้อ",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "source": "Federal Reserve",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "paywall": false,
+   "categories": [
+    "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "87e857f45c0a",
    "date": "2026-12-30",
@@ -99,6 +176,87 @@
    "paywall": false,
    "categories": [
     "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "48c7a9423fac",
+   "date": "2026-12-30",
+   "tickers": [
+    "ASML"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "SK Hynix สั่งซื้อเครื่องมือ DUV มูลค่า $6.9 พันล้านจาก ASML ยืนยันความต้องการ chipmaking equipment ของ ASML",
+   "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "964d58c0a3bf",
+   "date": "2026-12-30",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "อินโดนีเซียยืนยันว่าไม่ส่งออก Nvidia chips ใหม่ ลดความเสี่ยงจากข้อจำกัดการส่งออก",
+   "title": "Indonesia says it does not re-export Nvidia chips",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVVnZnJ5UGNnUWEyX0MwdDYyR2JHdDl3OE9ObUVJZzhRa1ItajFBV05WcENhVEMzcDZyWTU3aEpxVmZQVlpaTE44Sk1oM1dlMlNtMEZpRXcteHF2a3BleV9DMnN1TGRzMmJlTlFOUU9LbUI0OTg3WVpsTkp6YlNMcVBfelZYaWNudTZVZFducEJzanV1MFAxZUZ0SjJyTmNGbkExS2FLZw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "f3a7479e9d5f",
+   "date": "2026-12-30",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Oracle สั่งซื้อ custom chips จาก Broadcom มูลค่า $15.7 พันล้านสำหรับ OpenAI ลดการพึ่งพา Nvidia inference",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7a1359cec585",
+   "date": "2026-12-30",
+   "tickers": [
+    "AMZN",
+    "GOOG",
+    "META",
+    "MSFT"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "ไอที 5 บริษัทฉัน capex รวม $1.2 ล้านล้าน ในปี 2027 แสดงการลงทุน AI ขนาดใหญ่",
+   "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+   "paywall": true,
+   "categories": [
+    "watchlist"
    ],
    "model": "claude-haiku-4-5"
   },
