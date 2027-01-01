@@ -1,12 +1,32 @@
 {
- "generated": "2026-12-31T04:19:57Z",
+ "generated": "2027-01-01T04:38:26Z",
  "months": [
   "2026-09",
   "2026-10",
   "2026-11",
-  "2026-12"
+  "2026-12",
+  "2027-01"
  ],
  "items": [
+  {
+   "id": "d39eeb0a8284",
+   "date": "2027-01-01",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "positive",
+   "importance": "medium",
+   "impact_area": "competitive_advantage",
+   "reason": "Nvidia-backed startup ได้รับ FCC approval สำหรับ orbital data centers ขยายตลาด AI infrastructure",
+   "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
   {
    "id": "87fa715da649",
    "date": "2026-12-31",
@@ -81,6 +101,64 @@
    "paywall": false,
    "categories": [
     "fed"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a535973c36fe",
+   "date": "2026-12-31",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "macro",
+   "reason": "Micron ลดราคาหุ้นต่อการขยายตัวในแข่งขัน memory chip ท่ามกลางความต้องการที่อ่อนตัว",
+   "title": "Tesla Heads for Yearly Decline; Micron Falls Again | Stock Movers",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/tesla-heads-for-yearly-decline-micron-falls-again-video",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "d647667ff4d9",
+   "date": "2026-12-31",
+   "tickers": [
+    "MACRO"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "macro",
+   "reason": "Xcel Energy เซ็นสัญญา 20 ปี $8 billion power supply สำหรับ hyperscaler data center แสดงการลงทุนเพิ่มใน AI infrastructure",
+   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+   "paywall": false,
+   "categories": [
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "2ea6b3b4c55b",
+   "date": "2026-12-31",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "regulation",
+   "reason": "North Korean man ถูกจับข้อหากลั่นแกล้งและ money laundering เกี่ยวกับ $1.2 billion bitcoin transfers",
+   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
    ],
    "model": "claude-haiku-4-5"
   },
@@ -255,6 +333,25 @@
    "source": "Financial Times",
    "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
    "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "7e93f5c14c66",
+   "date": "2026-12-30",
+   "tickers": [
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "high",
+   "impact_area": "regulation",
+   "reason": "Meta ตกลงชำระราคากับการเสียชีวิตจากเด็กผ่าน social media settlement สะท้อนปัญหา content moderation",
+   "title": "Snap joins Meta in striking historic social media settlement over child safety",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VVHdZdzRMTmZpZ0s0NjJNejhqNXV2SGZBVkZxby1oYjNfWkhwNzZiUVhsUENXd0I3MFM1MmQwQTZ4UkY4UkRQaUJyZG9qcUZtS01rRlpMczZweUpCWl9EaExwb1pvZU1QN1BDY0d2TEdDMWZG?oc=5",
+   "paywall": false,
    "categories": [
     "watchlist"
    ],
