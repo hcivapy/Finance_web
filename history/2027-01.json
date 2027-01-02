@@ -2,6 +2,65 @@
  "month": "2027-01",
  "items": [
   {
+   "id": "ba5f80b8d197",
+   "date": "2027-01-02",
+   "tickers": [
+    "GOOG",
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "regulation",
+   "reason": "New York RAISE Act AI safety law requires stricter incident reporting for major AI labs including Google and Meta.",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b362a9550681",
+   "date": "2027-01-02",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "revenue",
+   "reason": "Google Pixel 11 price เพิ่มขึ้น $350 ใช้ประโยชน์จาก brand strength และความต้องการ.",
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "source": "The Verge",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
+   "paywall": false,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "1864fc9a963e",
+   "date": "2027-01-02",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "positive",
+   "importance": "high",
+   "impact_area": "revenue",
+   "reason": "SpaceX ได้ Pentagon no-bid defense contract มูลค่า $2.84 billion สำหรับ space capabilities.",
+   "title": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1pnUFM3dWFwQ3dFM0gwaXZIMkgxNllXN3NnOE1KS0thZ1FjMUJNcG9VWHZacGxyWVdEODV5Yjd2d0FLVzZFMU5tWGc0SzQ2TDF1V1R5d1VveHZzSHNpU3R4al81OEFWVWQzdTNQMWIzcFBlYzk5Z1pzaUtqbDI1UUNFOXAzVmVaZklJ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist",
+    "deals"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
    "id": "d39eeb0a8284",
    "date": "2027-01-01",
    "tickers": [
@@ -17,6 +76,102 @@
    "paywall": true,
    "categories": [
     "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "a31a52861f19",
+   "date": "2027-01-01",
+   "tickers": [
+    "GOOG"
+   ],
+   "direction": "unclear",
+   "importance": "medium",
+   "impact_area": "revenue",
+   "reason": "India delays digital payments cap implementation สำหรับ Google Pay ยังคงหลีกเลี่ยง regulatory restriction.",
+   "title": "India Delays Payments Cap for Walmart’s PhonePe, Google Pay",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXJpN01lRzFqeWRhNWVHR2xUQTNOdjR5VHpfejBlV1BaLVlOVkY4TXVxNlhRUHJLSmhIQ0FiNlY5Ujc3eGZPQUxLNTA2UEpHeVlKTjdIZ0I1MUotZ3h0MjJJMzhLNkZncnBjVnNYRWlNb3pMTlJMQmNzbFFfQXJKODlxX2tUNThXQlFlVjhLUWJGSVdfWWhHY3hNa0ktU2V5bjdUVklEWW14WHFvUEE?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "515d40a53f5a",
+   "date": "2027-01-01",
+   "tickers": [
+    "6758"
+   ],
+   "direction": "positive",
+   "importance": "low",
+   "impact_area": "competitive_advantage",
+   "reason": "Sony joins Japanese chip design engineering initiative เสริมความสามารถ semiconductor design expertise.",
+   "title": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlpUUzJTOWxYVDFWd285RnRCNjYzVXpkajUwMUdaWExROFFMU3BHQ1EwYU96U1kzSXpuT2JaaTFLcFBCNG91b1poYTFmMzZxNEtnYURfczlNRW80d1Q4SmQ1bG42THlocXFoejUxYnZ3dlVPNUtUTEdoNjJpSHBUUEc1WTNyT1dNbUhockFBNnlzMnZiT1pEVlZCUG1oOEhNUkhnWWRLak90bGNlZVhDdg?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "b2d19e1f770c",
+   "date": "2027-01-01",
+   "tickers": [
+    "AMZN",
+    "META"
+   ],
+   "direction": "negative",
+   "importance": "low",
+   "impact_area": "competitive_advantage",
+   "reason": "Amazon blocked Meta's Muse AI agent แต่ let in Okai rival product หลีกเลี่ยง collaboration.",
+   "title": "Walmart embraced Meta’s Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3Y28wVTJFVzV0SlNVOHlyMFdhSDFXMDdUQnNsTGJ2cjlGN01saG52YVBUVjZ1SUwwNmtpdlA1dDhWWENuemlJYVR2Tm1DeDM1UTctTDhGZm5SLUxJTHptVlRUeXRJd29ZNktFUi1NQ3JRUDhVbVFKaTY5QQ?oc=5",
+   "paywall": true,
+   "categories": [
+    "watchlist"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "9c86b0d14ec2",
+   "date": "2027-01-01",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "Bitcoin mining difficulty declined first time annually เนื่องจาก AI competition ทำให้ hashrate recovery ยากขึ้น.",
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
+   ],
+   "model": "claude-haiku-4-5"
+  },
+  {
+   "id": "58899d56b37a",
+   "date": "2027-01-01",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "direction": "negative",
+   "importance": "medium",
+   "impact_area": "other",
+   "reason": "US spot Bitcoin ETFs โพสต์ net outflows $7.3B annually ครั้งแรก สะท้อน investor redemptions.",
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "paywall": false,
+   "categories": [
+    "crypto_gold"
    ],
    "model": "claude-haiku-4-5"
   }
